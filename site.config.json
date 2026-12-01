@@ -2,10 +2,21 @@
   "$schema": "https://raw.githubusercontent.com/Belfiore/family-site-engine/main/schema/site-config.schema.json",
   "$comment": "Crosby family heritage, built the same way as Vigliotti Heritage: stable channel, Discovery Timeline on, confidence badges off, Who are you? on for living relatives, English and German. No map API keys. The map uses the engine's keyless OpenFreeMap style. Do not put a MapTiler or Google key in this file.",
   "schemaVersion": 1,
-  "engine": {"channel": "stable"},
-  "admin": {"enabled": true},
-  "timeline": {"enabled": true},
-  "language": {"default": "en", "available": ["en"]},
+  "engine": {
+    "channel": "stable"
+  },
+  "admin": {
+    "enabled": true
+  },
+  "timeline": {
+    "enabled": true
+  },
+  "language": {
+    "default": "en",
+    "available": [
+      "en"
+    ]
+  },
   "visitor": {
     "enabled": true,
     "scope": "living",
@@ -14,17 +25,17 @@
     "question": "Which relative are you?",
     "question_de": "Welches Familienmitglied sind Sie?",
     "lead": "If your name is on this tree, it opens from your place in the family. The choice stays on this device and is never sent anywhere.",
-    "lead_de": "Wenn Ihr Name auf diesem Stammbaum steht, öffnet er sich von Ihrem Platz in der Familie aus. Die Wahl bleibt auf diesem Gerät und wird nirgends hingeschickt.",
+    "lead_de": "Wenn Ihr Name auf diesem Stammbaum steht, \u00f6ffnet er sich von Ihrem Platz in der Familie aus. Die Wahl bleibt auf diesem Ger\u00e4t und wird nirgends hingeschickt.",
     "skipLabel": "Continue without choosing",
-    "skipLabel_de": "Weiter, ohne zu wählen"
+    "skipLabel_de": "Weiter, ohne zu w\u00e4hlen"
   },
   "site": {
     "name": "Crosby",
     "name_de": "Crosby",
-    "familyName": "the Crosby, Magwire, Farr, Richardson, Pierce, Spaulding and Putnam families",
+    "familyName": "the Crosby, Magwire, Farr, Richardson, Pratt, Pierce, Spaulding and Putnam families",
     "familyName_de": "die Familien Crosby, Magwire, Farr, Richardson, Pierce, Spaulding und Putnam",
     "lang": "en-US",
-    "description": "The Crosby family heritage: Nova Scotia roots, the Magwire, Farr, Richardson, Pierce, Spaulding and Putnam lines, the records behind them, and a timeline of each research find.",
+    "description": "The Crosby family heritage: Nova Scotia and Cape Cod roots, the Magwire, Farr, Richardson, Pratt, Pierce, Spaulding and Putnam lines, the records behind them, and a timeline of each research find.",
     "description_de": "Die Familiengeschichte der Crosbys: Wurzeln in Nova Scotia (Neuschottland), die Linien Magwire, Farr, Richardson, Pierce, Spaulding und Putnam, die Belege dazu und eine Zeitlinie jeder Forschungsfindung."
   },
   "pages": {
@@ -33,43 +44,102 @@
       "file": "family-tree.html",
       "title": "Family Tree | Crosby",
       "title_de": "Stammbaum | Crosby",
-      "description": "An interactive tree of the Crosby, Magwire, Farr, Richardson, Pierce, Spaulding and Putnam families. A dashed line is a probable link. Living people are names and relationships only.",
+      "description": "An interactive tree of the Crosby, Magwire, Farr, Richardson, Pratt, Pierce, Spaulding and Putnam families. A dashed line is a probable link. Living people are names and relationships only.",
       "description_de": "Ein interaktiver Stammbaum der Familien Crosby, Magwire, Farr, Richardson, Pierce, Spaulding und Putnam. Eine gestrichelte Linie ist eine wahrscheinliche Verbindung. Lebende Personen sind nur Name und Verwandtschaft.",
       "heading": "The family tree",
       "heading_de": "Der Stammbaum",
-      "stylesheets": ["styles.css"]
+      "stylesheets": [
+        "styles.css"
+      ]
     },
     "map": {
       "file": "map.html",
       "title": "Family Map | Crosby",
       "title_de": "Familienkarte | Crosby",
       "description": "Places from the research table: births, homes, marriages, work, a civil case, deaths and burials. Approximate places are soft circles. Living people are not on the map.",
-      "description_de": "Orte aus der Forschungstabelle: Geburten, Wohnorte, Heiraten, Arbeit, ein Zivilverfahren, Todesfälle und Beisetzungen. Ungefähre Orte sind weiche Kreise. Lebende Personen stehen nicht auf der Karte.",
+      "description_de": "Orte aus der Forschungstabelle: Geburten, Wohnorte, Heiraten, Arbeit, ein Zivilverfahren, Todesf\u00e4lle und Beisetzungen. Ungef\u00e4hre Orte sind weiche Kreise. Lebende Personen stehen nicht auf der Karte.",
       "heading": "The family map",
       "heading_de": "Die Familienkarte",
-      "stylesheets": ["styles.css"]
+      "stylesheets": [
+        "styles.css"
+      ]
     },
     "ask": {
       "file": "ask.html",
       "title": "Ask Stuart | Crosby",
-      "description": "Stuart, the family archivist, answers questions about the Crosby, Magwire, Farr, Richardson, Pierce, Spaulding and Putnam families from the records on this site, with a link to each one.",
-      "stylesheets": ["styles.css"]
+      "description": "Stuart, the family archivist, answers questions about the Crosby, Magwire, Farr, Richardson, Pratt, Pierce, Spaulding and Putnam families from the records on this site, with a link to each one.",
+      "stylesheets": [
+        "styles.css"
+      ]
     }
   },
   "nav": [
-    {"href": "index.html", "label": "Home", "label_de": "Start"},
-    {"href": "family-tree.html", "label": "Tree", "label_de": "Stammbaum"},
-    {"href": "map.html", "label": "Map", "label_de": "Karte"},
-    {"href": "crosby.html", "label": "Crosbys", "label_de": "Crosbys"},
-    {"href": "magwire.html", "label": "Magwires", "label_de": "Magwires"},
-    {"href": "farr.html", "label": "Farrs", "label_de": "Farrs"},
-    {"href": "richardson.html", "label": "Richardsons", "label_de": "Richardsons"},
-    {"href": "spaulding.html", "label": "Spaulding", "label_de": "Spaulding"},
-    {"href": "research.html", "label": "Research", "label_de": "Forschung"},
-    {"href": "discoveries.html", "label": "Discoveries", "label_de": "Funde"},
-    {"href": "ask.html", "label": "Ask Stuart", "label_de": "Stuart fragen"}
+    {
+      "href": "index.html",
+      "label": "Home",
+      "label_de": "Start"
+    },
+    {
+      "href": "family-tree.html",
+      "label": "Tree",
+      "label_de": "Stammbaum"
+    },
+    {
+      "href": "map.html",
+      "label": "Map",
+      "label_de": "Karte"
+    },
+    {
+      "href": "crosby.html",
+      "label": "Crosbys",
+      "label_de": "Crosbys"
+    },
+    {
+      "href": "magwire.html",
+      "label": "Magwires",
+      "label_de": "Magwires"
+    },
+    {
+      "href": "farr.html",
+      "label": "Farrs",
+      "label_de": "Farrs"
+    },
+    {
+      "href": "richardson.html",
+      "label": "Richardsons",
+      "label_de": "Richardsons"
+    },
+    {
+      "href": "pratt.html",
+      "label": "Pratts"
+    },
+    {
+      "href": "spaulding.html",
+      "label": "Spaulding",
+      "label_de": "Spaulding"
+    },
+    {
+      "href": "research.html",
+      "label": "Research",
+      "label_de": "Forschung"
+    },
+    {
+      "href": "discoveries.html",
+      "label": "Discoveries",
+      "label_de": "Funde"
+    },
+    {
+      "href": "ask.html",
+      "label": "Ask Stuart",
+      "label_de": "Stuart fragen"
+    }
   ],
-  "head": {"fonts": null, "stylesheets": ["styles.css"]},
+  "head": {
+    "fonts": null,
+    "stylesheets": [
+      "styles.css"
+    ]
+  },
   "theme": {
     "--gold": "#8a5a2a",
     "--gold-dark": "#6e4520",
@@ -118,7 +188,9 @@
     "--pc-conf-unverified": "#6b2f2a",
     "--pc-conf-unverified-bg": "rgba(139, 32, 32, 0.05)"
   },
-  "data": {"dir": "data"},
+  "data": {
+    "dir": "data"
+  },
   "tree": {
     "familyLabel": "Crosby family",
     "familyLabel_de": "Familie Crosby",
@@ -127,98 +199,330 @@
     "rootPersonId": "tracy-jo-magwire-crosby",
     "cardPhotos": "best",
     "coupleBlocks": "auto",
-    "legendNote": " A solid line is a link a record states. A dashed line is probable: the records point to it, and a certificate would make it firmer. A name that appears only in a compiled book stays on the research page and is not drawn.",
-    "legendNote_de": " Eine durchgezogene Linie ist eine Verbindung, die ein Beleg nennt. Eine gestrichelte Linie ist wahrscheinlich: die Belege deuten darauf, und eine Urkunde würde sie fester machen. Ein Name, der nur in einem zusammengestellten Buch steht, bleibt auf der Forschungsseite und wird nicht gezeichnet.",
+    "legendNote": " A solid line is a link a record states. A dashed line is probable: the records point to it, and a certificate would make it firmer. The Cape Cod Crosbys above Theophilus, the Prentices and some Richardson links come from family notes and compiled trees, and their profiles say so. The English Crosby names before 1608 appear only in a compiled tree, so they stay on the research page and are not drawn.",
+    "legendNote_de": " Eine durchgezogene Linie ist eine Verbindung, die ein Beleg nennt. Eine gestrichelte Linie ist wahrscheinlich: die Belege deuten darauf, und eine Urkunde w\u00fcrde sie fester machen. Ein Name, der nur in einem zusammengestellten Buch steht, bleibt auf der Forschungsseite und wird nicht gezeichnet.",
     "noscript": "The <a href=\"research.html\">research page</a> and the line pages work without it.",
     "noscript_de": "Die <a href=\"research.html\">Forschungsseite</a> und die Linienseiten funktionieren auch ohne.",
     "initialView": {
-      "ids": ["tracy-jo-magwire-crosby", "richard-r-crosby", "howard-frank-magwire", "gwendolyn-farr-magwire", "roy-e-crosby", "dorothy-r-richardson-crosby"],
-      "fromGen": 2,
-      "toGen": 5
+      "ids": [
+        "tracy-jo-magwire-crosby",
+        "richard-r-crosby",
+        "howard-frank-magwire",
+        "gwendolyn-farr-magwire",
+        "roy-e-crosby",
+        "dorothy-r-richardson-crosby"
+      ],
+      "fromGen": 9,
+      "toGen": 12
     },
     "generations": [
-      {"generation": 0, "label": "I", "title": "Earliest generation on this tree", "title_de": "Früheste Generation auf diesem Stammbaum", "range": "from 1833", "range_de": "ab 1833"},
-      {"generation": 1, "label": "II", "title": "James and Asenath, Albert and Alice Jenny", "title_de": "James und Asenath, Albert und Alice Jenny", "range": "1845 to 1866", "range_de": "1845 bis 1866"},
-      {"generation": 2, "label": "III", "title": "Ernest and Eva, Frank and Alice, Harry, Robert and Anna", "title_de": "Ernest und Eva, Frank und Alice, Harry, Robert und Anna", "range": "1884 to about 1902", "range_de": "1884 bis etwa 1902"},
-      {"generation": 3, "label": "IV", "title": "Roy and Dorothy, Howard and Gwendolyn, and their brothers and sisters", "title_de": "Roy und Dorothy, Howard und Gwendolyn und ihre Geschwister", "range": "1906 to 1930", "range_de": "1906 bis 1930"},
-      {"generation": 4, "label": "V", "title": "Tracy and Rick", "title_de": "Tracy und Rick", "range": null},
-      {"generation": 5, "label": "VI", "title": "Their children", "title_de": "Ihre Kinder", "range": null}
+      {
+        "generation": 0,
+        "label": "I",
+        "title": "The emigrants: Simon Crosby and Mathew Pratt",
+        "range": "early 1600s"
+      },
+      {
+        "generation": 1,
+        "label": "II",
+        "title": "Rev. Thomas Crosby; Joseph Pratt and Sarah Judkins",
+        "range": "1634 to 1726"
+      },
+      {
+        "generation": 2,
+        "label": "III",
+        "title": "Joseph Crosby and Mehitable Miller; John Pratt and Mercy Newcomb",
+        "range": "1668 to 1725"
+      },
+      {
+        "generation": 3,
+        "label": "IV",
+        "title": "Theophilus Crosby and Thankful Winslow; John Pratt and Jael Beals",
+        "range": "1693 to 1770"
+      },
+      {
+        "generation": 4,
+        "label": "V",
+        "title": "Lemuel Crosby and Sarah Wing; Ezra Pratt and Abigail Clark",
+        "range": "1726 to 1822"
+      },
+      {
+        "generation": 5,
+        "label": "VI",
+        "title": "James Crosby and Mary Patten; Jacob Pratt and Hannah Loring",
+        "range": "1759 to 1844"
+      },
+      {
+        "generation": 6,
+        "label": "VII",
+        "title": "Nathan Crosby and Mary Sullivan; George Washington Pratt; Thomas Prentice",
+        "range": "about 1758 to 1847"
+      },
+      {
+        "generation": 7,
+        "label": "VIII",
+        "title": "Joseph N. Crosby, George and Mary Magwire, Hannah Pratt and John Hancock, and the Spaulding, Porter, Pierce, Farr and West parents",
+        "range": "about 1801 to 1841"
+      },
+      {
+        "generation": 8,
+        "label": "IX",
+        "title": "James and Asenath, Albert and Alice Jenny, Elizabeth Hancock, William Ernst",
+        "range": "1845 to 1866"
+      },
+      {
+        "generation": 9,
+        "label": "X",
+        "title": "Ernest and Eva, Frank and Alice, Harry and Laura, Robert and Anna",
+        "range": "1884 to about 1909"
+      },
+      {
+        "generation": 10,
+        "label": "XI",
+        "title": "Roy and Dorothy, Howard and Gwendolyn, and their brothers and sisters",
+        "range": "1906 to 1930"
+      },
+      {
+        "generation": 11,
+        "label": "XII",
+        "title": "Tracy and Rick",
+        "range": null
+      },
+      {
+        "generation": 12,
+        "label": "XIII",
+        "title": "Their children",
+        "range": null
+      }
     ]
   },
   "map": {
     "home": {
       "name": "New England",
       "name_de": "Neuengland",
-      "bounds": [[-73.7, 41.15], [-69.85, 45.05]]
+      "bounds": [
+        [
+          -73.7,
+          41.15
+        ],
+        [
+          -69.85,
+          45.05
+        ]
+      ]
     },
     "historicMaps": null,
     "branches": [
       {
         "id": "crosby",
         "label": "The Crosbys",
-        "pages": ["crosby.html"],
+        "pages": [
+          "crosby.html"
+        ],
         "default": true,
         "people": [
-          "joseph-crosby", "eunice-saunders-crosby", "hezekiah-porter", "celia-porter",
-          "james-william-crosby", "asenath-porter-crosby", "ernest-a-crosby", "eva-e-pierce-crosby",
-          "charles-pierce", "alice-pierce", "ruby-evelyn-crosby", "thelma-l-crosby",
-          "muriel-j-crosby-strauss", "roy-e-crosby", "bernard-m-crosby", "beatrice-a-patterson-crosby",
-          "richard-r-crosby", "brittany-crosby", "mitch-crosby", "travis-crosby"
+          "simon-crosby",
+          "anne-brigham-crosby",
+          "rev-thomas-crosby",
+          "sarah-crosby-1662",
+          "joseph-crosby-1669",
+          "mehitable-miller-crosby",
+          "theophilus-crosby",
+          "thankful-winslow-crosby",
+          "lemuel-crosby",
+          "sarah-wing-crosby",
+          "james-crosby-1759",
+          "mary-patten-crosby",
+          "nathan-crosby",
+          "mary-sullivan-crosby",
+          "joseph-crosby",
+          "eunice-saunders-crosby",
+          "hezekiah-porter",
+          "celia-porter",
+          "james-william-crosby",
+          "asenath-porter-crosby",
+          "ernest-a-crosby",
+          "eva-e-pierce-crosby",
+          "charles-pierce",
+          "alice-pierce",
+          "ruby-evelyn-crosby",
+          "thelma-l-crosby",
+          "muriel-j-crosby-strauss",
+          "roy-e-crosby",
+          "bernard-m-crosby",
+          "beatrice-a-patterson-crosby",
+          "richard-r-crosby",
+          "brittany-crosby",
+          "mitch-crosby",
+          "travis-crosby"
         ]
       },
       {
         "id": "magwire",
         "label": "The Magwires",
-        "pages": ["magwire.html"],
+        "pages": [
+          "magwire.html"
+        ],
         "people": [
-          "albert-a-magwire", "frank-albert-magwire", "alice-evadna-bates-magwire",
-          "howard-frank-magwire", "harold-charles-magwire", "raymond-bates-magwire",
-          "tracy-jo-magwire-crosby"
+          "capt-thomas-prentice",
+          "elizabeth-field-prentice",
+          "george-magwire",
+          "mary-prentiss-magwire",
+          "ida-a-baker-magwire",
+          "albert-a-magwire",
+          "frank-albert-magwire",
+          "alice-evadna-bates-magwire",
+          "howard-frank-magwire",
+          "harold-charles-magwire",
+          "raymond-bates-magwire",
+          "tracy-jo-magwire-crosby",
+          "harrold-magwire"
         ]
       },
       {
         "id": "farr",
         "label": "The Farrs",
-        "pages": ["farr.html"],
+        "pages": [
+          "farr.html"
+        ],
         "people": [
-          "harry-james-farr", "mary-abbie-west-farr", "laura-mary-seward-farr",
-          "gwendolyn-farr-magwire", "richard-h-farr", "alma-farr-cook"
+          "harry-james-farr",
+          "mary-abbie-west-farr",
+          "laura-mary-seward-farr",
+          "gwendolyn-farr-magwire",
+          "richard-h-farr",
+          "alma-farr-cook",
+          "george-seward-marr",
+          "daniel-marr"
         ]
       },
       {
         "id": "richardson",
         "label": "The Richardsons",
-        "pages": ["richardson.html"],
+        "pages": [
+          "richardson.html"
+        ],
         "people": [
-          "robert-h-richardson", "anna-e-ernst-richardson",
-          "dorothy-r-richardson-crosby", "barbara-eleanor-richardson-vogel"
+          "robert-h-richardson",
+          "anna-e-ernst-richardson",
+          "dorothy-r-richardson-crosby",
+          "barbara-eleanor-richardson-vogel",
+          "william-ernst",
+          "elizabeth-hassler-ernst",
+          "dorothy-helen-ernst-streeter",
+          "james-paul-streeter",
+          "robert-e-richardson",
+          "mabel-bessie-hicks-richardson",
+          "paul-hicks-richardson"
+        ]
+      },
+      {
+        "id": "pratt",
+        "label": "Pratt and Hancock",
+        "pages": [
+          "pratt.html"
+        ],
+        "people": [
+          "mathew-pratt",
+          "joseph-pratt",
+          "sarah-judkins-pratt",
+          "john-pratt-1668",
+          "mercy-newcomb-pratt",
+          "john-pratt-1696",
+          "jael-beals-pratt",
+          "ezra-pratt",
+          "abigail-clark-pratt",
+          "jacob-pratt",
+          "hannah-loring-pratt",
+          "george-washington-pratt",
+          "lucy-burrell-pratt",
+          "hannah-loring-pratt-hancock",
+          "john-h-hancock",
+          "elizabeth-emily-hancock"
         ]
       },
       {
         "id": "spaulding",
         "label": "Spaulding and Putnam",
-        "pages": ["spaulding.html"],
+        "pages": [
+          "spaulding.html"
+        ],
         "people": [
-          "charles-elliot-spaulding", "amantha-putnam-spaulding", "alice-jenny-spaulding-magwire"
+          "charles-elliot-spaulding",
+          "amantha-putnam-spaulding",
+          "alice-jenny-spaulding-magwire"
         ]
       }
     ],
     "kinAnchors": [
-      {"id": "tracy-jo-magwire-crosby", "name": "Tracy"},
-      {"id": "richard-r-crosby", "name": "Rick"}
+      {
+        "id": "tracy-jo-magwire-crosby",
+        "name": "Tracy"
+      },
+      {
+        "id": "richard-r-crosby",
+        "name": "Rick"
+      }
     ],
     "families": [
-      {"id": "crosby", "label": "Rick's family", "label_de": "Ricks Familie", "option": "Rick's family (Crosby)", "option_de": "Ricks Familie (Crosby)", "roots": ["richard-r-crosby"]},
-      {"id": "magwire", "label": "Tracy's family", "label_de": "Tracys Familie", "option": "Tracy's family (Magwire)", "option_de": "Tracys Familie (Magwire)", "roots": ["tracy-jo-magwire-crosby"]},
-      {"id": "both", "label": "Tracy's and Rick's families", "label_de": "Tracys und Ricks Familien", "option": "Tracy's and Rick's families", "option_de": "Tracys und Ricks Familien", "roots": ["tracy-jo-magwire-crosby", "richard-r-crosby"]}
+      {
+        "id": "crosby",
+        "label": "Rick's family",
+        "label_de": "Ricks Familie",
+        "option": "Rick's family (Crosby)",
+        "option_de": "Ricks Familie (Crosby)",
+        "roots": [
+          "richard-r-crosby"
+        ]
+      },
+      {
+        "id": "magwire",
+        "label": "Tracy's family",
+        "label_de": "Tracys Familie",
+        "option": "Tracy's family (Magwire)",
+        "option_de": "Tracys Familie (Magwire)",
+        "roots": [
+          "tracy-jo-magwire-crosby"
+        ]
+      },
+      {
+        "id": "both",
+        "label": "Tracy's and Rick's families",
+        "label_de": "Tracys und Ricks Familien",
+        "option": "Tracy's and Rick's families",
+        "option_de": "Tracys und Ricks Familien",
+        "roots": [
+          "tracy-jo-magwire-crosby",
+          "richard-r-crosby"
+        ]
+      }
     ],
     "noscript": "Every mapped place is also described on the line pages and on the <a href=\"research.html\">research page</a>.",
     "noscript_de": "Jeder kartierte Ort ist auch auf den Linienseiten und auf der <a href=\"research.html\">Forschungsseite</a> beschrieben."
   },
   "stuart": {
-    "pages": ["index.html", "crosby.html", "magwire.html", "farr.html", "richardson.html", "spaulding.html", "research.html"],
-    "generalPages": ["index.html", "research.html"]
+    "pages": [
+      "index.html",
+      "crosby.html",
+      "magwire.html",
+      "farr.html",
+      "richardson.html",
+      "spaulding.html",
+      "research.html"
+    ],
+    "generalPages": [
+      "index.html",
+      "research.html"
+    ]
   },
-  "widget": {"enabled": true},
-  "publish": {"exclude": ["README.md", "tests/", "data/discoveries.json"]}
+  "widget": {
+    "enabled": true
+  },
+  "publish": {
+    "exclude": [
+      "README.md",
+      "tests/",
+      "data/discoveries.json"
+    ]
+  }
 }
