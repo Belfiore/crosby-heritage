@@ -25,12 +25,16 @@ living.forEach(p => {
 const places = JSON.parse(fs.readFileSync(path.join(dist, 'data', 'places.json'), 'utf8')).places;
 check('Wells is not a place', !places.some(p => /wells/i.test(p.name)));
 const events = places.reduce((n, p) => n + (p.events || []).length, 0);
-check('103 map events', events === 103, String(events));
+check('103 listed map events (the other placed facts are drawn from people.json)', events === 103, String(events));
+check('72 places', places.length === 72, String(places.length));
+check('street pins are addresses', ['24-roosevelt-ave-chicopee-ma', '276-gregory-st-bridgeport-ct', '63-langdon-st-springfield-ma'].every(id => places.some(p => p.id === id && p.precision === 'address' && p.drawAs === 'pin')));
+check('Theophilus Crosby is on the tree', people.some(p => p.id === 'theophilus-crosby' && !p.isLiving));
+check('no living person has a street pin', !places.some(p => p.precision === 'address' && (p.events || []).some(e => e.personIds.some(id => living.some(l => l.id === id)))));
 check('Denver is a town pin, not a Colorado area', places.some(p => p.id === 'denver-co' && p.drawAs === 'pin') && !places.some(p => p.id === 'colorado'));
 check('Hillside Cemetery is on the map', places.some(p => p.id === 'hillside-cemetery-vt' && p.drawAs === 'pin'));
 check('a Nova Scotia village is a soft circle', places.some(p => p.id === 'norwood-ns' && p.drawAs === 'halo'));
 
-const html = ['index.html', 'crosby.html', 'magwire.html', 'farr.html', 'richardson.html', 'spaulding.html', 'research.html', 'family-tree.html', 'map.html', 'discoveries.html']
+const html = ['index.html', 'crosby.html', 'magwire.html', 'farr.html', 'richardson.html', 'spaulding.html', 'pratt.html', 'research.html', 'family-tree.html', 'map.html', 'discoveries.html']
   .map(f => fs.readFileSync(path.join(dist, f), 'utf8')).join('\n');
 check('no em dash or en dash', !/[\u2013\u2014]/.test(html));
 
