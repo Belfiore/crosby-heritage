@@ -15,7 +15,7 @@ check('at least 90 discoveries', (hist.entries || []).length >= 90, 'got ' + (hi
 
 const people = JSON.parse(fs.readFileSync(path.join(dist, 'data', 'people.json'), 'utf8')).people;
 const living = people.filter(p => p.isLiving);
-check('six living people', living.length === 6, String(living.length));
+check('seven living people', living.length === 7, String(living.length));
 const banned = ['birth', 'death', 'burial', 'story', 'media', 'residences', 'occupations', 'cardPlace', 'photo'];
 living.forEach(p => {
   banned.forEach(k => check(p.id + ' has no ' + k, p[k] == null || (Array.isArray(p[k]) && p[k].length === 0)));
@@ -25,9 +25,9 @@ living.forEach(p => {
 const places = JSON.parse(fs.readFileSync(path.join(dist, 'data', 'places.json'), 'utf8')).places;
 check('Wells is not a place', !places.some(p => /wells/i.test(p.name)));
 const events = places.reduce((n, p) => n + (p.events || []).length, 0);
-check('103 listed map events (the other placed facts are drawn from people.json)', events === 103, String(events));
-check('72 places', places.length === 72, String(places.length));
-check('street pins are addresses', ['24-roosevelt-ave-chicopee-ma', '276-gregory-st-bridgeport-ct', '63-langdon-st-springfield-ma'].every(id => places.some(p => p.id === id && p.precision === 'address' && p.drawAs === 'pin')));
+check('109 listed map events (the other placed facts are drawn from people.json)', events === 109, String(events));
+check('75 places', places.length === 75, String(places.length));
+check('street pins are addresses', ['24-roosevelt-ave-chicopee-ma', '276-gregory-st-bridgeport-ct', '63-langdon-st-springfield-ma', '346-belmont-ave-springfield-ma', '13-whitcomb-st-springfield-vt'].every(id => places.some(p => p.id === id && p.precision === 'address' && p.drawAs === 'pin')));
 check('Theophilus Crosby is on the tree', people.some(p => p.id === 'theophilus-crosby' && !p.isLiving));
 check('no living person has a street pin', !places.some(p => p.precision === 'address' && (p.events || []).some(e => e.personIds.some(id => living.some(l => l.id === id)))));
 check('Denver is a town pin, not a Colorado area', places.some(p => p.id === 'denver-co' && p.drawAs === 'pin') && !places.some(p => p.id === 'colorado'));
