@@ -153,16 +153,30 @@
       ],
       "spouses": [
         {
-          "id": "gwendolyn-farr-magwire",
+          "id": "matilda-toth",
           "order": 1,
+          "marriageDate": "1940-12-29",
+          "marriageDisplay": "December 29, 1940",
+          "place": "Springfield, VT",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "s93"
+          ],
+          "placeId": "springfield-vt",
+          "note": "This marriage ended in divorce. Howard's 7 January 1961 marriage certificate says second marriage, divorced. The date and court of the divorce are not yet known."
+        },
+        {
+          "id": "gwendolyn-farr-magwire",
+          "order": 2,
           "marriageDate": "1961-01-07",
           "marriageDisplay": "January 7, 1961",
           "place": "Springfield, VT",
-          "confidence": "probable",
+          "confidence": "confirmed",
           "sourceIds": [
             "s01",
             "s10",
-            "s13"
+            "s13",
+            "s94"
           ],
           "placeId": "springfield-vt"
         }
@@ -203,10 +217,10 @@
         "placeId": "oakland-cemetery-springfield-vt"
       },
       "parentLinkConfidence": "confirmed",
-      "story": "Howard Frank Magwire was born on New Year's Day 1919 in Springfield, Vermont, one of twin boys born that morning to Frank A. Magwire and Alice (Bates) Magwire; his twin was Harold Charles. The town's own printed register of births for 1919 lists the two boys one above the other. Howard grew up in a family well known in Springfield: his father ran Magwire's Pharmacy in Springfield for thirty seven years. On October 16, 1940, aged 21, he registered for the draft, living at 13 Whitcomb Street, Springfield, with his mother Mrs. Alice Bates Magwire as the person who would always know his address, and working at the Fellows Gear Shaper Company on River Street. A Veterans Affairs listing shows Army service from August 15, 1943 to January 7, 1946. By 1967 Howard was living in West Springfield, Massachusetts. On January 7, 1961 he married Gwendolyn Farr in Springfield, Vermont, and their daughter Tracy married Rick Crosby. Gwendolyn died before him. Howard died on September 26, 2014 (the Veterans Affairs listing gives the day) and was laid to rest in Oakland Cemetery in Springfield, beside his parents' lot. [^s01] [^s10] [^s13] [^s61] [^s63]",
-      "story_de": "Howard Frank Magwire wurde am Neujahrstag 1919 in Springfield, Vermont, geboren, einer von zwei Zwillingsjungen, die an jenem Morgen als Kinder von Frank A. Magwire und Alice (Bates) Magwire zur Welt kamen; sein Zwilling war Harold Charles. Das eigene gedruckte Geburtsregister der Gemeinde f\u00fcr 1919 f\u00fchrt die beiden Jungen untereinander auf. Howard wuchs in einer in Springfield wohlbekannten Familie auf: sein Vater f\u00fchrte Magwire's Pharmacy in Springfield siebenunddrei\u00dfig Jahre lang. Am 16. Oktober 1940 meldete er sich im Alter von 21 Jahren zur Musterung. Er wohnte in der 13 Whitcomb Street, Springfield, gab seine Mutter Mrs. Alice Bates Magwire als die Person an, die seine Anschrift immer wissen w\u00fcrde, und arbeitete bei der Fellows Gear Shaper Company in der River Street. Ein Eintrag von Veterans Affairs zeigt Armeedienst vom 15. August 1943 bis zum 7. Januar 1946. 1967 wohnte Howard in West Springfield, Massachusetts. Am 7. Januar 1961 heiratete er Gwendolyn Farr in Springfield, Vermont, und die Tochter der beiden, Tracy, heiratete Rick Crosby. Gwendolyn starb vor ihm. Howard starb am 26. September 2014 (der Eintrag von Veterans Affairs nennt den Tag) und wurde im Oakland Cemetery in Springfield beigesetzt, neben der Grabstelle seiner Eltern. [^s01] [^s10] [^s13] [^s61] [^s63]",
-      "summary": "Howard Frank Magwire was born on New Year's Day 1919 in Springfield, Vermont, one of twin boys born that morning to Frank A.",
-      "summary_de": "Howard Frank Magwire wurde am Neujahrstag 1919 in Springfield, Vermont, geboren, einer von zwei Zwillingsjungen, die an jenem Morgen als Kinder von Frank A. zur Welt kamen.",
+      "story": "Howard Frank Magwire was born on New Year's Day 1919 in Springfield, Vermont, one of twin boys born that morning to Frank A. Magwire and Alice (Bates) Magwire; his twin was Harold Charles. The town's own printed register of births for 1919 lists the two boys one above the other. Howard grew up in a family well known in Springfield: his father ran Magwire's Pharmacy in Springfield for thirty seven years. On October 16, 1940, aged 21, he registered for the draft, living at 13 Whitcomb Street, Springfield, with his mother Mrs. Alice Bates Magwire as the person who would always know his address, and working at the Fellows Gear Shaper Company on River Street. On December 29, 1940, still at 13 Whitcomb Street and then working as a painter, he married Matilda Toth in Springfield. It was his first marriage. The minister was Rev. Maxwell L. Clough, Congregational, of Castleton, Vermont. That marriage later ended in divorce; the date and the court are not yet known. A Veterans Affairs listing shows Army service from August 15, 1943 to January 7, 1946. On January 7, 1961, at Springfield, Vermont, he married Gwendolyn Lorraine Farr. The marriage certificate, No. 75, calls the marriage his second and marks him as divorced. He was 41, a draftsman, living at 346 Belmont Avenue, Springfield, Massachusetts. Their daughter Tracy married Rick Crosby. By 1967 Howard was living in West Springfield, Massachusetts. Gwendolyn died before him. Howard died on September 26, 2014 (the Veterans Affairs listing gives the day) and was laid to rest in Oakland Cemetery in Springfield, beside his parents' lot. [^s01] [^s10] [^s13] [^s61] [^s63] [^s93] [^s94]",
+      "story_de": "Howard Frank Magwire wurde am Neujahrstag 1919 in Springfield, Vermont, geboren, einer von zwei Zwillingsjungen, die an jenem Morgen als Kinder von Frank A. Magwire und Alice (Bates) Magwire zur Welt kamen; sein Zwilling war Harold Charles. Das eigene gedruckte Geburtsregister der Gemeinde für 1919 führt die beiden Jungen untereinander auf. Howard wuchs in einer in Springfield wohlbekannten Familie auf: sein Vater führte Magwire's Pharmacy in Springfield siebenunddreißig Jahre lang. Am 16. Oktober 1940 meldete er sich im Alter von 21 Jahren zur Musterung. Er wohnte in der 13 Whitcomb Street, Springfield, gab seine Mutter Mrs. Alice Bates Magwire als die Person an, die seine Anschrift immer wissen würde, und arbeitete bei der Fellows Gear Shaper Company in der River Street. Am 29. Dezember 1940, noch in der 13 Whitcomb Street und damals als Maler tätig, heiratete er Matilda Toth in Springfield. Es war seine erste Ehe. Der Geistliche war Rev. Maxwell L. Clough, kongregational, aus Castleton, Vermont. Diese Ehe endete später durch Scheidung; Datum und Gericht sind noch nicht bekannt. Ein Eintrag von Veterans Affairs zeigt Armeedienst vom 15. August 1943 bis zum 7. Januar 1946. Am 7. Januar 1961 heiratete er in Springfield, Vermont, Gwendolyn Lorraine Farr. Die Heiratsurkunde Nr. 75 bezeichnet die Ehe als seine zweite und kennzeichnet ihn als geschieden. Er war 41 Jahre alt, technischer Zeichner, und wohnte in der 346 Belmont Avenue, Springfield, Massachusetts. Die Tochter der beiden, Tracy, heiratete Rick Crosby. 1967 wohnte Howard in West Springfield, Massachusetts. Gwendolyn starb vor ihm. Howard starb am 26. September 2014 (der Eintrag von Veterans Affairs nennt den Tag) und wurde im Oakland Cemetery in Springfield beigesetzt, neben der Grabstelle seiner Eltern. [^s01] [^s10] [^s13] [^s61] [^s63] [^s93] [^s94]",
+      "summary": "Howard Frank Magwire was born on New Year's Day 1919 in Springfield, Vermont, twin of Harold Charles. He first married Matilda Toth in 1940; that marriage ended in divorce. On January 7, 1961 he married Gwendolyn Farr in Springfield, and their daughter Tracy married Rick Crosby. He died on September 26, 2014 and is buried in Oakland Cemetery.",
+      "summary_de": "Howard Frank Magwire wurde am Neujahrstag 1919 in Springfield, Vermont, geboren, Zwilling von Harold Charles. 1940 heiratete er zuerst Matilda Toth; diese Ehe endete durch Scheidung. Am 7. Januar 1961 heiratete er Gwendolyn Farr in Springfield, und die Tochter der beiden, Tracy, heiratete Rick Crosby. Er starb am 26. September 2014 und liegt auf dem Oakland Cemetery begraben.",
       "relatedPages": [
         {
           "url": "magwire.html",
@@ -222,9 +236,9 @@
           "file": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-zoom.jpg",
           "thumb": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-zoom.jpg",
           "caption": "Springfield VT births, January 1919: lines for 1 Jan, sons Harold Charles and Howard Frank, father Frank A. Magwire",
-          "caption_de": "Geburten Springfield VT, Januar 1919: Zeilen f\u00fcr den 1. Januar, S\u00f6hne Harold Charles und Howard Frank, Vater Frank A. Magwire",
+          "caption_de": "Geburten Springfield VT, Januar 1919: Zeilen für den 1. Januar, Söhne Harold Charles und Howard Frank, Vater Frank A. Magwire",
           "alt": "Springfield VT births, January 1919: lines for 1 Jan, sons Harold Charles and Howard Frank, father Frank A. Magwire",
-          "alt_de": "Geburten Springfield VT, Januar 1919: Zeilen f\u00fcr den 1. Januar, S\u00f6hne Harold Charles und Howard Frank, Vater Frank A. Magwire",
+          "alt_de": "Geburten Springfield VT, Januar 1919: Zeilen für den 1. Januar, Söhne Harold Charles und Howard Frank, Vater Frank A. Magwire",
           "sourceId": "s01"
         },
         {
@@ -232,9 +246,9 @@
           "file": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-highlighted.jpg",
           "thumb": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-zoom.jpg",
           "caption": "Full page, with the entry marked: Springfield VT births, January 1919: lines for 1 Jan, sons Harold Charles and Howard Frank, father Frank A. Magwire",
-          "caption_de": "Ganze Seite, der Eintrag ist markiert: Geburten Springfield VT, Januar 1919: Zeilen f\u00fcr den 1. Januar, S\u00f6hne Harold Charles und Howard Frank, Vater Frank A. Magwire",
+          "caption_de": "Ganze Seite, der Eintrag ist markiert: Geburten Springfield VT, Januar 1919: Zeilen für den 1. Januar, Söhne Harold Charles und Howard Frank, Vater Frank A. Magwire",
           "alt": "Full record page with the entry marked. Springfield VT births, January 1919: lines for 1 Jan, sons Harold Charles and Howard Frank, father Frank A. Magwire",
-          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. Geburten Springfield VT, Januar 1919: Zeilen f\u00fcr den 1. Jan., S\u00f6hne Harold Charles und Howard Frank, Vater Frank A. Magwire",
+          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. Geburten Springfield VT, Januar 1919: Zeilen für den 1. Jan., Söhne Harold Charles und Howard Frank, Vater Frank A. Magwire",
           "sourceId": "s01"
         },
         {
@@ -262,9 +276,9 @@
           "file": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-back-ancestry-zoom.jpg",
           "thumb": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-back-ancestry-zoom.jpg",
           "caption": "Back of the 1940 draft card: Howard Frank Magwire, 5 feet 8 inches, 130 pounds, blue eyes, brown hair, October 16, 1940, Local Board 2, Windsor County",
-          "caption_de": "R\u00fcckseite der Musterungskarte von 1940: Howard Frank Magwire, 5 Fu\u00df 8 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
+          "caption_de": "Rückseite der Musterungskarte von 1940: Howard Frank Magwire, 5 Fuß 8 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
           "alt": "Back of the 1940 draft card: Howard Frank Magwire, 5 feet 8 inches, 130 pounds, blue eyes, brown hair, October 16, 1940, Local Board 2, Windsor County",
-          "alt_de": "R\u00fcckseite der Musterungskarte von 1940: Howard Frank Magwire, 5 Fu\u00df 8 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
+          "alt_de": "Rückseite der Musterungskarte von 1940: Howard Frank Magwire, 5 Fuß 8 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
           "sourceId": "s61"
         },
         {
@@ -272,21 +286,72 @@
           "file": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-back-ancestry-highlighted.jpg",
           "thumb": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-back-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: Back of the 1940 draft card: Howard Frank Magwire, 5 feet 8 inches, 130 pounds, blue eyes, brown hair, October 16, 1940, Local Board 2, Windsor County",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: R\u00fcckseite der Musterungskarte von 1940: Howard Frank Magwire, 5 Fu\u00df 8 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Rückseite der Musterungskarte von 1940: Howard Frank Magwire, 5 Fuß 8 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
           "alt": "Full record with the entry marked. Back of the 1940 draft card: Howard Frank Magwire, 5 feet 8 inches, 130 pounds, blue eyes, brown hair, October 16, 1940, Local Board 2, Windsor County",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. R\u00fcckseite der Musterungskarte von 1940: Howard Frank Magwire, 5 Fu\u00df 8 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Rückseite der Musterungskarte von 1940: Howard Frank Magwire, 5 Fuß 8 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
           "sourceId": "s61"
+        },
+        {
+          "type": "document",
+          "file": "images/records/1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-zoom.jpg",
+          "thumb": "images/records/1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-zoom.jpg",
+          "caption": "Vermont marriage-groom card, December 29, 1940: Howard Frank Magwire, 21, painter, 13 Whitcomb Street, Springfield, first marriage, to Matilda Toth; officiant Rev. Maxwell L. Clough, Congregational, of Castleton",
+          "caption_de": "Vermont-Bräutigamskarte, 29. Dezember 1940: Howard Frank Magwire, 21, Maler, 13 Whitcomb Street, Springfield, erste Ehe, mit Matilda Toth; Geistlicher Rev. Maxwell L. Clough, kongregational, aus Castleton",
+          "alt": "Vermont marriage-groom card, December 29, 1940: Howard Frank Magwire, 21, painter, 13 Whitcomb Street, first marriage, to Matilda Toth",
+          "alt_de": "Vermont-Bräutigamskarte, 29. Dezember 1940: Howard Frank Magwire, 21, Maler, 13 Whitcomb Street, erste Ehe, mit Matilda Toth",
+          "sourceId": "s93"
+        },
+        {
+          "type": "document",
+          "file": "images/records/1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-highlighted.jpg",
+          "thumb": "images/records/1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-zoom.jpg",
+          "caption": "Full card, with the entry marked: Vermont marriage-groom card, December 29, 1940, Howard Frank Magwire and Matilda Toth, Springfield, image 5702 of 9866",
+          "caption_de": "Ganze Karte, der Eintrag ist markiert: Vermont-Bräutigamskarte, 29. Dezember 1940, Howard Frank Magwire und Matilda Toth, Springfield, Bild 5702 von 9866",
+          "alt": "Full record page with the entry marked. Vermont marriage-groom card, December 29, 1940: Howard Frank Magwire and Matilda Toth",
+          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. Vermont-Bräutigamskarte, 29. Dezember 1940: Howard Frank Magwire und Matilda Toth",
+          "sourceId": "s93"
+        },
+        {
+          "type": "document",
+          "file": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg",
+          "thumb": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg",
+          "caption": "Vermont marriage certificate No. 75, January 7, 1961: Howard Frank Magwire, 41, draftsman, 346 Belmont Avenue, Springfield, Massachusetts, second marriage, divorced; Gwendolyn Lorraine Farr, 33, dietary assistant, 6 Bridge Street, Springfield, Vermont, first marriage",
+          "caption_de": "Vermont-Heiratsurkunde Nr. 75, 7. Januar 1961: Howard Frank Magwire, 41, technischer Zeichner, 346 Belmont Avenue, Springfield, Massachusetts, zweite Ehe, geschieden; Gwendolyn Lorraine Farr, 33, Diätassistentin, 6 Bridge Street, Springfield, Vermont, erste Ehe",
+          "alt": "Vermont marriage certificate No. 75, January 7, 1961: Howard Frank Magwire, second marriage, divorced, and Gwendolyn Lorraine Farr, first marriage",
+          "alt_de": "Vermont-Heiratsurkunde Nr. 75, 7. Januar 1961: Howard Frank Magwire, zweite Ehe, geschieden, und Gwendolyn Lorraine Farr, erste Ehe",
+          "sourceId": "s94"
+        },
+        {
+          "type": "document",
+          "file": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-highlighted.jpg",
+          "thumb": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg",
+          "caption": "Full certificate, with the entry marked: Vermont marriage certificate No. 75, January 7, 1961, Springfield, image 2390 of 6225",
+          "caption_de": "Ganze Urkunde, der Eintrag ist markiert: Vermont-Heiratsurkunde Nr. 75, 7. Januar 1961, Springfield, Bild 2390 von 6225",
+          "alt": "Full record page with the entry marked. Vermont marriage certificate No. 75, January 7, 1961: Howard Frank Magwire and Gwendolyn Lorraine Farr",
+          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. Vermont-Heiratsurkunde Nr. 75, 7. Januar 1961: Howard Frank Magwire und Gwendolyn Lorraine Farr",
+          "sourceId": "s94"
         }
       ],
       "residences": [
         {
           "place": "Springfield, Vermont",
-          "placeId": "springfield-vt",
+          "placeId": "13-whitcomb-st-springfield-vt",
           "address": "13 Whitcomb Street",
           "years": "1940",
           "confidence": "confirmed",
           "sourceIds": [
-            "s61"
+            "s61",
+            "s93"
+          ]
+        },
+        {
+          "place": "Springfield, Massachusetts",
+          "placeId": "346-belmont-ave-springfield-ma",
+          "address": "346 Belmont Avenue",
+          "years": "1960 to 1961",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "s94"
           ]
         }
       ],
@@ -295,10 +360,21 @@
           "title": "Worker, Fellows Gear Shaper Company",
           "title_de": "Arbeiter, Fellows Gear Shaper Company",
           "place": "78 River Street, Springfield, Vermont",
-          "years": "1940",
+          "years": "October 1940",
           "confidence": "confirmed",
           "sourceIds": [
             "s61"
+          ],
+          "placeId": "springfield-vt"
+        },
+        {
+          "title": "Painter",
+          "title_de": "Maler",
+          "place": "Springfield, Vermont",
+          "years": "December 1940",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "s93"
           ],
           "placeId": "springfield-vt"
         },
@@ -311,6 +387,17 @@
             "s63"
           ],
           "note": "From the Veterans Affairs BIRLS listing: entered the Army on August 15, 1943 and was separated on January 7, 1946."
+        },
+        {
+          "title": "Draftsman",
+          "title_de": "Technischer Zeichner",
+          "place": "Springfield, Massachusetts",
+          "years": "1961",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "s94"
+          ],
+          "placeId": "346-belmont-ave-springfield-ma"
         }
       ],
       "facts": [
@@ -318,13 +405,35 @@
           "label": "1940 description",
           "label_de": "Beschreibung von 1940",
           "value": "On his draft card of October 16, 1940, aged 21, he was 5 feet 8 inches, 130 pounds, with blue eyes and brown hair.",
-          "value_de": "Auf seiner Musterungskarte vom 16. Oktober 1940, im Alter von 21 Jahren, war er 5 Fu\u00df 8 Zoll gro\u00df und 130 Pfund schwer, mit blauen Augen und braunem Haar.",
+          "value_de": "Auf seiner Musterungskarte vom 16. Oktober 1940, im Alter von 21 Jahren, war er 5 Fuß 8 Zoll groß und 130 Pfund schwer, mit blauen Augen und braunem Haar.",
           "confidence": "confirmed",
           "sourceIds": [
             "s61"
           ]
         }
       ]
+    },
+    {
+      "id": "matilda-toth",
+      "displayName": "Matilda Toth",
+      "givenNames": "Matilda",
+      "surname": "Toth",
+      "sex": "F",
+      "generation": 10,
+      "isLiving": true,
+      "parents": [],
+      "children": [],
+      "spouses": [
+        {
+          "id": "howard-frank-magwire",
+          "order": 1,
+          "confidence": "confirmed"
+        }
+      ],
+      "disambiguator": "First wife of Howard Frank Magwire",
+      "disambiguator_de": "Erste Ehefrau von Howard Frank Magwire",
+      "summary": "First wife of Howard Frank Magwire.",
+      "summary_de": "Erste Ehefrau von Howard Frank Magwire."
     },
     {
       "id": "gwendolyn-farr-magwire",
@@ -348,11 +457,12 @@
           "marriageDate": "1961-01-07",
           "marriageDisplay": "January 7, 1961",
           "place": "Springfield, VT",
-          "confidence": "probable",
+          "confidence": "confirmed",
           "sourceIds": [
             "s36",
             "s27",
-            "s10"
+            "s10",
+            "s94"
           ],
           "placeId": "springfield-vt"
         }
@@ -391,8 +501,8 @@
         ]
       },
       "parentLinkConfidence": "confirmed",
-      "story": "Gwendolyn Farr was born in Springfield, Vermont, in 1927, a daughter of Harry James Farr and Mary Abbie (West) Farr; her brother Richard's 2009 obituary names those parents. Family tradition: West cousins remembered summer visits with Aunt Abby and Uncle Harry. That memory is not on the map. On January 7, 1961 she married Howard Frank Magwire in Springfield, and they made their home in West Springfield, Massachusetts. Their daughter is Tracy Jo Crosby. Gwen loved quilting, knitting and sewing, walks with her husband and coffee with friends, and was remembered for her ever present smile. After many years of congestive heart failure she died at Suffield, Connecticut, on September 6, 2009, after 48 years of marriage. Services were private. [^s36] [^s27] [^s10] Her Vermont birth record, found in November 2026, confirms that she was born on July 1, 1927 at Springfield Hospital, the first child of Harry J. Farr and M. Abbie West. [^s50]",
-      "story_de": "Gwendolyn Farr wurde 1927 in Springfield, Vermont, geboren, eine Tochter von Harry James Farr und Mary Abbie (West) Farr; der Nachruf ihres Bruders Richard von 2009 nennt diese Eltern. Familientradition: Cousinen und Cousins der Familie West erinnerten sich an Sommerbesuche bei Tante Abby und Onkel Harry. Diese Erinnerung ist nicht auf der Karte. Am 7. Januar 1961 heiratete sie Howard Frank Magwire in Springfield, und sie machten West Springfield, Massachusetts, zu ihrem Zuhause. Die Tochter der beiden ist Tracy Jo Crosby. Gwen liebte Quilten, Stricken und N\u00e4hen, Spazierg\u00e4nge mit ihrem Mann und Kaffee mit Freunden und wurde wegen ihres stets vorhandenen L\u00e4chelns in Erinnerung behalten. Nach vielen Jahren der kongestiven Herzinsuffizienz starb sie am 6. September 2009 in Suffield, Connecticut, nach 48 Ehejahren. Die Trauerfeier war privat. [^s36] [^s27] [^s10] Ihr Geburtsbeleg aus Vermont, gefunden im November 2026, best\u00e4tigt, dass sie am 1. Juli 1927 im Springfield Hospital geboren wurde, als erstes Kind von Harry J. Farr und M. Abbie West. [^s50]",
+      "story": "Gwendolyn Farr was born in Springfield, Vermont, in 1927, a daughter of Harry James Farr and Mary Abbie (West) Farr; her brother Richard's 2009 obituary names those parents. Family tradition: West cousins remembered summer visits with Aunt Abby and Uncle Harry. That memory is not on the map. On January 7, 1961 she married Howard Frank Magwire in Springfield. The marriage certificate, No. 75, says this was her first marriage. She was 33, a dietary assistant, living at 6 Bridge Street, Springfield, Vermont. The license was issued on December 21, 1960, and the officiant was Rev. Charles P. Calcagni, Congregational. The certificate also names her mother as Mary Abbie West, born in Peru, Vermont. They later made their home in West Springfield, Massachusetts. Their daughter is Tracy Jo Crosby. Gwen loved quilting, knitting and sewing, walks with her husband and coffee with friends, and was remembered for her ever present smile. After many years of congestive heart failure she died at Suffield, Connecticut, on September 6, 2009, after 48 years of marriage. Services were private. [^s36] [^s27] [^s10] Her Vermont birth record, found in November 2026, confirms that she was born on July 1, 1927 at Springfield Hospital, the first child of Harry J. Farr and M. Abbie West. [^s50] [^s94]",
+      "story_de": "Gwendolyn Farr wurde 1927 in Springfield, Vermont, geboren, eine Tochter von Harry James Farr und Mary Abbie (West) Farr; der Nachruf ihres Bruders Richard von 2009 nennt diese Eltern. Familientradition: Cousinen und Cousins der Familie West erinnerten sich an Sommerbesuche bei Tante Abby und Onkel Harry. Diese Erinnerung ist nicht auf der Karte. Am 7. Januar 1961 heiratete sie Howard Frank Magwire in Springfield. Die Heiratsurkunde Nr. 75 bezeichnet dies als ihre erste Ehe. Sie war 33 Jahre alt, Diätassistentin, und wohnte in der 6 Bridge Street, Springfield, Vermont. Die Lizenz wurde am 21. Dezember 1960 ausgestellt, und der Geistliche war Rev. Charles P. Calcagni, kongregational. Die Urkunde nennt auch ihre Mutter als Mary Abbie West, geboren in Peru, Vermont. Später machten sie West Springfield, Massachusetts, zu ihrem Zuhause. Die Tochter der beiden ist Tracy Jo Crosby. Gwen liebte Quilten, Stricken und Nähen, Spaziergänge mit ihrem Mann und Kaffee mit Freunden und wurde wegen ihres stets vorhandenen Lächelns in Erinnerung behalten. Nach vielen Jahren der kongestiven Herzinsuffizienz starb sie am 6. September 2009 in Suffield, Connecticut, nach 48 Ehejahren. Die Trauerfeier war privat. [^s36] [^s27] [^s10] Ihr Geburtsbeleg aus Vermont, gefunden im November 2026, bestätigt, dass sie am 1. Juli 1927 im Springfield Hospital geboren wurde, als erstes Kind von Harry J. Farr und M. Abbie West. [^s50] [^s94]",
       "summary": "Gwendolyn Farr was born in Springfield, Vermont, in 1927, a daughter of Harry James Farr and Mary Abbie (West) Farr; her brother Richard's 2009 obituary names those parents.",
       "summary_de": "Gwendolyn Farr wurde 1927 in Springfield, Vermont, geboren, eine Tochter von Harry James Farr und Mary Abbie (West) Farr; der Nachruf ihres Bruders Richard von 2009 nennt diese Eltern.",
       "relatedPages": [
@@ -410,9 +520,9 @@
           "file": "images/records/1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry-zoom.jpg",
           "thumb": "images/records/1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry-zoom.jpg",
           "caption": "Vermont birth card, Springfield Hospital, July 1, 1927: Farr, Gwendolyn Lorraine, first child; father Harry J. Farr, city mail carrier, born Denver; mother M. Abbie West, born Peru, Vt.",
-          "caption_de": "Geburtskarte Vermont, Springfield Hospital, 1. Juli 1927: Farr, Gwendolyn Lorraine, erstes Kind; Vater Harry J. Farr, st\u00e4dtischer Brieftr\u00e4ger, geboren Denver; Mutter M. Abbie West, geboren Peru, Vt.",
+          "caption_de": "Geburtskarte Vermont, Springfield Hospital, 1. Juli 1927: Farr, Gwendolyn Lorraine, erstes Kind; Vater Harry J. Farr, städtischer Briefträger, geboren Denver; Mutter M. Abbie West, geboren Peru, Vt.",
           "alt": "Vermont birth card, Springfield Hospital, July 1, 1927: Farr, Gwendolyn Lorraine, first child; father Harry J. Farr, city mail carrier, born Denver; mother M. Abbie West, born Peru, Vt.",
-          "alt_de": "Geburtskarte Vermont, Springfield Hospital, 1. Juli 1927: Farr, Gwendolyn Lorraine, erstes Kind; Vater Harry J. Farr, st\u00e4dtischer Brieftr\u00e4ger, geboren Denver; Mutter M. Abbie West, geboren Peru, Vt.",
+          "alt_de": "Geburtskarte Vermont, Springfield Hospital, 1. Juli 1927: Farr, Gwendolyn Lorraine, erstes Kind; Vater Harry J. Farr, städtischer Briefträger, geboren Denver; Mutter M. Abbie West, geboren Peru, Vt.",
           "sourceId": "s50"
         },
         {
@@ -420,10 +530,55 @@
           "file": "images/records/1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry-highlighted.jpg",
           "thumb": "images/records/1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: Vermont birth card, Springfield Hospital, July 1, 1927: Farr, Gwendolyn Lorraine, first child; father Harry J. Farr, city mail carrier, born Denver; mother M. Abbie West, born Peru, Vt.",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Geburtskarte von Vermont, Springfield Hospital, 1. Juli 1927: Farr, Gwendolyn Lorraine, erstes Kind; Vater Harry J. Farr, st\u00e4dtischer Brieftr\u00e4ger, geboren Denver; Mutter M. Abbie West, geboren Peru, Vt.",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Geburtskarte von Vermont, Springfield Hospital, 1. Juli 1927: Farr, Gwendolyn Lorraine, erstes Kind; Vater Harry J. Farr, städtischer Briefträger, geboren Denver; Mutter M. Abbie West, geboren Peru, Vt.",
           "alt": "Full record with the entry marked. Vermont birth card, Springfield Hospital, July 1, 1927: Farr, Gwendolyn Lorraine, first child; father Harry J. Farr, city mail carrier, born Denver; mother M. Abbie West, born Peru, Vt.",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Geburtskarte Vermont, Springfield Hospital, 1. Juli 1927: Farr, Gwendolyn Lorraine, erstes Kind; Vater Harry J. Farr, st\u00e4dtischer Brieftr\u00e4ger, geboren in Denver; Mutter M. Abbie West, geboren in Peru, Vt.",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Geburtskarte Vermont, Springfield Hospital, 1. Juli 1927: Farr, Gwendolyn Lorraine, erstes Kind; Vater Harry J. Farr, städtischer Briefträger, geboren in Denver; Mutter M. Abbie West, geboren in Peru, Vt.",
           "sourceId": "s50"
+        },
+        {
+          "type": "document",
+          "file": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg",
+          "thumb": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg",
+          "caption": "Vermont marriage certificate No. 75, January 7, 1961: Gwendolyn Lorraine Farr, 33, dietary assistant, 6 Bridge Street, Springfield, Vermont, first marriage, to Howard Frank Magwire",
+          "caption_de": "Vermont-Heiratsurkunde Nr. 75, 7. Januar 1961: Gwendolyn Lorraine Farr, 33, Diätassistentin, 6 Bridge Street, Springfield, Vermont, erste Ehe, mit Howard Frank Magwire",
+          "alt": "Vermont marriage certificate No. 75, January 7, 1961: Gwendolyn Lorraine Farr, first marriage, to Howard Frank Magwire",
+          "alt_de": "Vermont-Heiratsurkunde Nr. 75, 7. Januar 1961: Gwendolyn Lorraine Farr, erste Ehe, mit Howard Frank Magwire",
+          "sourceId": "s94"
+        },
+        {
+          "type": "document",
+          "file": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-highlighted.jpg",
+          "thumb": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg",
+          "caption": "Full certificate, with the entry marked: Vermont marriage certificate No. 75, January 7, 1961, Springfield, image 2390 of 6225",
+          "caption_de": "Ganze Urkunde, der Eintrag ist markiert: Vermont-Heiratsurkunde Nr. 75, 7. Januar 1961, Springfield, Bild 2390 von 6225",
+          "alt": "Full record page with the entry marked. Vermont marriage certificate No. 75, January 7, 1961: Howard Frank Magwire and Gwendolyn Lorraine Farr",
+          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. Vermont-Heiratsurkunde Nr. 75, 7. Januar 1961: Howard Frank Magwire und Gwendolyn Lorraine Farr",
+          "sourceId": "s94"
+        }
+      ],
+      "residences": [
+        {
+          "place": "Springfield, Vermont",
+          "placeId": "6-bridge-st-springfield-vt",
+          "address": "6 Bridge Street",
+          "years": "1960 to 1961",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "s94"
+          ]
+        }
+      ],
+      "occupations": [
+        {
+          "title": "Dietary assistant",
+          "title_de": "Diätassistentin",
+          "place": "Springfield, Vermont",
+          "years": "1960 to 1961",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "s94"
+          ],
+          "placeId": "springfield-vt"
         }
       ]
     },
@@ -497,8 +652,8 @@
         "placeId": "oakland-cemetery-springfield-vt"
       },
       "parentLinkConfidence": "probable",
-      "story": "Frank Albert Magwire was born on February 14, 1889 in Springfield, Vermont, the son of Albert A. Magwire and Alice Jenny (Spaulding) Magwire. He graduated from Springfield High School in 1909 and on July 10, 1912 he married Alice Evadna Bates in Springfield; the marriage appears in the town's printed register for that year. In June 1917 he registered for the draft at Woodsville, New Hampshire, aged 28, as a druggist supporting a wife and one child, and described as short and slender with light gray eyes and brown hair. He trained as a pharmacist and registered in Vermont, and in 1914, while working in Charlestown, New Hampshire, just across the Connecticut River, he was granted a New Hampshire license by reciprocity. For thirty seven years Frank owned and ran Magwire's Pharmacy in Springfield, retiring in 1954. In 1940 he kept three state licensed pinball machines in the store, and when the village demanded its own large license fee he paid under protest and sued; in January 1941 the Vermont Supreme Court reversed the dismissal of his suit and sent it back for trial. He belonged to St. John's Lodge No. 41 F&AM and Independent Order of Odd Fellows Lodge No. 42 for more than fifty years, was a 32nd Degree Mason and a member of Mt. Sinai Shrine in Montpelier. Frank and Alice raised three sons: Raymond (born 1913) and the twins Harold and Howard (born January 1, 1919). Frank died at Springfield Hospital on October 8, 1967 and was buried in Oakland Cemetery. [^s02] [^s13] [^s18] [^s43] [^s53] In October 1940 all three of his sons named him or his wife as the person who would always know their address, at 13 Whitcomb Street, Springfield. [^s60] [^s61] [^s62]",
-      "story_de": "Frank Albert Magwire wurde am 14. Februar 1889 in Springfield, Vermont, geboren, der Sohn von Albert A. Magwire und Alice Jenny (Spaulding) Magwire. Er schloss 1909 die Springfield High School ab und heiratete am 10. Juli 1912 in Springfield Alice Evadna Bates; die Eheschlie\u00dfung erscheint im gedruckten Register der Town f\u00fcr jenes Jahr. Im Juni 1917 meldete er sich in Woodsville, New Hampshire, im Alter von 28 Jahren zur Musterung, als Apotheker, der eine Ehefrau und ein Kind unterhielt, und wurde als klein und schlank beschrieben, mit hellgrauen Augen und braunem Haar. Er wurde zum Apotheker ausgebildet und lie\u00df sich in Vermont registrieren, und 1914, w\u00e4hrend er in Charlestown, New Hampshire, unmittelbar jenseits des Connecticut River arbeitete, erhielt er durch Gegenseitigkeit eine Zulassung von New Hampshire. Siebenunddrei\u00dfig Jahre lang besa\u00df und betrieb Frank Magwire's Pharmacy in Springfield und ging 1954 in den Ruhestand. 1940 hielt er drei vom Bundesstaat zugelassene Flipperautomaten im Laden, und als das Dorf eine eigene hohe Lizenzgeb\u00fchr verlangte, zahlte er unter Protest und klagte; im Januar 1941 hob der Vermont Supreme Court die Abweisung seiner Klage auf und verwies die Sache zur Verhandlung zur\u00fcck. Er geh\u00f6rte mehr als f\u00fcnfzig Jahre der St. John's Lodge No. 41 F&AM und der Independent Order of Odd Fellows Lodge No. 42 an, war Freimaurer des 32. Grades und Mitglied im Mt. Sinai Shrine in Montpelier. Frank und Alice zogen drei S\u00f6hne gro\u00df: Raymond (geboren 1913) und die Zwillinge Harold und Howard (geboren am 1. Januar 1919). Frank starb am 8. Oktober 1967 im Springfield Hospital und wurde auf dem Oakland Cemetery beigesetzt. [^s02] [^s13] [^s18] [^s43] [^s53] Im Oktober 1940 nannten alle drei seiner S\u00f6hne ihn oder seine Ehefrau, 13 Whitcomb Street, Springfield, als die Person, die ihre Anschrift immer kennen w\u00fcrde. [^s60] [^s61] [^s62]",
+      "story": "Frank Albert Magwire was born on February 14, 1889 in Springfield, Vermont, the son of Albert A. Magwire and Alice Jenny (Spaulding) Magwire. He graduated from Springfield High School in 1909 and on July 10, 1912 he married Alice Evadna Bates in Springfield; the marriage appears in the town's printed register for that year. In June 1917 he registered for the draft at Woodsville, New Hampshire, aged 28, as a druggist supporting a wife and one child, and described as short and slender with light gray eyes and brown hair. He trained as a pharmacist and registered in Vermont, and in 1914, while working in Charlestown, New Hampshire, just across the Connecticut River, he was granted a New Hampshire license by reciprocity. For thirty seven years Frank owned and ran Magwire's Pharmacy in Springfield, retiring in 1954. In 1940 he kept three state licensed pinball machines in the store, and when the village demanded its own large license fee he paid under protest and sued; in January 1941 the Vermont Supreme Court reversed the dismissal of his suit and sent it back for trial. He belonged to St. John's Lodge No. 41 F&AM and Independent Order of Odd Fellows Lodge No. 42 for more than fifty years, was a 32nd Degree Mason and a member of Mt. Sinai Shrine in Montpelier. Frank and Alice raised three sons: Raymond (born 1913) and the twins Harold and Howard (born January 1, 1919). Frank died at Springfield Hospital on October 8, 1967 and was buried in Oakland Cemetery. [^s02] [^s13] [^s18] [^s43] [^s53] In October 1940 all three of his sons named him or his wife as the person who would always know their address, at 13 Whitcomb Street, Springfield. [^s60] [^s61] [^s62] In April 1950 Frank, then 61, was still at 13 Whitcomb Street, a pharmacist in his own retail drug store, living with Alice and a lodger, Claribel Moye, a high school history teacher. Their sons were not in the household. [^s95]",
+      "story_de": "Frank Albert Magwire wurde am 14. Februar 1889 in Springfield, Vermont, geboren, der Sohn von Albert A. Magwire und Alice Jenny (Spaulding) Magwire. Er schloss 1909 die Springfield High School ab und heiratete am 10. Juli 1912 in Springfield Alice Evadna Bates; die Eheschließung erscheint im gedruckten Register der Town für jenes Jahr. Im Juni 1917 meldete er sich in Woodsville, New Hampshire, im Alter von 28 Jahren zur Musterung, als Apotheker, der eine Ehefrau und ein Kind unterhielt, und wurde als klein und schlank beschrieben, mit hellgrauen Augen und braunem Haar. Er wurde zum Apotheker ausgebildet und ließ sich in Vermont registrieren, und 1914, während er in Charlestown, New Hampshire, unmittelbar jenseits des Connecticut River arbeitete, erhielt er durch Gegenseitigkeit eine Zulassung von New Hampshire. Siebenunddreißig Jahre lang besaß und betrieb Frank Magwire's Pharmacy in Springfield und ging 1954 in den Ruhestand. 1940 hielt er drei vom Bundesstaat zugelassene Flipperautomaten im Laden, und als das Dorf eine eigene hohe Lizenzgebühr verlangte, zahlte er unter Protest und klagte; im Januar 1941 hob der Vermont Supreme Court die Abweisung seiner Klage auf und verwies die Sache zur Verhandlung zurück. Er gehörte mehr als fünfzig Jahre der St. John's Lodge No. 41 F&AM und der Independent Order of Odd Fellows Lodge No. 42 an, war Freimaurer des 32. Grades und Mitglied im Mt. Sinai Shrine in Montpelier. Frank und Alice zogen drei Söhne groß: Raymond (geboren 1913) und die Zwillinge Harold und Howard (geboren am 1. Januar 1919). Frank starb am 8. Oktober 1967 im Springfield Hospital und wurde auf dem Oakland Cemetery beigesetzt. [^s02] [^s13] [^s18] [^s43] [^s53] Im Oktober 1940 nannten alle drei seiner Söhne ihn oder seine Ehefrau, 13 Whitcomb Street, Springfield, als die Person, die ihre Anschrift immer kennen würde. [^s60] [^s61] [^s62] Im April 1950 wohnte Frank, damals 61 Jahre alt, noch in der 13 Whitcomb Street, Apotheker in seiner eigenen Drogerie, mit Alice und einer Untermieterin, Claribel Moye, einer Geschichtslehrerin an der High School. Die Söhne waren nicht im Haushalt. [^s95]",
       "summary": "Frank Albert Magwire was born on February 14, 1889 in Springfield, Vermont, the son of Albert A.",
       "summary_de": "Frank Albert Magwire wurde am 14. Februar 1889 in Springfield, Vermont, als Sohn von Albert A. geboren.",
       "relatedPages": [
@@ -550,7 +705,7 @@
           "label": "Vermont Supreme Court, 1941",
           "label_de": "Vermont Supreme Court, 1941",
           "value": "Frank Magwire sued the Village of Springfield over a license fee on pinball machines at Magwire's Pharmacy. In January 1941 the court reversed the dismissal and sent the civil case back for trial.",
-          "value_de": "Frank Magwire verklagte das Village of Springfield wegen einer Lizenzgeb\u00fchr f\u00fcr Flipperautomaten in Magwire's Pharmacy. Im Januar 1941 hob das Gericht die Abweisung auf und verwies die Zivilsache zur Verhandlung zur\u00fcck.",
+          "value_de": "Frank Magwire verklagte das Village of Springfield wegen einer Lizenzgebühr für Flipperautomaten in Magwire's Pharmacy. Im Januar 1941 hob das Gericht die Abweisung auf und verwies die Zivilsache zur Verhandlung zurück.",
           "confidence": "confirmed",
           "sourceIds": [
             "s37"
@@ -598,6 +753,26 @@
           "alt": "Full record with the entry marked. 1917 draft card: Frank Albert Magwire, Woodsville, New Hampshire, born February 14, 1889, Springfield, Vt., druggist, supporting wife and child",
           "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Musterungskarte 1917: Frank Albert Magwire, Woodsville, New Hampshire, geboren am 14. Februar 1889, Springfield, Vt., druggist (Apotheker), versorgt Ehefrau und Kind",
           "sourceId": "s53"
+        },
+        {
+          "type": "document",
+          "file": "images/records/1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-zoom.jpg",
+          "thumb": "images/records/1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-zoom.jpg",
+          "caption": "1950 census, Springfield, Vermont, ED 14-37, sheet 9, lines 17 to 19: 13 Whitcomb Street, Frank A. Magwire, 61, pharmacist, with wife Alice B., 60, and lodger Claribel Moye",
+          "caption_de": "Volkszählung 1950, Springfield, Vermont, ED 14-37, Blatt 9, Zeilen 17 bis 19: 13 Whitcomb Street, Frank A. Magwire, 61, Apotheker, mit Ehefrau Alice B., 60, und Untermieterin Claribel Moye",
+          "alt": "1950 census, Springfield, Vermont, ED 14-37, sheet 9, lines 17 to 19: 13 Whitcomb Street, household of Frank A. Magwire",
+          "alt_de": "Volkszählung 1950, Springfield, Vermont, ED 14-37, Blatt 9, Zeilen 17 bis 19: 13 Whitcomb Street, Haushalt von Frank A. Magwire",
+          "sourceId": "s95"
+        },
+        {
+          "type": "document",
+          "file": "images/records/1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-highlighted.jpg",
+          "thumb": "images/records/1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-zoom.jpg",
+          "caption": "Full page, with the entry marked: 1950 census, Springfield, Vermont, ED 14-37, sheet 9, lines 17 to 19, 13 Whitcomb Street",
+          "caption_de": "Ganze Seite, der Eintrag ist markiert: Volkszählung 1950, Springfield, Vermont, ED 14-37, Blatt 9, Zeilen 17 bis 19, 13 Whitcomb Street",
+          "alt": "Full census page with the entry marked. 1950 census, Springfield, Vermont, ED 14-37, sheet 9, lines 17 to 19, 13 Whitcomb Street",
+          "alt_de": "Ganze Zählungsseite, der Eintrag ist markiert. Volkszählung 1950, Springfield, Vermont, ED 14-37, Blatt 9, Zeilen 17 bis 19, 13 Whitcomb Street",
+          "sourceId": "s95"
         }
       ],
       "residences": [
@@ -612,14 +787,15 @@
         },
         {
           "place": "Springfield, Vermont",
-          "placeId": "springfield-vt",
+          "placeId": "13-whitcomb-st-springfield-vt",
           "address": "13 Whitcomb Street",
-          "years": "1940",
+          "years": "1940 to 1950",
           "confidence": "confirmed",
           "sourceIds": [
             "s60",
             "s61",
-            "s62"
+            "s62",
+            "s95"
           ]
         }
       ]
@@ -691,7 +867,7 @@
         "placeId": "oakland-cemetery-springfield-vt"
       },
       "story": "Alice Evadna Bates was born on September 7, 1889 in Williamstown, Massachusetts. She married Frank Albert Magwire in Springfield, Vermont, on July 10, 1912, and spent the rest of her life in Springfield, where she raised sons Raymond, Harold and Howard. She died on March 29, 1972 and is buried with Frank in Oakland Cemetery. Her own parents have not yet been identified; her Williamstown birth record has been requested. [^s02] [^s14] [^s13] Her son Howard's 1940 draft card names Mrs. Alice Bates Magwire, mother, at 13 Whitcomb Street, Springfield. [^s61]",
-      "story_de": "Alice Evadna Bates wurde am 7. September 1889 in Williamstown, Massachusetts, geboren. Sie heiratete Frank Albert Magwire am 10. Juli 1912 in Springfield, Vermont, und verbrachte den Rest ihres Lebens in Springfield, wo sie die S\u00f6hne Raymond, Harold und Howard aufzog. Sie starb am 29. M\u00e4rz 1972 und ist mit Frank im Oakland Cemetery begraben. Ihre eigenen Eltern sind noch nicht ermittelt; ihr Geburtsbeleg aus Williamstown wurde angefordert. [^s02] [^s14] [^s13] Die Musterungskarte ihres Sohnes Howard von 1940 nennt Mrs. Alice Bates Magwire, Mutter, in der 13 Whitcomb Street, Springfield. [^s61]",
+      "story_de": "Alice Evadna Bates wurde am 7. September 1889 in Williamstown, Massachusetts, geboren. Sie heiratete Frank Albert Magwire am 10. Juli 1912 in Springfield, Vermont, und verbrachte den Rest ihres Lebens in Springfield, wo sie die Söhne Raymond, Harold und Howard aufzog. Sie starb am 29. März 1972 und ist mit Frank im Oakland Cemetery begraben. Ihre eigenen Eltern sind noch nicht ermittelt; ihr Geburtsbeleg aus Williamstown wurde angefordert. [^s02] [^s14] [^s13] Die Musterungskarte ihres Sohnes Howard von 1940 nennt Mrs. Alice Bates Magwire, Mutter, in der 13 Whitcomb Street, Springfield. [^s61]",
       "summary": "Alice Evadna Bates was born on September 7, 1889 in Williamstown, Massachusetts.",
       "summary_de": "Alice Evadna Bates wurde am 7. September 1889 in Williamstown, Massachusetts, geboren.",
       "relatedPages": [
@@ -728,12 +904,13 @@
       "residences": [
         {
           "place": "Springfield, Vermont",
-          "placeId": "springfield-vt",
+          "placeId": "13-whitcomb-st-springfield-vt",
           "address": "13 Whitcomb Street",
           "years": "1940",
           "confidence": "confirmed",
           "sourceIds": [
-            "s61"
+            "s61",
+            "s95"
           ]
         }
       ]
@@ -821,7 +998,7 @@
         "placeId": "oakland-cemetery-springfield-vt"
       },
       "story": "Albert A. Magwire was born on October 10, 1845 in Brooklyn, New York. His 1887 marriage card names his parents as George and Mary (Prentis), and his 1929 death card gives his mother's maiden name as Mary Prentiss and his father as unknown, so George is probable and Mary is firm. On November 8, 1887, a musician aged 40 on his second marriage, he married Alice J. Spaulding; the card was recorded at Springfield, Vermont, which settles an earlier note that said Cavendish. They made their home in Springfield, where their children Ethel, Frank Albert, Edna, Charles E. and Harrold were born. Albert was in the music trade: in 1904 he ran the Springfield Music Rooms as an Edison phonograph dealer, gave twice weekly outdoor evening phonograph concerts that August, and on October 25, 1904 gave a ticketed phonograph concert in Ludlow Town Hall with two young pianists. Albert died in Springfield on February 21, 1929, aged 83 years, 4 months and 11 days, a music teacher, and is buried in Oakland Cemetery. [^s15] [^s16] [^s18] [^s13] [^s44] [^s58] [^s59]",
-      "story_de": "Albert A. Magwire wurde am 10. Oktober 1845 in Brooklyn, New York, geboren. Seine Heiratskarte von 1887 nennt seine Eltern als George und Mary (Prentis), und seine Sterbekarte von 1929 gibt den M\u00e4dchennamen seiner Mutter als Mary Prentiss an und seinen Vater als unbekannt, sodass George wahrscheinlich ist und Mary feststeht. Am 8. November 1887 heiratete er, als Musiker von 40 Jahren in zweiter Ehe, Alice J. Spaulding; die Karte wurde in Springfield, Vermont, eingetragen, was eine fr\u00fchere Notiz kl\u00e4rt, die Cavendish nannte. Sie machten Springfield zu ihrem Wohnsitz, wo ihre Kinder Ethel, Frank Albert, Edna, Charles E. und Harrold geboren wurden. Albert war im Musikhandel t\u00e4tig: 1904 betrieb er die Springfield Music Rooms als H\u00e4ndler f\u00fcr Edison-Phonographen, gab in jenem August zweimal w\u00f6chentlich abendliche Phonographenkonzerte im Freien und am 25. Oktober 1904 ein Phonographenkonzert mit Eintrittskarten in der Ludlow Town Hall mit zwei jungen Pianisten. Albert starb am 21. Februar 1929 in Springfield im Alter von 83 Jahren, 4 Monaten und 11 Tagen, von Beruf Musiklehrer, und ist auf dem Oakland Cemetery begraben. [^s15] [^s16] [^s18] [^s13] [^s44] [^s58] [^s59]",
+      "story_de": "Albert A. Magwire wurde am 10. Oktober 1845 in Brooklyn, New York, geboren. Seine Heiratskarte von 1887 nennt seine Eltern als George und Mary (Prentis), und seine Sterbekarte von 1929 gibt den Mädchennamen seiner Mutter als Mary Prentiss an und seinen Vater als unbekannt, sodass George wahrscheinlich ist und Mary feststeht. Am 8. November 1887 heiratete er, als Musiker von 40 Jahren in zweiter Ehe, Alice J. Spaulding; die Karte wurde in Springfield, Vermont, eingetragen, was eine frühere Notiz klärt, die Cavendish nannte. Sie machten Springfield zu ihrem Wohnsitz, wo ihre Kinder Ethel, Frank Albert, Edna, Charles E. und Harrold geboren wurden. Albert war im Musikhandel tätig: 1904 betrieb er die Springfield Music Rooms als Händler für Edison-Phonographen, gab in jenem August zweimal wöchentlich abendliche Phonographenkonzerte im Freien und am 25. Oktober 1904 ein Phonographenkonzert mit Eintrittskarten in der Ludlow Town Hall mit zwei jungen Pianisten. Albert starb am 21. Februar 1929 in Springfield im Alter von 83 Jahren, 4 Monaten und 11 Tagen, von Beruf Musiklehrer, und ist auf dem Oakland Cemetery begraben. [^s15] [^s16] [^s18] [^s13] [^s44] [^s58] [^s59]",
       "summary": "Albert A.",
       "summary_de": "Albert A.",
       "relatedPages": [
@@ -847,7 +1024,7 @@
         },
         {
           "title": "Music dealer (Springfield Music Rooms), Edison phonograph dealer",
-          "title_de": "Musikalienh\u00e4ndler (Springfield Music Rooms), H\u00e4ndler f\u00fcr Edison-Phonographen",
+          "title_de": "Musikalienhändler (Springfield Music Rooms), Händler für Edison-Phonographen",
           "place": "Springfield, Vermont",
           "years": "1904",
           "confidence": "probable",
@@ -980,7 +1157,7 @@
       },
       "parentLinkConfidence": "probable",
       "story": "Alice Jenny Spaulding was born on August 17, 1866 in Cavendish, Vermont, the fourth daughter of Charles Elliot and Amantha (Putnam) Spaulding. Two separate family histories, the Spalding Memorial of 1872 and the Dickey Genealogy of 1898, list her birth date. She married Albert A. Magwire in Cavendish in November 1887 and raised her family in Springfield. She died on November 13, 1951 in West Lebanon, New Hampshire, and was buried with Albert in Oakland Cemetery, Springfield. [^s06] [^s07] [^s16]",
-      "story_de": "Alice Jenny Spaulding wurde am 17. August 1866 in Cavendish, Vermont, als vierte Tochter von Charles Elliot und Amantha (Putnam) Spaulding geboren. Zwei getrennte Familiengeschichten, das Spalding Memorial von 1872 und die Dickey Genealogy von 1898, nennen ihr Geburtsdatum. Sie heiratete Albert A. Magwire im November 1887 in Cavendish und zog ihre Familie in Springfield gro\u00df. Sie starb am 13. November 1951 in West Lebanon, New Hampshire, und wurde mit Albert auf dem Oakland Cemetery in Springfield begraben. [^s06] [^s07] [^s16]",
+      "story_de": "Alice Jenny Spaulding wurde am 17. August 1866 in Cavendish, Vermont, als vierte Tochter von Charles Elliot und Amantha (Putnam) Spaulding geboren. Zwei getrennte Familiengeschichten, das Spalding Memorial von 1872 und die Dickey Genealogy von 1898, nennen ihr Geburtsdatum. Sie heiratete Albert A. Magwire im November 1887 in Cavendish und zog ihre Familie in Springfield groß. Sie starb am 13. November 1951 in West Lebanon, New Hampshire, und wurde mit Albert auf dem Oakland Cemetery in Springfield begraben. [^s06] [^s07] [^s16]",
       "summary": "Alice Jenny Spaulding was born on August 17, 1866 in Cavendish, Vermont, the fourth daughter of Charles Elliot and Amantha (Putnam) Spaulding.",
       "summary_de": "Alice Jenny Spaulding wurde am 17. August 1866 in Cavendish, Vermont, geboren, die vierte Tochter von Charles Elliot und Amantha (Putnam) Spaulding.",
       "relatedPages": [
@@ -998,9 +1175,9 @@
           "file": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-zoom.jpg",
           "thumb": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-zoom.jpg",
           "caption": "The Spalding Memorial (1872), page 448, entries 8733 to 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
-          "caption_de": "The Spalding Memorial (1872), Seite 448, Eintr\u00e4ge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
+          "caption_de": "The Spalding Memorial (1872), Seite 448, Einträge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
           "alt": "The Spalding Memorial (1872), page 448, entries 8733 to 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
-          "alt_de": "The Spalding Memorial (1872), Seite 448, Eintr\u00e4ge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
+          "alt_de": "The Spalding Memorial (1872), Seite 448, Einträge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
           "sourceId": "s06"
         },
         {
@@ -1008,9 +1185,9 @@
           "file": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-highlighted.jpg",
           "thumb": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-zoom.jpg",
           "caption": "Full page, with the entry marked: The Spalding Memorial (1872), page 448, entries 8733 to 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
-          "caption_de": "Ganze Seite, der Eintrag ist markiert: The Spalding Memorial (1872), Seite 448, Eintr\u00e4ge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
+          "caption_de": "Ganze Seite, der Eintrag ist markiert: The Spalding Memorial (1872), Seite 448, Einträge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
           "alt": "Full record page with the entry marked. The Spalding Memorial (1872), page 448, entries 8733 to 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
-          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. The Spalding Memorial (1872), Seite 448, Eintr\u00e4ge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
+          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. The Spalding Memorial (1872), Seite 448, Einträge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
           "sourceId": "s06"
         }
       ]
@@ -1089,9 +1266,9 @@
         "placeId": "cavendish-village-cemetery-vt"
       },
       "story": "Charles Elliot Spaulding was born on July 24, 1833 and married Amantha Putnam in Springfield, Vermont, on March 25, 1856. He farmed in Cavendish, where the couple raised Addie Cora, Ida Jenny (who died young), Anna Emma, Alice Jenny, Frank Charles, Lilla May and Gertie Inez. The Spalding Memorial of 1872 traces him eight generations back to Edward Spalding, the immigrant ancestor of the American Spaldings; that pedigree is still a lead. Charles died on March 26, 1890 and is buried in Cavendish Village Cemetery. [^s06] [^s07] [^s17]",
-      "story_de": "Charles Elliot Spaulding wurde am 24. Juli 1833 geboren und heiratete Amantha Putnam am 25. M\u00e4rz 1856 in Springfield, Vermont. Er bewirtschaftete einen Hof in Cavendish, wo das Paar Addie Cora, Ida Jenny (die jung starb), Anna Emma, Alice Jenny, Frank Charles, Lilla May und Gertie Inez aufzog. Das Spalding Memorial von 1872 f\u00fchrt ihn acht Generationen zur\u00fcck auf Edward Spalding, den eingewanderten Ahnherrn der amerikanischen Spaldings; diese Ahnenreihe ist weiterhin eine Spur. Charles starb am 26. M\u00e4rz 1890 und ist im Cavendish Village Cemetery begraben. [^s06] [^s07] [^s17]",
+      "story_de": "Charles Elliot Spaulding wurde am 24. Juli 1833 geboren und heiratete Amantha Putnam am 25. März 1856 in Springfield, Vermont. Er bewirtschaftete einen Hof in Cavendish, wo das Paar Addie Cora, Ida Jenny (die jung starb), Anna Emma, Alice Jenny, Frank Charles, Lilla May und Gertie Inez aufzog. Das Spalding Memorial von 1872 führt ihn acht Generationen zurück auf Edward Spalding, den eingewanderten Ahnherrn der amerikanischen Spaldings; diese Ahnenreihe ist weiterhin eine Spur. Charles starb am 26. März 1890 und ist im Cavendish Village Cemetery begraben. [^s06] [^s07] [^s17]",
       "summary": "Charles Elliot Spaulding was born on July 24, 1833 and married Amantha Putnam in Springfield, Vermont, on March 25, 1856.",
-      "summary_de": "Charles Elliot Spaulding wurde am 24. Juli 1833 geboren und heiratete Amantha Putnam am 25. M\u00e4rz 1856 in Springfield, Vermont.",
+      "summary_de": "Charles Elliot Spaulding wurde am 24. Juli 1833 geboren und heiratete Amantha Putnam am 25. März 1856 in Springfield, Vermont.",
       "relatedPages": [
         {
           "url": "spaulding.html",
@@ -1107,9 +1284,9 @@
           "file": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-zoom.jpg",
           "thumb": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-zoom.jpg",
           "caption": "The Spalding Memorial (1872), page 448, entries 8733 to 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
-          "caption_de": "The Spalding Memorial (1872), Seite 448, Eintr\u00e4ge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
+          "caption_de": "The Spalding Memorial (1872), Seite 448, Einträge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
           "alt": "The Spalding Memorial (1872), page 448, entries 8733 to 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
-          "alt_de": "The Spalding Memorial (1872), Seite 448, Eintr\u00e4ge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
+          "alt_de": "The Spalding Memorial (1872), Seite 448, Einträge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
           "sourceId": "s06"
         },
         {
@@ -1117,9 +1294,9 @@
           "file": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-highlighted.jpg",
           "thumb": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-zoom.jpg",
           "caption": "Full page, with the entry marked: The Spalding Memorial (1872), page 448, entries 8733 to 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
-          "caption_de": "Ganze Seite, der Eintrag ist markiert: The Spalding Memorial (1872), Seite 448, Eintr\u00e4ge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
+          "caption_de": "Ganze Seite, der Eintrag ist markiert: The Spalding Memorial (1872), Seite 448, Einträge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
           "alt": "Full record page with the entry marked. The Spalding Memorial (1872), page 448, entries 8733 to 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
-          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. The Spalding Memorial (1872), Seite 448, Eintr\u00e4ge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
+          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. The Spalding Memorial (1872), Seite 448, Einträge 8733 bis 8737: Charles-Elliot, m. Amantha Putnam 25 Mar 1856; children incl. Alice-Jennie b. 17 Aug 1866",
           "sourceId": "s06"
         }
       ]
@@ -1198,7 +1375,7 @@
         "placeId": "cavendish-village-cemetery-vt"
       },
       "story": "Amantha Putnam was born on September 9, 1837, a daughter of Timothy Putnam and Betsey Hall according to the Dickey Genealogy. She married Charles Elliot Spaulding in Springfield, Vermont, in 1856 and lived in Cavendish for most of her life. She outlived her husband by thirty six years, dying in Proctorsville on May 30, 1926, and rests beside him in Cavendish Village Cemetery. Timothy Putnam and Betsey Hall are named only in that compiled genealogy, so they are not drawn on the tree. [^s07] [^s06] [^s17]",
-      "story_de": "Amantha Putnam wurde am 9. September 1837 geboren, laut der Dickey Genealogy eine Tochter von Timothy Putnam und Betsey Hall. Sie heiratete Charles Elliot Spaulding 1856 in Springfield, Vermont, und lebte den gr\u00f6\u00dften Teil ihres Lebens in Cavendish. Sie \u00fcberlebte ihren Ehemann um sechsunddrei\u00dfig Jahre, starb am 30. Mai 1926 in Proctorsville und ruht neben ihm auf dem Cavendish Village Cemetery. Timothy Putnam und Betsey Hall werden nur in dieser zusammengetragenen Genealogie genannt, daher sind sie nicht im Stammbaum eingezeichnet. [^s07] [^s06] [^s17]",
+      "story_de": "Amantha Putnam wurde am 9. September 1837 geboren, laut der Dickey Genealogy eine Tochter von Timothy Putnam und Betsey Hall. Sie heiratete Charles Elliot Spaulding 1856 in Springfield, Vermont, und lebte den größten Teil ihres Lebens in Cavendish. Sie überlebte ihren Ehemann um sechsunddreißig Jahre, starb am 30. Mai 1926 in Proctorsville und ruht neben ihm auf dem Cavendish Village Cemetery. Timothy Putnam und Betsey Hall werden nur in dieser zusammengetragenen Genealogie genannt, daher sind sie nicht im Stammbaum eingezeichnet. [^s07] [^s06] [^s17]",
       "summary": "Amantha Putnam was born on September 9, 1837, a daughter of Timothy Putnam and Betsey Hall according to the Dickey Genealogy.",
       "summary_de": "Amantha Putnam wurde am 9. September 1837 geboren, eine Tochter von Timothy Putnam und Betsey Hall laut der Dickey Genealogy.",
       "relatedPages": [
@@ -1216,9 +1393,9 @@
           "file": "images/records/1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-zoom.jpg",
           "thumb": "images/records/1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-zoom.jpg",
           "caption": "Dickey Genealogy (1898), page 285, entries 2130 to 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
-          "caption_de": "Dickey Genealogy (1898), Seite 285, Eintr\u00e4ge 2130 bis 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
+          "caption_de": "Dickey Genealogy (1898), Seite 285, Einträge 2130 bis 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
           "alt": "Dickey Genealogy (1898), page 285, entries 2130 to 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
-          "alt_de": "Dickey Genealogy (1898), Seite 285, Eintr\u00e4ge 2130 bis 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
+          "alt_de": "Dickey Genealogy (1898), Seite 285, Einträge 2130 bis 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
           "sourceId": "s07"
         },
         {
@@ -1226,9 +1403,9 @@
           "file": "images/records/1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-highlighted.jpg",
           "thumb": "images/records/1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-zoom.jpg",
           "caption": "Full page, with the entry marked: Dickey Genealogy (1898), page 285, entries 2130 to 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
-          "caption_de": "Ganze Seite, der Eintrag ist markiert: Dickey Genealogy (1898), Seite 285, Eintr\u00e4ge 2130 bis 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
+          "caption_de": "Ganze Seite, der Eintrag ist markiert: Dickey Genealogy (1898), Seite 285, Einträge 2130 bis 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
           "alt": "Full record page with the entry marked. Dickey Genealogy (1898), page 285, entries 2130 to 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
-          "alt_de": "Ganze Seite, der Eintrag ist markiert. Dickey Genealogy (1898), Seite 285, Eintr\u00e4ge 2130 bis 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
+          "alt_de": "Ganze Seite, der Eintrag ist markiert. Dickey Genealogy (1898), Seite 285, Einträge 2130 bis 2137: Amantha Putnam, b. 9 Sep 1837, m. Charles Elliot Spaulding; children incl. Alice Jenny b. 17 Aug 1866",
           "sourceId": "s07"
         }
       ]
@@ -1285,9 +1462,9 @@
       },
       "parentLinkConfidence": "confirmed",
       "story": "Raymond Bates Magwire, the eldest son of Frank and Alice Magwire, was born in Springfield, Vermont, on March 18, 1913. In 1936 he was a junior at Springfield College in Massachusetts. On October 16, 1940, aged 27, he registered for the draft from 1 Capitol Hill, Fair Haven, Vermont, as a student at Springfield College, naming his father Frank Albert Magwire, of 13 Whitcomb Street, Springfield, as the person who would always know his address. He served as a private first class in the U.S. Army in the Second World War. He made a career in physical education, and by 1952 he was Vermont's state director of health and physical education in the State Department of Education at Montpelier, where he was still living in 1967. He died on April 26, 1997, in Rutland according to Find a Grave, and is buried in Hillside Cemetery, which a Veterans gravesite record lists as at Fair Haven and which is physically in Castleton. His Social Security claims index entry names his parents as Frank A. Magwire and Alice Bates. [^s12] [^s13] [^s45] [^s46] [^s62] [^s64] [^s65]",
-      "story_de": "Raymond Bates Magwire, der \u00e4lteste Sohn von Frank und Alice Magwire, wurde am 18. M\u00e4rz 1913 in Springfield, Vermont, geboren. 1936 war er im dritten Studienjahr am Springfield College in Massachusetts. Am 16. Oktober 1940, im Alter von 27 Jahren, meldete er sich von 1 Capitol Hill, Fair Haven, Vermont, aus zur Musterung, als Student am Springfield College, und nannte seinen Vater Frank Albert Magwire, 13 Whitcomb Street, Springfield, als die Person, die seine Anschrift immer kennen w\u00fcrde. Er diente im Zweiten Weltkrieg als Private First Class in der U.S. Army. Er machte Karriere in der Leibeserziehung, und sp\u00e4testens 1952 war er staatlicher Direktor f\u00fcr Gesundheit und Leibeserziehung von Vermont im State Department of Education in Montpelier, wo er 1967 noch lebte. Er starb laut Find a Grave am 26. April 1997 in Rutland und ist auf dem Hillside Cemetery begraben, den ein Veteranen-Grabst\u00e4ttenbeleg als in Fair Haven gelegen verzeichnet und der physisch in Castleton liegt. Sein Eintrag im Social Security Claims Index nennt seine Eltern als Frank A. Magwire und Alice Bates. [^s12] [^s13] [^s45] [^s46] [^s62] [^s64] [^s65]",
+      "story_de": "Raymond Bates Magwire, der älteste Sohn von Frank und Alice Magwire, wurde am 18. März 1913 in Springfield, Vermont, geboren. 1936 war er im dritten Studienjahr am Springfield College in Massachusetts. Am 16. Oktober 1940, im Alter von 27 Jahren, meldete er sich von 1 Capitol Hill, Fair Haven, Vermont, aus zur Musterung, als Student am Springfield College, und nannte seinen Vater Frank Albert Magwire, 13 Whitcomb Street, Springfield, als die Person, die seine Anschrift immer kennen würde. Er diente im Zweiten Weltkrieg als Private First Class in der U.S. Army. Er machte Karriere in der Leibeserziehung, und spätestens 1952 war er staatlicher Direktor für Gesundheit und Leibeserziehung von Vermont im State Department of Education in Montpelier, wo er 1967 noch lebte. Er starb laut Find a Grave am 26. April 1997 in Rutland und ist auf dem Hillside Cemetery begraben, den ein Veteranen-Grabstättenbeleg als in Fair Haven gelegen verzeichnet und der physisch in Castleton liegt. Sein Eintrag im Social Security Claims Index nennt seine Eltern als Frank A. Magwire und Alice Bates. [^s12] [^s13] [^s45] [^s46] [^s62] [^s64] [^s65]",
       "summary": "Raymond Bates Magwire, the eldest son of Frank and Alice Magwire, was born in Springfield, Vermont, on March 18, 1913.",
-      "summary_de": "Raymond Bates Magwire, der \u00e4lteste Sohn von Frank und Alice Magwire, wurde am 18. M\u00e4rz 1913 in Springfield, Vermont, geboren.",
+      "summary_de": "Raymond Bates Magwire, der älteste Sohn von Frank und Alice Magwire, wurde am 18. März 1913 in Springfield, Vermont, geboren.",
       "relatedPages": [
         {
           "url": "magwire.html",
@@ -1310,7 +1487,7 @@
         },
         {
           "title": "State director of health and physical education, Vermont State Department of Education",
-          "title_de": "Staatlicher Direktor f\u00fcr Gesundheit und Leibeserziehung, Vermont State Department of Education",
+          "title_de": "Staatlicher Direktor für Gesundheit und Leibeserziehung, Vermont State Department of Education",
           "place": "Montpelier, Vermont",
           "years": "1952 to 1959",
           "confidence": "probable",
@@ -1333,7 +1510,7 @@
           "label": "Springfield College, 1936",
           "label_de": "Springfield College, 1936",
           "value": "Listed in the Junior Class Index of the 1936 Massasoit yearbook as Magwire, Raymond Bates, of Springfield, Vt.",
-          "value_de": "Aufgef\u00fchrt im Junior Class Index des Jahrbuchs Massasoit von 1936 als Magwire, Raymond Bates, aus Springfield, Vt.",
+          "value_de": "Aufgeführt im Junior Class Index des Jahrbuchs Massasoit von 1936 als Magwire, Raymond Bates, aus Springfield, Vt.",
           "confidence": "confirmed",
           "sourceIds": [
             "s45"
@@ -1343,7 +1520,7 @@
           "label": "1940 description",
           "label_de": "Beschreibung von 1940",
           "value": "On his draft card of October 16, 1940, aged 27, he was 5 feet 8 inches, 155 pounds, with hazel eyes and brown hair. He registered at Fair Haven, Vermont, with Local Board 2, Rutland County.",
-          "value_de": "Auf seiner Musterungskarte vom 16. Oktober 1940, im Alter von 27 Jahren, war er 5 Fu\u00df 8 Zoll gro\u00df und 155 Pfund schwer, mit haselnussbraunen Augen und braunem Haar. Er meldete sich in Fair Haven, Vermont, bei Local Board 2, Rutland County.",
+          "value_de": "Auf seiner Musterungskarte vom 16. Oktober 1940, im Alter von 27 Jahren, war er 5 Fuß 8 Zoll groß und 155 Pfund schwer, mit haselnussbraunen Augen und braunem Haar. Er meldete sich in Fair Haven, Vermont, bei Local Board 2, Rutland County.",
           "confidence": "confirmed",
           "sourceIds": [
             "s62"
@@ -1368,9 +1545,9 @@
           "file": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-front-ancestry-zoom.jpg",
           "thumb": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-front-ancestry-zoom.jpg",
           "caption": "1940 draft card: Raymond Bates Magwire, born March 18, 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; father Frank Albert Magwire, 13 Whitcomb St; Springfield College, student",
-          "caption_de": "Musterungskarte 1940: Raymond Bates Magwire, geboren 18. M\u00e4rz 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; Vater Frank Albert Magwire, 13 Whitcomb St; Springfield College, Student",
+          "caption_de": "Musterungskarte 1940: Raymond Bates Magwire, geboren 18. März 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; Vater Frank Albert Magwire, 13 Whitcomb St; Springfield College, Student",
           "alt": "1940 draft card: Raymond Bates Magwire, born March 18, 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; father Frank Albert Magwire, 13 Whitcomb St; Springfield College, student",
-          "alt_de": "Musterungskarte 1940: Raymond Bates Magwire, geboren 18. M\u00e4rz 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; Vater Frank Albert Magwire, 13 Whitcomb St; Springfield College, Student",
+          "alt_de": "Musterungskarte 1940: Raymond Bates Magwire, geboren 18. März 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; Vater Frank Albert Magwire, 13 Whitcomb St; Springfield College, Student",
           "sourceId": "s62"
         },
         {
@@ -1378,9 +1555,9 @@
           "file": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-front-ancestry-highlighted.jpg",
           "thumb": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-front-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: 1940 draft card: Raymond Bates Magwire, born March 18, 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; father Frank Albert Magwire, 13 Whitcomb St; Springfield College, student",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Musterungskarte 1940: Raymond Bates Magwire, geboren 18. M\u00e4rz 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; Vater Frank Albert Magwire, 13 Whitcomb St; Springfield College, Student",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Musterungskarte 1940: Raymond Bates Magwire, geboren 18. März 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; Vater Frank Albert Magwire, 13 Whitcomb St; Springfield College, Student",
           "alt": "Full record with the entry marked. 1940 draft card: Raymond Bates Magwire, born March 18, 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; father Frank Albert Magwire, 13 Whitcomb St; Springfield College, student",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Musterungskarte 1940: Raymond Bates Magwire, geboren am 18. M\u00e4rz 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; Vater Frank Albert Magwire, 13 Whitcomb St; Springfield College, Student",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Musterungskarte 1940: Raymond Bates Magwire, geboren am 18. März 1913, Springfield, Vt.; 1 Capitol Hill, Fair Haven; Vater Frank Albert Magwire, 13 Whitcomb St; Springfield College, Student",
           "sourceId": "s62"
         },
         {
@@ -1388,9 +1565,9 @@
           "file": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-back-ancestry-zoom.jpg",
           "thumb": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-back-ancestry-zoom.jpg",
           "caption": "Back of the 1940 draft card: Raymond Bates Magwire, 5 feet 8 inches, 155 pounds, hazel eyes, brown hair, October 16, 1940, Local Board 2, Rutland County, Fair Haven",
-          "caption_de": "R\u00fcckseite der Musterungskarte von 1940: Raymond Bates Magwire, 5 Fu\u00df 8 Zoll, 155 Pfund, haselnussbraune Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Rutland County, Fair Haven",
+          "caption_de": "Rückseite der Musterungskarte von 1940: Raymond Bates Magwire, 5 Fuß 8 Zoll, 155 Pfund, haselnussbraune Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Rutland County, Fair Haven",
           "alt": "Back of the 1940 draft card: Raymond Bates Magwire, 5 feet 8 inches, 155 pounds, hazel eyes, brown hair, October 16, 1940, Local Board 2, Rutland County, Fair Haven",
-          "alt_de": "R\u00fcckseite der Musterungskarte von 1940: Raymond Bates Magwire, 5 Fu\u00df 8 Zoll, 155 Pfund, haselnussbraune Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Rutland County, Fair Haven",
+          "alt_de": "Rückseite der Musterungskarte von 1940: Raymond Bates Magwire, 5 Fuß 8 Zoll, 155 Pfund, haselnussbraune Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Rutland County, Fair Haven",
           "sourceId": "s62"
         },
         {
@@ -1398,9 +1575,9 @@
           "file": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-back-ancestry-highlighted.jpg",
           "thumb": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-back-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: Back of the 1940 draft card: Raymond Bates Magwire, 5 feet 8 inches, 155 pounds, hazel eyes, brown hair, October 16, 1940, Local Board 2, Rutland County, Fair Haven",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: R\u00fcckseite der Musterungskarte von 1940: Raymond Bates Magwire, 5 Fu\u00df 8 Zoll, 155 Pfund, haselnussbraune Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Rutland County, Fair Haven",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Rückseite der Musterungskarte von 1940: Raymond Bates Magwire, 5 Fuß 8 Zoll, 155 Pfund, haselnussbraune Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Rutland County, Fair Haven",
           "alt": "Full record with the entry marked. Back of the 1940 draft card: Raymond Bates Magwire, 5 feet 8 inches, 155 pounds, hazel eyes, brown hair, October 16, 1940, Local Board 2, Rutland County, Fair Haven",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. R\u00fcckseite der Musterungskarte von 1940: Raymond Bates Magwire, 5 Fu\u00df 8 Zoll, 155 Pfund, haselnussbraune Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Rutland County, Fair Haven",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Rückseite der Musterungskarte von 1940: Raymond Bates Magwire, 5 Fuß 8 Zoll, 155 Pfund, haselnussbraune Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Rutland County, Fair Haven",
           "sourceId": "s62"
         }
       ]
@@ -1456,7 +1633,7 @@
       },
       "parentLinkConfidence": "confirmed",
       "story": "Harold Charles Magwire was born on January 1, 1919 in Springfield, Vermont, the twin brother of Howard. On October 16, 1940, aged 21, he registered for the draft in Springfield, naming his father Frank Albert Magwire, of 13 Whitcomb Street, as the person who would always know his address, and working at the Fellows Gear Shaper Company on River Street. He served in the U.S. Navy and married Nellie Magwire. Her details are not published. He died in Ormond Beach, Florida, on October 16, 2002. He is buried in the Vermont Veterans Memorial Cemetery at Randolph Center. [^s01] [^s11] [^s60]",
-      "story_de": "Harold Charles Magwire wurde am 1. Januar 1919 in Springfield, Vermont, als Zwillingsbruder von Howard geboren. Am 16. Oktober 1940, im Alter von 21 Jahren, meldete er sich in Springfield zur Musterung und nannte seinen Vater Frank Albert Magwire, 13 Whitcomb Street, als die Person, die seine Anschrift immer kennen w\u00fcrde; er arbeitete bei der Fellows Gear Shaper Company in der River Street. Er diente in der U.S. Navy und heiratete Nellie Magwire. Ihre Angaben sind nicht ver\u00f6ffentlicht. Er starb am 16. Oktober 2002 in Ormond Beach, Florida. Er ist auf dem Vermont Veterans Memorial Cemetery in Randolph Center begraben. [^s01] [^s11] [^s60]",
+      "story_de": "Harold Charles Magwire wurde am 1. Januar 1919 in Springfield, Vermont, als Zwillingsbruder von Howard geboren. Am 16. Oktober 1940, im Alter von 21 Jahren, meldete er sich in Springfield zur Musterung und nannte seinen Vater Frank Albert Magwire, 13 Whitcomb Street, als die Person, die seine Anschrift immer kennen würde; er arbeitete bei der Fellows Gear Shaper Company in der River Street. Er diente in der U.S. Navy und heiratete Nellie Magwire. Ihre Angaben sind nicht veröffentlicht. Er starb am 16. Oktober 2002 in Ormond Beach, Florida. Er ist auf dem Vermont Veterans Memorial Cemetery in Randolph Center begraben. [^s01] [^s11] [^s60]",
       "summary": "Harold Charles Magwire was born on January 1, 1919 in Springfield, Vermont, the twin brother of Howard.",
       "summary_de": "Harold Charles Magwire wurde am 1. Januar 1919 in Springfield, Vermont, als Zwillingsbruder von Howard geboren.",
       "relatedPages": [
@@ -1494,9 +1671,9 @@
           "file": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-zoom.jpg",
           "thumb": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-zoom.jpg",
           "caption": "Springfield VT births, January 1919: lines for 1 Jan, sons Harold Charles and Howard Frank, father Frank A. Magwire",
-          "caption_de": "Geburten Springfield VT, Januar 1919: Zeilen f\u00fcr den 1. Januar, S\u00f6hne Harold Charles und Howard Frank, Vater Frank A. Magwire",
+          "caption_de": "Geburten Springfield VT, Januar 1919: Zeilen für den 1. Januar, Söhne Harold Charles und Howard Frank, Vater Frank A. Magwire",
           "alt": "Springfield VT births, January 1919: lines for 1 Jan, sons Harold Charles and Howard Frank, father Frank A. Magwire",
-          "alt_de": "Geburten Springfield VT, Januar 1919: Zeilen f\u00fcr den 1. Januar, S\u00f6hne Harold Charles und Howard Frank, Vater Frank A. Magwire",
+          "alt_de": "Geburten Springfield VT, Januar 1919: Zeilen für den 1. Januar, Söhne Harold Charles und Howard Frank, Vater Frank A. Magwire",
           "sourceId": "s01"
         },
         {
@@ -1504,9 +1681,9 @@
           "file": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-highlighted.jpg",
           "thumb": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-zoom.jpg",
           "caption": "Full page, with the entry marked: Springfield VT births, January 1919: lines for 1 Jan, sons Harold Charles and Howard Frank, father Frank A. Magwire",
-          "caption_de": "Ganze Seite, der Eintrag ist markiert: Geburten Springfield VT, Januar 1919: Zeilen f\u00fcr den 1. Januar, S\u00f6hne Harold Charles und Howard Frank, Vater Frank A. Magwire",
+          "caption_de": "Ganze Seite, der Eintrag ist markiert: Geburten Springfield VT, Januar 1919: Zeilen für den 1. Januar, Söhne Harold Charles und Howard Frank, Vater Frank A. Magwire",
           "alt": "Full record page with the entry marked. Springfield VT births, January 1919: lines for 1 Jan, sons Harold Charles and Howard Frank, father Frank A. Magwire",
-          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. Geburten Springfield VT, Januar 1919: Zeilen f\u00fcr den 1. Jan., S\u00f6hne Harold Charles und Howard Frank, Vater Frank A. Magwire",
+          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. Geburten Springfield VT, Januar 1919: Zeilen für den 1. Jan., Söhne Harold Charles und Howard Frank, Vater Frank A. Magwire",
           "sourceId": "s01"
         },
         {
@@ -1534,9 +1711,9 @@
           "file": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-back-ancestry-zoom.jpg",
           "thumb": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-back-ancestry-zoom.jpg",
           "caption": "Back of the 1940 draft card: Harold Charles Magwire, 5 feet 6 inches, 130 pounds, blue eyes, brown hair, October 16, 1940, Local Board 2, Windsor County",
-          "caption_de": "R\u00fcckseite der Musterungskarte von 1940: Harold Charles Magwire, 5 Fu\u00df 6 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
+          "caption_de": "Rückseite der Musterungskarte von 1940: Harold Charles Magwire, 5 Fuß 6 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
           "alt": "Back of the 1940 draft card: Harold Charles Magwire, 5 feet 6 inches, 130 pounds, blue eyes, brown hair, October 16, 1940, Local Board 2, Windsor County",
-          "alt_de": "R\u00fcckseite der Musterungskarte von 1940: Harold Charles Magwire, 5 Fu\u00df 6 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
+          "alt_de": "Rückseite der Musterungskarte von 1940: Harold Charles Magwire, 5 Fuß 6 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
           "sourceId": "s60"
         },
         {
@@ -1544,9 +1721,9 @@
           "file": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-back-ancestry-highlighted.jpg",
           "thumb": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-back-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: Back of the 1940 draft card: Harold Charles Magwire, 5 feet 6 inches, 130 pounds, blue eyes, brown hair, October 16, 1940, Local Board 2, Windsor County",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: R\u00fcckseite der Musterungskarte von 1940: Harold Charles Magwire, 5 Fu\u00df 6 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Rückseite der Musterungskarte von 1940: Harold Charles Magwire, 5 Fuß 6 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
           "alt": "Full record with the entry marked. Back of the 1940 draft card: Harold Charles Magwire, 5 feet 6 inches, 130 pounds, blue eyes, brown hair, October 16, 1940, Local Board 2, Windsor County",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. R\u00fcckseite der Musterungskarte von 1940: Harold Charles Magwire, 5 Fu\u00df 6 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Rückseite der Musterungskarte von 1940: Harold Charles Magwire, 5 Fuß 6 Zoll, 130 Pfund, blaue Augen, braunes Haar, 16. Oktober 1940, Local Board 2, Windsor County",
           "sourceId": "s60"
         }
       ],
@@ -1567,7 +1744,7 @@
           "label": "1940 description",
           "label_de": "Beschreibung von 1940",
           "value": "On his draft card of October 16, 1940, aged 21, he was 5 feet 6 inches, 130 pounds, with blue eyes and brown hair.",
-          "value_de": "Auf seiner Musterungskarte vom 16. Oktober 1940 war er im Alter von 21 Jahren 5 Fu\u00df 6 Zoll gro\u00df, 130 Pfund schwer, mit blauen Augen und braunem Haar.",
+          "value_de": "Auf seiner Musterungskarte vom 16. Oktober 1940 war er im Alter von 21 Jahren 5 Fuß 6 Zoll groß, 130 Pfund schwer, mit blauen Augen und braunem Haar.",
           "confidence": "confirmed",
           "sourceIds": [
             "s60"
@@ -1641,9 +1818,9 @@
         "placeId": "denver-co"
       },
       "story": "Harry James Farr was born in Denver, Colorado, on April 3, 1888, the son of George Oscar Farr (born in Westfield, Massachusetts) and Alice Beard (born in Andover, Vermont), according to his 1926 marriage card and his 1966 death certificate. He served a year as a corporal in the Vermont National Guard and was discharged in July 1913. On December 4, 1912 he married Laura Mary Seward in Springfield, Vermont; their son George was born on October 27, 1917, and that marriage ended in divorce. By June 1917 he was a letter carrier for the U.S. Post Office in Bridgeport, Connecticut, living at 276 Gregory Street. He was back in Springfield by 1926, and on August 11, 1926, at Chester, Vermont, he married Mary Abbie West of Chester Depot. Their daughter Gwendolyn was born in 1927, Richard in 1930, and Alma later. In 1942 he lived at 6 Bridge Street, Springfield, and worked for the U.S. Post Office Department on Main Street, Springfield; in 1950 he was 62 and living in Springfield. The card that follows his 1942 card in the Vermont set, probably the back of it, describes a man 5 feet 7 inches tall and 142 pounds, with blue eyes and brown hair. He died at DeGoesbriand Memorial Hospital, Burlington, Vermont, on May 22, 1966, aged 78, retired and residing at 6 Bridge Street, Springfield, and his death certificate names his wife as Mary Abbie. Family tradition: the family remembered summer days at a West farm in Wells, Maine. That place is only a lead, so it is not on the map. [^s05] [^s03] [^s27] [^s41] [^s42] [^s48] [^s49] [^s52] [^s55] [^s57] [^s66]",
-      "story_de": "Harry James Farr wurde am 3. April 1888 in Denver, Colorado, als Sohn von George Oscar Farr (geboren in Westfield, Massachusetts) und Alice Beard (geboren in Andover, Vermont) geboren, laut seiner Heiratskarte von 1926 und seiner Sterbeurkunde von 1966. Er diente ein Jahr als Korporal in der Vermont National Guard und wurde im Juli 1913 entlassen. Am 4. Dezember 1912 heiratete er Laura Mary Seward in Springfield, Vermont; diese Ehe endete mit der Scheidung. Im Juni 1917 war er Brieftr\u00e4ger beim U.S. Post Office in Bridgeport, Connecticut, und wohnte an der Adresse 276 Gregory Street. Sp\u00e4testens 1926 war er wieder in Springfield, und am 11. August 1926 heiratete er in Chester, Vermont, Mary Abbie West aus Chester Depot. Die Tochter Gwendolyn wurde 1927 geboren, Richard 1930 und Alma sp\u00e4ter. 1942 wohnte er an der Adresse 6 Bridge Street, Springfield, und arbeitete f\u00fcr das U.S. Post Office Department, Main Street, Springfield; 1950 war er 62 und lebte in Springfield. Die Karte, die in der Vermont-Serie auf seine Karte von 1942 folgt, wahrscheinlich deren R\u00fcckseite, beschreibt einen Mann von 5 Fu\u00df 7 Zoll Gr\u00f6\u00dfe und 142 Pfund, mit blauen Augen und braunem Haar. Er starb am 22. Mai 1966 im DeGoesbriand Memorial Hospital in Burlington, Vermont, im Alter von 78 Jahren, im Ruhestand und wohnhaft an der Adresse 6 Bridge Street, Springfield, und seine Sterbeurkunde nennt seine Frau als Mary Abbie. Familientradition: Die Familie erinnerte sich an Sommertage auf einer Farm der Familie West in Wells, Maine. Dieser Ort ist nur ein Hinweis, deshalb steht er nicht auf der Karte. [^s05] [^s03] [^s27] [^s41] [^s42] [^s48] [^s49] [^s52] [^s55] [^s57] [^s66]",
+      "story_de": "Harry James Farr wurde am 3. April 1888 in Denver, Colorado, als Sohn von George Oscar Farr (geboren in Westfield, Massachusetts) und Alice Beard (geboren in Andover, Vermont) geboren, laut seiner Heiratskarte von 1926 und seiner Sterbeurkunde von 1966. Er diente ein Jahr als Korporal in der Vermont National Guard und wurde im Juli 1913 entlassen. Am 4. Dezember 1912 heiratete er Laura Mary Seward in Springfield, Vermont; diese Ehe endete mit der Scheidung. Im Juni 1917 war er Briefträger beim U.S. Post Office in Bridgeport, Connecticut, und wohnte an der Adresse 276 Gregory Street. Spätestens 1926 war er wieder in Springfield, und am 11. August 1926 heiratete er in Chester, Vermont, Mary Abbie West aus Chester Depot. Die Tochter Gwendolyn wurde 1927 geboren, Richard 1930 und Alma später. 1942 wohnte er an der Adresse 6 Bridge Street, Springfield, und arbeitete für das U.S. Post Office Department, Main Street, Springfield; 1950 war er 62 und lebte in Springfield. Die Karte, die in der Vermont-Serie auf seine Karte von 1942 folgt, wahrscheinlich deren Rückseite, beschreibt einen Mann von 5 Fuß 7 Zoll Größe und 142 Pfund, mit blauen Augen und braunem Haar. Er starb am 22. Mai 1966 im DeGoesbriand Memorial Hospital in Burlington, Vermont, im Alter von 78 Jahren, im Ruhestand und wohnhaft an der Adresse 6 Bridge Street, Springfield, und seine Sterbeurkunde nennt seine Frau als Mary Abbie. Familientradition: Die Familie erinnerte sich an Sommertage auf einer Farm der Familie West in Wells, Maine. Dieser Ort ist nur ein Hinweis, deshalb steht er nicht auf der Karte. [^s05] [^s03] [^s27] [^s41] [^s42] [^s48] [^s49] [^s52] [^s55] [^s57] [^s66]",
       "summary": "Harry James Farr was born in Denver, Colorado, on April 3, 1888, was a letter carrier and postal worker, married Mary Abbie West at Chester in 1926, and died in Burlington, Vermont, on May 22, 1966.",
-      "summary_de": "Harry James Farr wurde am 3. April 1888 in Denver, Colorado, geboren, war Brieftr\u00e4ger und Postbediensteter, heiratete 1926 Mary Abbie West in Chester und starb am 22. Mai 1966 in Burlington, Vermont.",
+      "summary_de": "Harry James Farr wurde am 3. April 1888 in Denver, Colorado, geboren, war Briefträger und Postbediensteter, heiratete 1926 Mary Abbie West in Chester und starb am 22. Mai 1966 in Burlington, Vermont.",
       "relatedPages": [
         {
           "url": "farr.html",
@@ -1659,9 +1836,9 @@
           "file": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-zoom.jpg",
           "thumb": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-zoom.jpg",
           "caption": "1950 census, Springfield VT, ED 14-41, sheet 12, lines 24 to 26: Harry J. Farr (head, 62, Colorado), Mary A. (wife, 48, Vermont, postal clerk), Alma B. (daughter, 16)",
-          "caption_de": "Volksz\u00e4hlung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
+          "caption_de": "Volkszählung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
           "alt": "1950 census, Springfield VT, ED 14-41, sheet 12, lines 24 to 26: Harry J. Farr (head, 62, Colorado), Mary A. (wife, 48, Vermont, postal clerk), Alma B. (daughter, 16)",
-          "alt_de": "Volksz\u00e4hlung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
+          "alt_de": "Volkszählung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
           "sourceId": "s05"
         },
         {
@@ -1669,9 +1846,9 @@
           "file": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-highlighted.jpg",
           "thumb": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-zoom.jpg",
           "caption": "Full page, with the entry marked: 1950 census, Springfield VT, ED 14-41, sheet 12, lines 24 to 26: Harry J. Farr (head, 62, Colorado), Mary A. (wife, 48, Vermont, postal clerk), Alma B. (daughter, 16)",
-          "caption_de": "Ganze Seite, der Eintrag ist markiert: Volksz\u00e4hlung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
+          "caption_de": "Ganze Seite, der Eintrag ist markiert: Volkszählung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
           "alt": "Full record page with the entry marked. 1950 census, Springfield VT, ED 14-41, sheet 12, lines 24 to 26: Harry J. Farr (head, 62, Colorado), Mary A. (wife, 48, Vermont, postal clerk), Alma B. (daughter, 16)",
-          "alt_de": "Ganze Seite, der Eintrag ist markiert. Volksz\u00e4hlung 1950, Springfield VT, ED 14-41, Bogen 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
+          "alt_de": "Ganze Seite, der Eintrag ist markiert. Volkszählung 1950, Springfield VT, ED 14-41, Bogen 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
           "sourceId": "s05"
         },
         {
@@ -1679,9 +1856,9 @@
           "file": "images/records/1926-marriage-farr-west-springfield-vt-groom-card-ancestry-zoom.jpg",
           "thumb": "images/records/1926-marriage-farr-west-springfield-vt-groom-card-ancestry-zoom.jpg",
           "caption": "Vermont marriage card, Springfield, August 11, 1926: Farr, Harry James, age 38, second marriage, divorced, letter carrier, born Denver, Colorado; father George Oscar Farr; mother Alice Beard",
-          "caption_de": "Heiratskarte Vermont, Springfield, 11. August 1926: Farr, Harry James, 38 Jahre, zweite Ehe, geschieden, Brieftr\u00e4ger, geboren in Denver, Colorado; Vater George Oscar Farr; Mutter Alice Beard",
+          "caption_de": "Heiratskarte Vermont, Springfield, 11. August 1926: Farr, Harry James, 38 Jahre, zweite Ehe, geschieden, Briefträger, geboren in Denver, Colorado; Vater George Oscar Farr; Mutter Alice Beard",
           "alt": "Vermont marriage card, Springfield, August 11, 1926: Farr, Harry James, age 38, second marriage, divorced, letter carrier, born Denver, Colorado; father George Oscar Farr; mother Alice Beard",
-          "alt_de": "Heiratskarte Vermont, Springfield, 11. August 1926: Farr, Harry James, 38 Jahre, zweite Ehe, geschieden, Brieftr\u00e4ger, geboren in Denver, Colorado; Vater George Oscar Farr; Mutter Alice Beard",
+          "alt_de": "Heiratskarte Vermont, Springfield, 11. August 1926: Farr, Harry James, 38 Jahre, zweite Ehe, geschieden, Briefträger, geboren in Denver, Colorado; Vater George Oscar Farr; Mutter Alice Beard",
           "sourceId": "s48"
         },
         {
@@ -1689,9 +1866,9 @@
           "file": "images/records/1926-marriage-farr-west-springfield-vt-groom-card-ancestry-highlighted.jpg",
           "thumb": "images/records/1926-marriage-farr-west-springfield-vt-groom-card-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: Vermont marriage card, Springfield, August 11, 1926: Farr, Harry James, age 38, second marriage, divorced, letter carrier, born Denver, Colorado; father George Oscar Farr; mother Alice Beard",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Heiratskarte von Vermont, Springfield, 11. August 1926: Farr, Harry James, Alter 38, zweite Ehe, geschieden, Brieftr\u00e4ger, geboren Denver, Colorado; Vater George Oscar Farr; Mutter Alice Beard",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Heiratskarte von Vermont, Springfield, 11. August 1926: Farr, Harry James, Alter 38, zweite Ehe, geschieden, Briefträger, geboren Denver, Colorado; Vater George Oscar Farr; Mutter Alice Beard",
           "alt": "Full record with the entry marked. Vermont marriage card, Springfield, August 11, 1926: Farr, Harry James, age 38, second marriage, divorced, letter carrier, born Denver, Colorado; father George Oscar Farr; mother Alice Beard",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Heiratskarte Vermont, Springfield, 11. August 1926: Farr, Harry James, Alter 38, zweite Ehe, geschieden, Brieftr\u00e4ger, geboren in Denver, Colorado; Vater George Oscar Farr; Mutter Alice Beard",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Heiratskarte Vermont, Springfield, 11. August 1926: Farr, Harry James, Alter 38, zweite Ehe, geschieden, Briefträger, geboren in Denver, Colorado; Vater George Oscar Farr; Mutter Alice Beard",
           "sourceId": "s48"
         },
         {
@@ -1699,9 +1876,9 @@
           "file": "images/records/1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry-zoom.jpg",
           "thumb": "images/records/1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry-zoom.jpg",
           "caption": "1917 draft card, Bridgeport, Connecticut: Harry James Farr, born April 3, 1888, Denver; letter carrier, U.S. Post Office; corporal, Vermont National Guard",
-          "caption_de": "Musterungskarte 1917, Bridgeport, Connecticut: Harry James Farr, geboren 3. April 1888, Denver; Brieftr\u00e4ger, U.S. Post Office; Korporal, Vermont National Guard",
+          "caption_de": "Musterungskarte 1917, Bridgeport, Connecticut: Harry James Farr, geboren 3. April 1888, Denver; Briefträger, U.S. Post Office; Korporal, Vermont National Guard",
           "alt": "1917 draft card, Bridgeport, Connecticut: Harry James Farr, born April 3, 1888, Denver; letter carrier, U.S. Post Office; corporal, Vermont National Guard",
-          "alt_de": "Musterungskarte 1917, Bridgeport, Connecticut: Harry James Farr, geboren 3. April 1888, Denver; Brieftr\u00e4ger, U.S. Post Office; Korporal, Vermont National Guard",
+          "alt_de": "Musterungskarte 1917, Bridgeport, Connecticut: Harry James Farr, geboren 3. April 1888, Denver; Briefträger, U.S. Post Office; Korporal, Vermont National Guard",
           "sourceId": "s52"
         },
         {
@@ -1709,9 +1886,9 @@
           "file": "images/records/1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry-highlighted.jpg",
           "thumb": "images/records/1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: 1917 draft card, Bridgeport, Connecticut: Harry James Farr, born April 3, 1888, Denver; letter carrier, U.S. Post Office; corporal, Vermont National Guard",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Musterungskarte 1917, Bridgeport, Connecticut: Harry James Farr, geboren 3. April 1888, Denver; Brieftr\u00e4ger, U.S. Post Office; Korporal, Vermont National Guard",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Musterungskarte 1917, Bridgeport, Connecticut: Harry James Farr, geboren 3. April 1888, Denver; Briefträger, U.S. Post Office; Korporal, Vermont National Guard",
           "alt": "Full record with the entry marked. 1917 draft card, Bridgeport, Connecticut: Harry James Farr, born April 3, 1888, Denver; letter carrier, U.S. Post Office; corporal, Vermont National Guard",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Musterungskarte 1917, Bridgeport, Connecticut: Harry James Farr, geboren 3. April 1888, Denver; Brieftr\u00e4ger, U.S. Post Office; Korporal, Vermont National Guard",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Musterungskarte 1917, Bridgeport, Connecticut: Harry James Farr, geboren 3. April 1888, Denver; Briefträger, U.S. Post Office; Korporal, Vermont National Guard",
           "sourceId": "s52"
         },
         {
@@ -1759,9 +1936,9 @@
           "file": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry-zoom.jpg",
           "thumb": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry-zoom.jpg",
           "caption": "Back of a 1942 draft card (image 3109, probably Harry James Farr): 5 feet 7 inches, 142 pounds, blue eyes, brown hair, April 27, 1942, Local Board 2, Windsor County, Woodstock, Vermont",
-          "caption_de": "R\u00fcckseite einer Musterungskarte von 1942 (Bild 3109, wahrscheinlich Harry James Farr): 5 Fu\u00df 7 Zoll, 142 Pfund, blaue Augen, braunes Haar, 27. April 1942, Local Board 2, Windsor County, Woodstock, Vermont",
+          "caption_de": "Rückseite einer Musterungskarte von 1942 (Bild 3109, wahrscheinlich Harry James Farr): 5 Fuß 7 Zoll, 142 Pfund, blaue Augen, braunes Haar, 27. April 1942, Local Board 2, Windsor County, Woodstock, Vermont",
           "alt": "Back of a 1942 draft card (image 3109, probably Harry James Farr): 5 feet 7 inches, 142 pounds, blue eyes, brown hair, April 27, 1942, Local Board 2, Windsor County, Woodstock, Vermont",
-          "alt_de": "R\u00fcckseite einer Musterungskarte von 1942 (Bild 3109, wahrscheinlich Harry James Farr): 5 Fu\u00df 7 Zoll, 142 Pfund, blaue Augen, braunes Haar, 27. April 1942, Local Board 2, Windsor County, Woodstock, Vermont",
+          "alt_de": "Rückseite einer Musterungskarte von 1942 (Bild 3109, wahrscheinlich Harry James Farr): 5 Fuß 7 Zoll, 142 Pfund, blaue Augen, braunes Haar, 27. April 1942, Local Board 2, Windsor County, Woodstock, Vermont",
           "sourceId": "s66"
         },
         {
@@ -1769,9 +1946,9 @@
           "file": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry-highlighted.jpg",
           "thumb": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: Back of a 1942 draft card (image 3109, probably Harry James Farr): 5 feet 7 inches, 142 pounds, blue eyes, brown hair, April 27, 1942, Local Board 2, Windsor County, Woodstock, Vermont",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: R\u00fcckseite einer Musterungskarte von 1942 (Bild 3109, wahrscheinlich Harry James Farr): 5 Fu\u00df 7 Zoll, 142 Pfund, blaue Augen, braunes Haar, 27. April 1942, Local Board 2, Windsor County, Woodstock, Vermont",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Rückseite einer Musterungskarte von 1942 (Bild 3109, wahrscheinlich Harry James Farr): 5 Fuß 7 Zoll, 142 Pfund, blaue Augen, braunes Haar, 27. April 1942, Local Board 2, Windsor County, Woodstock, Vermont",
           "alt": "Full record with the entry marked. Back of a 1942 draft card (image 3109, probably Harry James Farr): 5 feet 7 inches, 142 pounds, blue eyes, brown hair, April 27, 1942, Local Board 2, Windsor County, Woodstock, Vermont",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. R\u00fcckseite einer Musterungskarte von 1942 (Bild 3109, wahrscheinlich Harry James Farr): 5 Fu\u00df 7 Zoll, 142 Pfund, blaue Augen, braunes Haar, 27. April 1942, Local Board 2, Windsor County, Woodstock, Vermont",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Rückseite einer Musterungskarte von 1942 (Bild 3109, wahrscheinlich Harry James Farr): 5 Fuß 7 Zoll, 142 Pfund, blaue Augen, braunes Haar, 27. April 1942, Local Board 2, Windsor County, Woodstock, Vermont",
           "sourceId": "s66"
         }
       ],
@@ -1813,7 +1990,7 @@
       "occupations": [
         {
           "title": "Letter carrier, U.S. Post Office",
-          "title_de": "Brieftr\u00e4ger, U.S. Post Office",
+          "title_de": "Briefträger, U.S. Post Office",
           "place": "Bridgeport, Connecticut",
           "years": "1917",
           "confidence": "confirmed",
@@ -1824,7 +2001,7 @@
         },
         {
           "title": "Letter carrier and city mail carrier",
-          "title_de": "Brieftr\u00e4ger und st\u00e4dtischer Brieftr\u00e4ger",
+          "title_de": "Briefträger und städtischer Briefträger",
           "place": "Springfield, Vermont",
           "years": "1926 to 1930",
           "confidence": "confirmed",
@@ -1837,7 +2014,7 @@
         },
         {
           "title": "Worker, United States Post Office Department",
-          "title_de": "Besch\u00e4ftigter, United States Post Office Department",
+          "title_de": "Beschäftigter, United States Post Office Department",
           "place": "Springfield, Vermont",
           "years": "1942",
           "confidence": "confirmed",
@@ -1864,7 +2041,7 @@
           "label": "Vermont National Guard",
           "label_de": "Vermont National Guard",
           "value": "In 1917 he told the draft board he had served one year as a corporal in the Vermont National Guard infantry, and the registrar wrote that he was discharged on July 8, 1913 for chronic liver trouble. He was described as medium height, slender, with blue eyes and brown hair.",
-          "value_de": "1917 gab er gegen\u00fcber der Musterungsbeh\u00f6rde an, ein Jahr als Corporal in der Infanterie der Vermont National Guard gedient zu haben, und der Registrar vermerkte, dass er am 8. Juli 1913 wegen chronischer Leberbeschwerden entlassen wurde. Er wurde als mittelgro\u00df, schlank, mit blauen Augen und braunem Haar beschrieben.",
+          "value_de": "1917 gab er gegenüber der Musterungsbehörde an, ein Jahr als Corporal in der Infanterie der Vermont National Guard gedient zu haben, und der Registrar vermerkte, dass er am 8. Juli 1913 wegen chronischer Leberbeschwerden entlassen wurde. Er wurde als mittelgroß, schlank, mit blauen Augen und braunem Haar beschrieben.",
           "confidence": "confirmed",
           "sourceIds": [
             "s52"
@@ -1874,7 +2051,7 @@
           "label": "1942 description",
           "label_de": "Beschreibung von 1942",
           "value": "The back of a 1942 draft card, probably his, gives 5 feet 7 inches, 142 pounds, blue eyes, brown hair and a ruddy complexion, registered April 27, 1942 for Local Board 2, Windsor County, at Woodstock, Vermont. It is matched to him by image order, so it is probable.",
-          "value_de": "Die R\u00fcckseite einer Musterungskarte von 1942, wahrscheinlich seine, gibt 5 Fu\u00df 7 Zoll, 142 Pfund, blaue Augen, braunes Haar und einen r\u00f6tlichen Teint an, registriert am 27. April 1942 f\u00fcr Local Board 2, Windsor County, in Woodstock, Vermont. Sie ist ihm nach der Bildreihenfolge zugeordnet, daher ist die Zuordnung wahrscheinlich.",
+          "value_de": "Die Rückseite einer Musterungskarte von 1942, wahrscheinlich seine, gibt 5 Fuß 7 Zoll, 142 Pfund, blaue Augen, braunes Haar und einen rötlichen Teint an, registriert am 27. April 1942 für Local Board 2, Windsor County, in Woodstock, Vermont. Sie ist ihm nach der Bildreihenfolge zugeordnet, daher ist die Zuordnung wahrscheinlich.",
           "confidence": "probable",
           "sourceIds": [
             "s66"
@@ -1951,7 +2128,7 @@
         "placeId": "peru-vt"
       },
       "story": "Mary Abbie West, called Abby in the family, was born in Peru, Vermont, in 1901 or 1902, the daughter of William Wallace West and Alice Dina Waite (born in Dorset, Vermont), according to her 1926 marriage card. She was living at Chester Depot, and is probably the Abbie West paid for teaching in the Chester schools that year, when on August 11, 1926 she married Harry James Farr at Chester; it was her first marriage and his second. She was the mother of Gwendolyn (born July 1, 1927), Richard (born July 1, 1930) and Alma; both children's birth cards give her place of birth as Peru, Vermont. In 1942 Harry named her as the person who would always know his address, and in 1950 she worked as a clerk at the post office in Springfield. Her husband's 1966 death certificate names her as his wife. Family tradition: West relatives remembered a farm in Wells, Maine. That place is not on the map. [^s27] [^s05] [^s36] [^s41] [^s40] [^s49] [^s50] [^s55] [^s57]",
-      "story_de": "Mary Abbie West, in der Familie Abby genannt, wurde 1901 oder 1902 in Peru, Vermont, geboren, als Tochter von William Wallace West und Alice Dina Waite (geboren in Dorset, Vermont), laut ihrer Heiratskarte von 1926. Sie lebte in Chester Depot und ist wahrscheinlich die Abbie West, die in jenem Jahr f\u00fcr den Unterricht an den Schulen in Chester bezahlt wurde, als sie am 11. August 1926 in Chester Harry James Farr heiratete; es war ihre erste Ehe und seine zweite. Sie war die Mutter von Gwendolyn (geboren am 1. Juli 1927), Richard (geboren am 1. Juli 1930) und Alma; die Geburtskarten beider Kinder geben als Geburtsort der Mutter Peru, Vermont, an. 1942 nannte Harry sie als die Person, die seine Anschrift immer kennen w\u00fcrde, und 1950 arbeitete sie als Angestellte im Postamt in Springfield. Die Sterbeurkunde ihres Mannes von 1966 nennt sie als seine Ehefrau. Familientradition: Verwandte der Familie West erinnerten sich an einen Hof in Wells, Maine. Dieser Ort steht nicht auf der Karte. [^s27] [^s05] [^s36] [^s41] [^s40] [^s49] [^s50] [^s55] [^s57]",
+      "story_de": "Mary Abbie West, in der Familie Abby genannt, wurde 1901 oder 1902 in Peru, Vermont, geboren, als Tochter von William Wallace West und Alice Dina Waite (geboren in Dorset, Vermont), laut ihrer Heiratskarte von 1926. Sie lebte in Chester Depot und ist wahrscheinlich die Abbie West, die in jenem Jahr für den Unterricht an den Schulen in Chester bezahlt wurde, als sie am 11. August 1926 in Chester Harry James Farr heiratete; es war ihre erste Ehe und seine zweite. Sie war die Mutter von Gwendolyn (geboren am 1. Juli 1927), Richard (geboren am 1. Juli 1930) und Alma; die Geburtskarten beider Kinder geben als Geburtsort der Mutter Peru, Vermont, an. 1942 nannte Harry sie als die Person, die seine Anschrift immer kennen würde, und 1950 arbeitete sie als Angestellte im Postamt in Springfield. Die Sterbeurkunde ihres Mannes von 1966 nennt sie als seine Ehefrau. Familientradition: Verwandte der Familie West erinnerten sich an einen Hof in Wells, Maine. Dieser Ort steht nicht auf der Karte. [^s27] [^s05] [^s36] [^s41] [^s40] [^s49] [^s50] [^s55] [^s57]",
       "summary": "Mary Abbie West was born in Peru, Vermont, about 1902, married Harry James Farr at Chester in 1926, and was the mother of Gwendolyn, Richard and Alma.",
       "summary_de": "Mary Abbie West wurde um 1902 in Peru, Vermont, geboren, heiratete 1926 in Chester Harry James Farr und war die Mutter von Gwendolyn, Richard und Alma.",
       "relatedPages": [
@@ -1966,7 +2143,7 @@
         {
           "name": "Mary A. Farr",
           "note": "The name on the 1950 census line.",
-          "note_de": "Der Name in der Zeile der Volksz\u00e4hlung von 1950.",
+          "note_de": "Der Name in der Zeile der Volkszählung von 1950.",
           "confidence": "confirmed",
           "sourceIds": [
             "s05"
@@ -2005,9 +2182,9 @@
           "file": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-zoom.jpg",
           "thumb": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-zoom.jpg",
           "caption": "1950 census, Springfield VT, ED 14-41, sheet 12, lines 24 to 26: Harry J. Farr (head, 62, Colorado), Mary A. (wife, 48, Vermont, postal clerk), Alma B. (daughter, 16)",
-          "caption_de": "Volksz\u00e4hlung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
+          "caption_de": "Volkszählung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
           "alt": "1950 census, Springfield VT, ED 14-41, sheet 12, lines 24 to 26: Harry J. Farr (head, 62, Colorado), Mary A. (wife, 48, Vermont, postal clerk), Alma B. (daughter, 16)",
-          "alt_de": "Volksz\u00e4hlung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
+          "alt_de": "Volkszählung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
           "sourceId": "s05"
         },
         {
@@ -2015,9 +2192,9 @@
           "file": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-highlighted.jpg",
           "thumb": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-zoom.jpg",
           "caption": "Full page, with the entry marked: 1950 census, Springfield VT, ED 14-41, sheet 12, lines 24 to 26: Harry J. Farr (head, 62, Colorado), Mary A. (wife, 48, Vermont, postal clerk), Alma B. (daughter, 16)",
-          "caption_de": "Ganze Seite, der Eintrag ist markiert: Volksz\u00e4hlung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
+          "caption_de": "Ganze Seite, der Eintrag ist markiert: Volkszählung 1950, Springfield VT, ED 14-41, Blatt 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
           "alt": "Full record page with the entry marked. 1950 census, Springfield VT, ED 14-41, sheet 12, lines 24 to 26: Harry J. Farr (head, 62, Colorado), Mary A. (wife, 48, Vermont, postal clerk), Alma B. (daughter, 16)",
-          "alt_de": "Ganze Seite, der Eintrag ist markiert. Volksz\u00e4hlung 1950, Springfield VT, ED 14-41, Bogen 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
+          "alt_de": "Ganze Seite, der Eintrag ist markiert. Volkszählung 1950, Springfield VT, ED 14-41, Bogen 12, Zeilen 24 bis 26: Harry J. Farr (Haushaltsvorstand, 62, Colorado), Mary A. (Ehefrau, 48, Vermont, Postangestellte), Alma B. (Tochter, 16)",
           "sourceId": "s05"
         },
         {
@@ -2134,7 +2311,7 @@
         }
       ],
       "story": "Laura Mary Seward married Harry James Farr in Springfield, Vermont, on December 4, 1912, the town's printed register shows. Their son George was born on October 27, 1917, when Harry was a letter carrier in Bridgeport, Connecticut. The marriage ended in divorce before August 1926, when Harry's second marriage card calls him divorced. On April 28, 1928, at Bridgeport, Laura Farr married Daniel Marr, and her son grew up as George Seward Marr. Laura Marr died at Milford, Connecticut, on January 20, 1975; the Social Security file gives her birth as October 14, 1890. Online trees that say she died in California in 1990, aged 100, are not supported by any record found, and some of them have mixed her up with another Laura Mae Seward. [^s03] [^s41] [^s88] [^s89] [^s82]",
-      "story_de": "Laura Mary Seward heiratete Harry James Farr am 4. Dezember 1912 in Springfield, Vermont, wie das gedruckte Register des Ortes zeigt. Sie war Harrys erste Frau; die Kinder Gwendolyn, Richard und Alma stammen aus seiner sp\u00e4teren Ehe mit Mary Abbie West. Was aus Laura wurde, ist noch nicht bekannt. [^s03]",
+      "story_de": "Laura Mary Seward heiratete Harry James Farr am 4. Dezember 1912 in Springfield, Vermont, wie das gedruckte Register des Ortes zeigt. Sie war Harrys erste Frau; die Kinder Gwendolyn, Richard und Alma stammen aus seiner späteren Ehe mit Mary Abbie West. Was aus Laura wurde, ist noch nicht bekannt. [^s03]",
       "summary": "Laura Mary Seward was Harry Farr's first wife and George's mother; she married Daniel Marr in 1928 and died at Milford, Connecticut, in 1975.",
       "summary_de": "Laura Mary Seward heiratete Harry James Farr am 4. Dezember 1912 in Springfield, Vermont, wie das gedruckte Register der Gemeinde zeigt.",
       "relatedPages": [
@@ -2296,7 +2473,7 @@
       },
       "parentLinkConfidence": "probable",
       "story": "Roy E. Crosby was born on February 25, 1925 and raised in Chicopee, Massachusetts, one of at least nine children of Ernest and Eva (Pierce) Crosby. In the Second World War he served in the U.S. Navy aboard the escort carrier Marcus Island and fought in the Battle of Leyte Gulf in October 1944. He married Dorothy Richardson, and in 1950 they moved to West Springfield, where they raised Robert, Debra, Rick and Lynn. Roy worked as a pressman for the Springfield Newspapers, where he also played AA ball, and finished his career as an HVAC technician at Western New England College. A lifelong Yankees fan, he built a summer home on Otis Reservoir with his family. He died at home on May 2, 2014 after 65 years of marriage and was buried with military honors at the Massachusetts Veterans Memorial Cemetery in Agawam. [^s20] [^s21] [^s23] [^s24]",
-      "story_de": "Roy E. Crosby wurde am 25. Februar 1925 geboren und wuchs in Chicopee, Massachusetts, auf, als einer von mindestens neun Kindern von Ernest und Eva (Pierce) Crosby. Im Zweiten Weltkrieg diente er in der U.S. Navy an Bord des Geleitflugzeugtr\u00e4gers Marcus Island und k\u00e4mpfte im Oktober 1944 in der Schlacht von Leyte Gulf. Er heiratete Dorothy Richardson, und 1950 zogen sie nach West Springfield, wo sie Robert, Debra, Rick und Lynn gro\u00dfzogen. Roy arbeitete als Druckmaschinenf\u00fchrer bei den Springfield Newspapers, wo er auch Baseball der Klasse AA spielte, und beendete seine Laufbahn als HLK-Techniker am Western New England College. Als lebenslanger Anh\u00e4nger der Yankees baute er mit seiner Familie ein Sommerhaus am Otis Reservoir. Er starb am 2. Mai 2014 zu Hause nach 65 Ehejahren und wurde mit milit\u00e4rischen Ehren auf dem Massachusetts Veterans Memorial Cemetery in Agawam beigesetzt. [^s20] [^s21] [^s23] [^s24]",
+      "story_de": "Roy E. Crosby wurde am 25. Februar 1925 geboren und wuchs in Chicopee, Massachusetts, auf, als einer von mindestens neun Kindern von Ernest und Eva (Pierce) Crosby. Im Zweiten Weltkrieg diente er in der U.S. Navy an Bord des Geleitflugzeugträgers Marcus Island und kämpfte im Oktober 1944 in der Schlacht von Leyte Gulf. Er heiratete Dorothy Richardson, und 1950 zogen sie nach West Springfield, wo sie Robert, Debra, Rick und Lynn großzogen. Roy arbeitete als Druckmaschinenführer bei den Springfield Newspapers, wo er auch Baseball der Klasse AA spielte, und beendete seine Laufbahn als HLK-Techniker am Western New England College. Als lebenslanger Anhänger der Yankees baute er mit seiner Familie ein Sommerhaus am Otis Reservoir. Er starb am 2. Mai 2014 zu Hause nach 65 Ehejahren und wurde mit militärischen Ehren auf dem Massachusetts Veterans Memorial Cemetery in Agawam beigesetzt. [^s20] [^s21] [^s23] [^s24]",
       "summary": "Roy E.",
       "summary_de": "Roy E.",
       "relatedPages": [
@@ -2408,7 +2585,7 @@
       },
       "parentLinkConfidence": "probable",
       "story": "Dorothy R. Richardson was born on October 24, 1928 to Robert and Anne (Ernst) Richardson and raised in Chicopee, Massachusetts. She married Roy E. Crosby and moved with him to West Springfield in 1950, where she was a proud homemaker. Like Roy she was a lifelong Yankees fan, and she spent her summers at the family's home on Otis Reservoir. Her brother Robert Richardson and sister Barbara Vogel died before her. Dorothy died in February 2022 and was interred with Roy at the Massachusetts Veterans Memorial Cemetery in Agawam. [^s21] [^s20]",
-      "story_de": "Dorothy R. Richardson wurde am 24. Oktober 1928 als Tochter von Robert und Anne (Ernst) Richardson geboren und wuchs in Chicopee, Massachusetts, auf. Sie heiratete Roy E. Crosby und zog 1950 mit ihm nach West Springfield, wo sie eine stolze Hausfrau war. Wie Roy war sie zeitlebens Anh\u00e4ngerin der Yankees, und sie verbrachte ihre Sommer im Haus der Familie am Otis Reservoir. Ihr Bruder Robert Richardson und ihre Schwester Barbara Vogel starben vor ihr. Dorothy starb im Februar 2022 und wurde mit Roy auf dem Massachusetts Veterans Memorial Cemetery in Agawam beigesetzt. [^s21] [^s20]",
+      "story_de": "Dorothy R. Richardson wurde am 24. Oktober 1928 als Tochter von Robert und Anne (Ernst) Richardson geboren und wuchs in Chicopee, Massachusetts, auf. Sie heiratete Roy E. Crosby und zog 1950 mit ihm nach West Springfield, wo sie eine stolze Hausfrau war. Wie Roy war sie zeitlebens Anhängerin der Yankees, und sie verbrachte ihre Sommer im Haus der Familie am Otis Reservoir. Ihr Bruder Robert Richardson und ihre Schwester Barbara Vogel starben vor ihr. Dorothy starb im Februar 2022 und wurde mit Roy auf dem Massachusetts Veterans Memorial Cemetery in Agawam beigesetzt. [^s21] [^s20]",
       "summary": "Dorothy R.",
       "summary_de": "Dorothy R.",
       "relatedPages": [
@@ -2422,7 +2599,7 @@
       "occupations": [
         {
           "title": "Homemaker",
-          "title_de": "Haushaltsf\u00fchrend",
+          "title_de": "Haushaltsführend",
           "confidence": "probable",
           "sourceIds": [
             "s21"
@@ -2505,7 +2682,7 @@
       },
       "parentLinkConfidence": "probable",
       "story": "Ernest Allan Crosby was born at Norwood, Yarmouth County, Nova Scotia, probably on June 1, 1884 (his 1918 draft card; his 1942 card writes the date as 1/6/1884), the son of James W. and Asenath (Porter) Crosby. Through his grandfather Joseph N. Crosby the line runs back through Nathan, James and Lemuel to Theophilus Crosby of Cape Cod. Like many young people from Yarmouth County he moved to Massachusetts, and on July 6, 1906, aged 22, he married Eva E. Pierce of Brazil Lake at Wakefield. Their first child, Ruby Evelyn, was born in Wakefield that November. On September 12, 1918 he registered for the draft at Chicopee, living on Luther Street, with Eva Etta Crosby as his nearest relative. The family settled in Chicopee, where they raised at least nine children: Esther, Ruby, Winston, Ivoline, Thelma, Gordon, Muriel, Roy and Bernard. In 1942, aged 57, he lived at 35 Haven Avenue, Chicopee, worked for the A. G. Spalding Company, and named Mrs. Eva Crosby as the person who would always know his address. Eva died in 1944. In the 1950 census Ernest, then 65 and widowed, was still in Chicopee, on the second floor of 24 Roosevelt Avenue, working 50 hours a week as a turret lathe operator for a sporting goods manufacturer, with his daughter Thelma, and with his daughter Muriel and her husband Douglas Rhodes. He died in 1958 and is buried beside Eva in Hillcrest Park Cemetery, Springfield. [^s28] [^s04] [^s22] [^s23] [^s54] [^s56]",
-      "story_de": "Ernest Allan Crosby wurde in Norwood, Yarmouth County, Nova Scotia (Neuschottland), wahrscheinlich am 1. Juni 1884 geboren (seine Musterungskarte von 1918; seine Karte von 1942 schreibt das Datum als 1/6/1884), als Sohn von James W. und Asenath (Porter) Crosby. Wie viele junge Leute aus Yarmouth County zog er nach Massachusetts und heiratete am 6. Juli 1906, im Alter von 22 Jahren, Eva E. Pierce aus Brazil Lake in Wakefield. Ihr erstes Kind, Ruby Evelyn, wurde im November desselben Jahres in Wakefield geboren. Am 12. September 1918 meldete er sich in Chicopee zur Musterung. Er wohnte in der Luther Street und gab Eva Etta Crosby als n\u00e4chste Angeh\u00f6rige an. Die Familie lie\u00df sich in Chicopee nieder, wo sie mindestens neun Kinder gro\u00dfzog: Esther, Ruby, Winston, Ivoline, Thelma, Gordon, Muriel, Roy und Bernard. 1942, im Alter von 57 Jahren, lebte er unter der Adresse 35 Haven Avenue, Chicopee, arbeitete f\u00fcr die A. G. Spalding Company und nannte Mrs. Eva Crosby als die Person, die seine Anschrift immer kennen w\u00fcrde. Eva starb 1944. In der Volksz\u00e4hlung von 1950 war Ernest, damals 65 und verwitwet, noch in Chicopee, mit seiner Tochter Thelma sowie mit seiner Tochter Muriel und deren Ehemann Douglas Rhodes. Er starb 1958 und ist neben Eva auf dem Hillcrest Park Cemetery, Springfield, beigesetzt. [^s28] [^s04] [^s22] [^s23] [^s54] [^s56]",
+      "story_de": "Ernest Allan Crosby wurde in Norwood, Yarmouth County, Nova Scotia (Neuschottland), wahrscheinlich am 1. Juni 1884 geboren (seine Musterungskarte von 1918; seine Karte von 1942 schreibt das Datum als 1/6/1884), als Sohn von James W. und Asenath (Porter) Crosby. Wie viele junge Leute aus Yarmouth County zog er nach Massachusetts und heiratete am 6. Juli 1906, im Alter von 22 Jahren, Eva E. Pierce aus Brazil Lake in Wakefield. Ihr erstes Kind, Ruby Evelyn, wurde im November desselben Jahres in Wakefield geboren. Am 12. September 1918 meldete er sich in Chicopee zur Musterung. Er wohnte in der Luther Street und gab Eva Etta Crosby als nächste Angehörige an. Die Familie ließ sich in Chicopee nieder, wo sie mindestens neun Kinder großzog: Esther, Ruby, Winston, Ivoline, Thelma, Gordon, Muriel, Roy und Bernard. 1942, im Alter von 57 Jahren, lebte er unter der Adresse 35 Haven Avenue, Chicopee, arbeitete für die A. G. Spalding Company und nannte Mrs. Eva Crosby als die Person, die seine Anschrift immer kennen würde. Eva starb 1944. In der Volkszählung von 1950 war Ernest, damals 65 und verwitwet, noch in Chicopee, mit seiner Tochter Thelma sowie mit seiner Tochter Muriel und deren Ehemann Douglas Rhodes. Er starb 1958 und ist neben Eva auf dem Hillcrest Park Cemetery, Springfield, beigesetzt. [^s28] [^s04] [^s22] [^s23] [^s54] [^s56]",
       "summary": "Ernest Allan Crosby was born at Norwood, Nova Scotia, probably on June 1, 1884, lived in Chicopee, Massachusetts, and died in 1958.",
       "summary_de": "Ernest Allan Crosby wurde in Norwood, Nova Scotia (Neuschottland), geboren, wahrscheinlich am 1. Juni 1884, lebte in Chicopee, Massachusetts, und starb 1958.",
       "relatedPages": [
@@ -2522,9 +2699,9 @@
           "file": "images/records/1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-zoom.jpg",
           "thumb": "images/records/1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-zoom.jpg",
           "caption": "1950 census, Chicopee MA, ED 7-40, sheet 73, lines 14 to 17: Ernest A. Crosby (head, 65, Wd, Nova Scotia), Thelma L. (daughter, 33), Douglas Rhodes (son-in-law, 33), Muriel J. (daughter, 29)",
-          "caption_de": "Volksz\u00e4hlung 1950, Chicopee MA, ED 7-40, Blatt 73, Zeilen 14 bis 17: Ernest A. Crosby (Haushaltsvorstand, 65, Wd, Nova Scotia), Thelma L. (Tochter, 33), Douglas Rhodes (Schwiegersohn, 33), Muriel J. (Tochter, 29)",
+          "caption_de": "Volkszählung 1950, Chicopee MA, ED 7-40, Blatt 73, Zeilen 14 bis 17: Ernest A. Crosby (Haushaltsvorstand, 65, Wd, Nova Scotia), Thelma L. (Tochter, 33), Douglas Rhodes (Schwiegersohn, 33), Muriel J. (Tochter, 29)",
           "alt": "1950 census, Chicopee MA, ED 7-40, sheet 73, lines 14 to 17: Ernest A. Crosby (head, 65, Wd, Nova Scotia), Thelma L. (daughter, 33), Douglas Rhodes (son-in-law, 33), Muriel J. (daughter, 29)",
-          "alt_de": "Volksz\u00e4hlung 1950, Chicopee MA, ED 7-40, Blatt 73, Zeilen 14 bis 17: Ernest A. Crosby (Haushaltsvorstand, 65, Wd, Nova Scotia), Thelma L. (Tochter, 33), Douglas Rhodes (Schwiegersohn, 33), Muriel J. (Tochter, 29)",
+          "alt_de": "Volkszählung 1950, Chicopee MA, ED 7-40, Blatt 73, Zeilen 14 bis 17: Ernest A. Crosby (Haushaltsvorstand, 65, Wd, Nova Scotia), Thelma L. (Tochter, 33), Douglas Rhodes (Schwiegersohn, 33), Muriel J. (Tochter, 29)",
           "sourceId": "s04"
         },
         {
@@ -2532,9 +2709,9 @@
           "file": "images/records/1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-highlighted.jpg",
           "thumb": "images/records/1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-zoom.jpg",
           "caption": "Full page, with the entry marked: 1950 census, Chicopee MA, ED 7-40, sheet 73, lines 14 to 17: Ernest A. Crosby (head, 65, Wd, Nova Scotia), Thelma L. (daughter, 33), Douglas Rhodes (son-in-law, 33), Muriel J. (daughter, 29)",
-          "caption_de": "Ganze Seite, der Eintrag ist markiert: Volksz\u00e4hlung 1950, Chicopee MA, ED 7-40, Blatt 73, Zeilen 14 bis 17: Ernest A. Crosby (Haushaltsvorstand, 65, Wd, Nova Scotia), Thelma L. (Tochter, 33), Douglas Rhodes (Schwiegersohn, 33), Muriel J. (Tochter, 29)",
+          "caption_de": "Ganze Seite, der Eintrag ist markiert: Volkszählung 1950, Chicopee MA, ED 7-40, Blatt 73, Zeilen 14 bis 17: Ernest A. Crosby (Haushaltsvorstand, 65, Wd, Nova Scotia), Thelma L. (Tochter, 33), Douglas Rhodes (Schwiegersohn, 33), Muriel J. (Tochter, 29)",
           "alt": "Full record page with the entry marked. 1950 census, Chicopee MA, ED 7-40, sheet 73, lines 14 to 17: Ernest A. Crosby (head, 65, Wd, Nova Scotia), Thelma L. (daughter, 33), Douglas Rhodes (son-in-law, 33), Muriel J. (daughter, 29)",
-          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. Volksz\u00e4hlung 1950, Chicopee MA, ED 7-40, Blatt 73, Zeilen 14 bis 17: Ernest A. Crosby (Haushaltsvorstand, 65, Wd, Nova Scotia), Thelma L. (Tochter, 33), Douglas Rhodes (Schwiegersohn, 33), Muriel J. (Tochter, 29)",
+          "alt_de": "Ganze Belegseite, der Eintrag ist markiert. Volkszählung 1950, Chicopee MA, ED 7-40, Blatt 73, Zeilen 14 bis 17: Ernest A. Crosby (Haushaltsvorstand, 65, Wd, Nova Scotia), Thelma L. (Tochter, 33), Douglas Rhodes (Schwiegersohn, 33), Muriel J. (Tochter, 29)",
           "sourceId": "s04"
         },
         {
@@ -2562,9 +2739,9 @@
           "file": "images/records/1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry-zoom.jpg",
           "thumb": "images/records/1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry-zoom.jpg",
           "caption": "1918 draft card, Chicopee: Ernest Allan Crosby, Luther St, born June 1, 1884, Nova Scotia; nearest relative Eva Etta Crosby",
-          "caption_de": "Musterungskarte 1918, Chicopee: Ernest Allan Crosby, Luther St, geboren 1. Juni 1884, Nova Scotia; n\u00e4chste Angeh\u00f6rige Eva Etta Crosby",
+          "caption_de": "Musterungskarte 1918, Chicopee: Ernest Allan Crosby, Luther St, geboren 1. Juni 1884, Nova Scotia; nächste Angehörige Eva Etta Crosby",
           "alt": "1918 draft card, Chicopee: Ernest Allan Crosby, Luther St, born June 1, 1884, Nova Scotia; nearest relative Eva Etta Crosby",
-          "alt_de": "Musterungskarte 1918, Chicopee: Ernest Allan Crosby, Luther St, geboren 1. Juni 1884, Nova Scotia; n\u00e4chste Angeh\u00f6rige Eva Etta Crosby",
+          "alt_de": "Musterungskarte 1918, Chicopee: Ernest Allan Crosby, Luther St, geboren 1. Juni 1884, Nova Scotia; nächste Angehörige Eva Etta Crosby",
           "sourceId": "s54"
         },
         {
@@ -2572,9 +2749,9 @@
           "file": "images/records/1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry-highlighted.jpg",
           "thumb": "images/records/1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: 1918 draft card, Chicopee: Ernest Allan Crosby, Luther St, born June 1, 1884, Nova Scotia; nearest relative Eva Etta Crosby",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Musterungskarte 1918, Chicopee: Ernest Allan Crosby, Luther St, geboren 1. Juni 1884, Nova Scotia; n\u00e4chste Angeh\u00f6rige Eva Etta Crosby",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Musterungskarte 1918, Chicopee: Ernest Allan Crosby, Luther St, geboren 1. Juni 1884, Nova Scotia; nächste Angehörige Eva Etta Crosby",
           "alt": "Full record with the entry marked. 1918 draft card, Chicopee: Ernest Allan Crosby, Luther St, born June 1, 1884, Nova Scotia; nearest relative Eva Etta Crosby",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Musterungskarte 1918, Chicopee: Ernest Allan Crosby, Luther St, geboren 1. Juni 1884, Nova Scotia; n\u00e4chste Angeh\u00f6rige Eva Etta Crosby",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Musterungskarte 1918, Chicopee: Ernest Allan Crosby, Luther St, geboren 1. Juni 1884, Nova Scotia; nächste Angehörige Eva Etta Crosby",
           "sourceId": "s54"
         },
         {
@@ -2634,7 +2811,7 @@
         {
           "name": "Ernest Allan Crosby",
           "note": "The full name on his 1918 and 1942 draft cards.",
-          "note_de": "Der vollst\u00e4ndige Name auf seinen Musterungskarten von 1918 und 1942.",
+          "note_de": "Der vollständige Name auf seinen Musterungskarten von 1918 und 1942.",
           "confidence": "confirmed",
           "sourceIds": [
             "s54",
@@ -2645,7 +2822,7 @@
       "occupations": [
         {
           "title": "Worker at the A. G. Spalding Company",
-          "title_de": "Besch\u00e4ftigt bei der A. G. Spalding Company",
+          "title_de": "Beschäftigt bei der A. G. Spalding Company",
           "place": "Chicopee, Massachusetts",
           "years": "1942",
           "confidence": "confirmed",
@@ -2736,7 +2913,7 @@
       },
       "parentLinkConfidence": "probable",
       "story": "Eva E. Pierce was born about 1885 at Brazil Lake, Yarmouth County, Nova Scotia, the daughter of Charles and Alice Pierce. She married Ernest A. Crosby, a neighbor from nearby Norwood, at Wakefield, Massachusetts, on July 6, 1906, and their daughter Ruby was born there that November. She raised a large family in Chicopee and died in 1944. She is buried in Hillcrest Park Cemetery, Springfield, Massachusetts. [^s28] [^s22] [^s23] Her husband's 1918 draft card names his nearest relative as Eva Etta Crosby, which gives her middle name. [^s54]",
-      "story_de": "Eva E. Pierce wurde um 1885 in Brazil Lake, Yarmouth County, Nova Scotia (Neuschottland), als Tochter von Charles und Alice Pierce geboren. Sie heiratete am 6. Juli 1906 in Wakefield, Massachusetts, Ernest A. Crosby, einen Nachbarn aus dem nahen Norwood, und ihre Tochter Ruby wurde dort im November desselben Jahres geboren. Sie zog in Chicopee eine gro\u00dfe Familie gro\u00df und starb 1944. Sie ist auf dem Hillcrest Park Cemetery in Springfield, Massachusetts, begraben. [^s28] [^s22] [^s23] Die Musterungskarte ihres Mannes von 1918 nennt als n\u00e4chste Angeh\u00f6rige Eva Etta Crosby und gibt damit ihren Mittelnamen an. [^s54]",
+      "story_de": "Eva E. Pierce wurde um 1885 in Brazil Lake, Yarmouth County, Nova Scotia (Neuschottland), als Tochter von Charles und Alice Pierce geboren. Sie heiratete am 6. Juli 1906 in Wakefield, Massachusetts, Ernest A. Crosby, einen Nachbarn aus dem nahen Norwood, und ihre Tochter Ruby wurde dort im November desselben Jahres geboren. Sie zog in Chicopee eine große Familie groß und starb 1944. Sie ist auf dem Hillcrest Park Cemetery in Springfield, Massachusetts, begraben. [^s28] [^s22] [^s23] Die Musterungskarte ihres Mannes von 1918 nennt als nächste Angehörige Eva Etta Crosby und gibt damit ihren Mittelnamen an. [^s54]",
       "summary": "Eva E.",
       "summary_de": "Eva E.",
       "relatedPages": [
@@ -2773,7 +2950,7 @@
         {
           "name": "Eva Etta Crosby",
           "note": "Named as his nearest relative on Ernest's 1918 draft card.",
-          "note_de": "Als seine n\u00e4chste Angeh\u00f6rige auf der Musterungskarte von Ernest von 1918 genannt.",
+          "note_de": "Als seine nächste Angehörige auf der Musterungskarte von Ernest von 1918 genannt.",
           "confidence": "confirmed",
           "sourceIds": [
             "s54"
@@ -2824,7 +3001,7 @@
         }
       ],
       "story": "Robert Hancock Richardson was born at Stoughton, Massachusetts, in 1894, as the state birth index shows; the family gives the day as October 5. His middle name comes from his mother's family: the family says she was Elizabeth Emily Hancock, a daughter of John H. Hancock and Hannah Loring Pratt, which joins this family to the Pratts of Weymouth. He married Anna E. Ernst at Holyoke, Massachusetts, on September 6, 1920; the marriage was registered in Wayland, where the couple lived. Barbara was born in Wayland in 1921, Robert, called Bob, in 1927, and Dorothy in Chicopee in 1928. Family tradition: he later married Mabel Bessie Hicks, and their son was Paul Hicks Richardson. He worked as an annealer, lived at 72 South Montowese Street in Branford, Connecticut, and died at Portland, Connecticut, on January 8, 1969. [^s92] [^s34] [^s35] [^s21] [^s33] [^s82]",
-      "story_de": "Robert H. Richardson heiratete Anna E. Ernst am 6. September 1920 in Holyoke, Massachusetts; die Heirat wurde in Wayland registriert, wo das Paar wohnte. Die Tochter der beiden, Barbara Eleanor, wurde im Oktober 1921 in Wayland (Cochituate) geboren, und die Familie zog sp\u00e4ter nach Chicopee, wo Dorothy 1928 geboren wurde. Ein Sohn, Bob, vervollst\u00e4ndigte die Familie. Roberts Eltern sind noch nicht ermittelt. [^s34] [^s35] [^s21] [^s33]",
+      "story_de": "Robert H. Richardson heiratete Anna E. Ernst am 6. September 1920 in Holyoke, Massachusetts; die Heirat wurde in Wayland registriert, wo das Paar wohnte. Die Tochter der beiden, Barbara Eleanor, wurde im Oktober 1921 in Wayland (Cochituate) geboren, und die Familie zog später nach Chicopee, wo Dorothy 1928 geboren wurde. Ein Sohn, Bob, vervollständigte die Familie. Roberts Eltern sind noch nicht ermittelt. [^s34] [^s35] [^s21] [^s33]",
       "summary": "Robert Hancock Richardson, born 1894 at Stoughton, Massachusetts, married Anna E. Ernst in 1920; his mother was a Hancock, granddaughter of George Washington Pratt.",
       "summary_de": "Robert H.",
       "relatedPages": [
@@ -2948,7 +3125,7 @@
       ],
       "knownAs": "Anne",
       "story": "Anna E. Ernst, known as Anne, married Robert H. Richardson at Holyoke on September 6, 1920. The family says she was then a silk weaver living at 859 Main Street, Holyoke, and that Dorothy Helen Ernst was \"Nana Anne's sister\". If so, her parents were William Ernst and Elizabeth Hassler, the parents named on Dorothy Helen's 1926 marriage notice; that link is family tradition until Anna's own birth record is found. She was the mother of Barbara (born 1921 in Wayland), Robert (1927) and Dorothy (born 1928 in Chicopee). Both daughters' obituaries name her. [^s34] [^s35] [^s21] [^s33] [^s85] [^s82]",
-      "story_de": "Anna E. Ernst, bekannt als Anne, heiratete Robert H. Richardson am 6. September 1920 in Holyoke. Sie war die Mutter von Barbara (geboren 1921 in Wayland), Dorothy (geboren 1928 in Chicopee) und Robert. Die Nachrufe beider T\u00f6chter nennen sie. Ihre eigenen Eltern sind noch nicht identifiziert. [^s34] [^s35] [^s21] [^s33]",
+      "story_de": "Anna E. Ernst, bekannt als Anne, heiratete Robert H. Richardson am 6. September 1920 in Holyoke. Sie war die Mutter von Barbara (geboren 1921 in Wayland), Dorothy (geboren 1928 in Chicopee) und Robert. Die Nachrufe beider Töchter nennen sie. Ihre eigenen Eltern sind noch nicht identifiziert. [^s34] [^s35] [^s21] [^s33]",
       "summary": "Anna E.",
       "summary_de": "Anna E.",
       "relatedPages": [
@@ -3071,7 +3248,7 @@
       },
       "parentLinkConfidence": "confirmed",
       "story": "Muriel J. Crosby was born in Chicopee on March 2, 1921, a daughter of Ernest and Eva (Pierce) Crosby. In 1950 she lived in her father's household with her husband at the time, Douglas Rhodes. She later married Leonard N. Strauss, became stepmother to his three children, and died on October 20, 2013. She is buried with Leonard in Fairview Cemetery. [^s23]",
-      "story_de": "Muriel J. Crosby wurde am 2. M\u00e4rz 1921 in Chicopee geboren, eine Tochter von Ernest und Eva (Pierce) Crosby. 1950 lebte sie im Haushalt ihres Vaters mit ihrem damaligen Ehemann Douglas Rhodes. Sp\u00e4ter heiratete sie Leonard N. Strauss, wurde Stiefmutter seiner drei Kinder und starb am 20. Oktober 2013. Sie ist mit Leonard im Fairview Cemetery begraben. [^s23]",
+      "story_de": "Muriel J. Crosby wurde am 2. März 1921 in Chicopee geboren, eine Tochter von Ernest und Eva (Pierce) Crosby. 1950 lebte sie im Haushalt ihres Vaters mit ihrem damaligen Ehemann Douglas Rhodes. Später heiratete sie Leonard N. Strauss, wurde Stiefmutter seiner drei Kinder und starb am 20. Oktober 2013. Sie ist mit Leonard im Fairview Cemetery begraben. [^s23]",
       "summary": "Muriel J.",
       "summary_de": "Muriel J.",
       "relatedPages": [
@@ -3135,9 +3312,9 @@
       },
       "parentLinkConfidence": "probable",
       "story": "Bernard Melvin \"Mel\" Crosby was born in Chicopee on June 17, 1926, Roy's younger brother. He married Beatrice Patterson on June 26, 1948, and they shared seventy years together in West Springfield. He died on November 14, 2024, aged 98. [^s24] [^s20]",
-      "story_de": "Bernard Melvin \u201eMel\u201c Crosby wurde am 17. Juni 1926 in Chicopee geboren, Roys j\u00fcngerer Bruder. Er heiratete Beatrice Patterson am 26. Juni 1948, und sie verbrachten siebzig gemeinsame Jahre in West Springfield. Er starb am 14. November 2024 im Alter von 98 Jahren. [^s24] [^s20]",
+      "story_de": "Bernard Melvin „Mel“ Crosby wurde am 17. Juni 1926 in Chicopee geboren, Roys jüngerer Bruder. Er heiratete Beatrice Patterson am 26. Juni 1948, und sie verbrachten siebzig gemeinsame Jahre in West Springfield. Er starb am 14. November 2024 im Alter von 98 Jahren. [^s24] [^s20]",
       "summary": "Bernard Melvin \"Mel\" Crosby was born in Chicopee on June 17, 1926, Roy's younger brother.",
-      "summary_de": "Bernard Melvin \u201eMel\u201c Crosby wurde am 17. Juni 1926 in Chicopee geboren, Roys j\u00fcngerer Bruder.",
+      "summary_de": "Bernard Melvin „Mel“ Crosby wurde am 17. Juni 1926 in Chicopee geboren, Roys jüngerer Bruder.",
       "relatedPages": [
         {
           "url": "crosby.html",
@@ -3270,7 +3447,7 @@
       },
       "parentLinkConfidence": "confirmed",
       "story": "Richard H. Farr was born in Springfield, Vermont, on July 1, 1930, the son of Harry James Farr and Mary Abbie West Farr. He served in the U.S. Navy from 1948 to 1952, married Doris Ann Elliott. Her details are not published. He lived on Cape Ann in Massachusetts. He died at Rockport on May 11, 2009, survived by his sisters Alma and Gwendolyn, and was buried privately in Springfield, Vermont. [^s27] His Vermont birth record, found in November 2026, confirms that he was born on July 1, 1930 at Springfield Hospital, the second child of Harry J. Farr and Mary Abbie West. [^s51]",
-      "story_de": "Richard H. Farr wurde am 1. Juli 1930 in Springfield, Vermont, geboren, als Sohn von Harry James Farr und Mary Abbie West Farr. Er diente von 1948 bis 1952 in der U.S. Navy und heiratete Doris Ann Elliott. Angaben zu ihr werden nicht ver\u00f6ffentlicht. Er lebte auf Cape Ann in Massachusetts. Er starb am 11. Mai 2009 in Rockport, \u00fcberlebt von seinen Schwestern Alma und Gwendolyn, und wurde privat in Springfield, Vermont, beigesetzt. [^s27] Sein Geburtseintrag aus Vermont, gefunden im November 2026, best\u00e4tigt, dass er am 1. Juli 1930 im Springfield Hospital geboren wurde, als zweites Kind von Harry J. Farr und Mary Abbie West. [^s51]",
+      "story_de": "Richard H. Farr wurde am 1. Juli 1930 in Springfield, Vermont, geboren, als Sohn von Harry James Farr und Mary Abbie West Farr. Er diente von 1948 bis 1952 in der U.S. Navy und heiratete Doris Ann Elliott. Angaben zu ihr werden nicht veröffentlicht. Er lebte auf Cape Ann in Massachusetts. Er starb am 11. Mai 2009 in Rockport, überlebt von seinen Schwestern Alma und Gwendolyn, und wurde privat in Springfield, Vermont, beigesetzt. [^s27] Sein Geburtseintrag aus Vermont, gefunden im November 2026, bestätigt, dass er am 1. Juli 1930 im Springfield Hospital geboren wurde, als zweites Kind von Harry J. Farr und Mary Abbie West. [^s51]",
       "summary": "Richard H.",
       "summary_de": "Richard H.",
       "relatedPages": [
@@ -3298,9 +3475,9 @@
           "file": "images/records/1930-birth-richard-harry-farr-springfield-vt-ancestry-zoom.jpg",
           "thumb": "images/records/1930-birth-richard-harry-farr-springfield-vt-ancestry-zoom.jpg",
           "caption": "Vermont birth card, Springfield Hospital, July 1, 1930: Farr, Richard Harry, second child; father Harry J. Farr, city mail carrier, born Denver; mother Mary Abbie West, born Peru, Vermont",
-          "caption_de": "Geburtskarte Vermont, Springfield Hospital, 1. Juli 1930: Farr, Richard Harry, zweites Kind; Vater Harry J. Farr, st\u00e4dtischer Brieftr\u00e4ger, geboren in Denver; Mutter Mary Abbie West, geboren in Peru, Vermont",
+          "caption_de": "Geburtskarte Vermont, Springfield Hospital, 1. Juli 1930: Farr, Richard Harry, zweites Kind; Vater Harry J. Farr, städtischer Briefträger, geboren in Denver; Mutter Mary Abbie West, geboren in Peru, Vermont",
           "alt": "Vermont birth card, Springfield Hospital, July 1, 1930: Farr, Richard Harry, second child; father Harry J. Farr, city mail carrier, born Denver; mother Mary Abbie West, born Peru, Vermont",
-          "alt_de": "Geburtskarte Vermont, Springfield Hospital, 1. Juli 1930: Farr, Richard Harry, zweites Kind; Vater Harry J. Farr, st\u00e4dtischer Brieftr\u00e4ger, geboren in Denver; Mutter Mary Abbie West, geboren in Peru, Vermont",
+          "alt_de": "Geburtskarte Vermont, Springfield Hospital, 1. Juli 1930: Farr, Richard Harry, zweites Kind; Vater Harry J. Farr, städtischer Briefträger, geboren in Denver; Mutter Mary Abbie West, geboren in Peru, Vermont",
           "sourceId": "s51"
         },
         {
@@ -3308,9 +3485,9 @@
           "file": "images/records/1930-birth-richard-harry-farr-springfield-vt-ancestry-highlighted.jpg",
           "thumb": "images/records/1930-birth-richard-harry-farr-springfield-vt-ancestry-zoom.jpg",
           "caption": "Full record, with the entry marked: Vermont birth card, Springfield Hospital, July 1, 1930: Farr, Richard Harry, second child; father Harry J. Farr, city mail carrier, born Denver; mother Mary Abbie West, born Peru, Vermont",
-          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Geburtskarte von Vermont, Springfield Hospital, 1. Juli 1930: Farr, Richard Harry, zweites Kind; Vater Harry J. Farr, st\u00e4dtischer Brieftr\u00e4ger, geboren Denver; Mutter Mary Abbie West, geboren Peru, Vermont",
+          "caption_de": "Ganzer Beleg, der Eintrag ist markiert: Geburtskarte von Vermont, Springfield Hospital, 1. Juli 1930: Farr, Richard Harry, zweites Kind; Vater Harry J. Farr, städtischer Briefträger, geboren Denver; Mutter Mary Abbie West, geboren Peru, Vermont",
           "alt": "Full record with the entry marked. Vermont birth card, Springfield Hospital, July 1, 1930: Farr, Richard Harry, second child; father Harry J. Farr, city mail carrier, born Denver; mother Mary Abbie West, born Peru, Vermont",
-          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Geburtskarte Vermont, Springfield Hospital, 1. Juli 1930: Farr, Richard Harry, zweites Kind; Vater Harry J. Farr, st\u00e4dtischer Brieftr\u00e4ger, geboren in Denver; Mutter Mary Abbie West, geboren in Peru, Vermont",
+          "alt_de": "Ganzer Beleg, der Eintrag ist markiert. Geburtskarte Vermont, Springfield Hospital, 1. Juli 1930: Farr, Richard Harry, zweites Kind; Vater Harry J. Farr, städtischer Briefträger, geboren in Denver; Mutter Mary Abbie West, geboren in Peru, Vermont",
           "sourceId": "s51"
         }
       ]
@@ -3442,7 +3619,7 @@
       },
       "parentLinkConfidence": "confirmed",
       "story": "Ruby Evelyn Crosby was born in Wakefield, Massachusetts, on November 18, 1906, the first child of Ernest A. and Eva E. (Pierce) Crosby, a few months after her parents' wedding there. She grew up with her brothers and sisters in Chicopee. [^s29] [^s20]",
-      "story_de": "Ruby Evelyn Crosby wurde am 18. November 1906 in Wakefield, Massachusetts, geboren, als erstes Kind von Ernest A. und Eva E. (Pierce) Crosby, wenige Monate nach der Hochzeit ihrer Eltern dort. Sie wuchs mit ihren Br\u00fcdern und Schwestern in Chicopee auf. [^s29] [^s20]",
+      "story_de": "Ruby Evelyn Crosby wurde am 18. November 1906 in Wakefield, Massachusetts, geboren, als erstes Kind von Ernest A. und Eva E. (Pierce) Crosby, wenige Monate nach der Hochzeit ihrer Eltern dort. Sie wuchs mit ihren Brüdern und Schwestern in Chicopee auf. [^s29] [^s20]",
       "summary": "Ruby Evelyn Crosby was born in Wakefield, Massachusetts, on November 18, 1906, the first child of Ernest A.",
       "summary_de": "Ruby Evelyn Crosby wurde am 18. November 1906 in Wakefield, Massachusetts, geboren, das erste Kind von Ernest A.",
       "relatedPages": [
@@ -3533,7 +3710,7 @@
       },
       "parentLinkConfidence": "probable",
       "story": "James William Crosby was born at Pleasant Valley, Yarmouth County, Nova Scotia, on October 31, 1857, the son of Joseph Crosby and Eunice Saunders. On January 21, 1882 he married Asenath Porter at Ohio, Yarmouth County (the register index reads James H.). Their son Ernest was born at Norwood about 1884, and a son William was still near home in 1938. James died at Brazil Lake on December 22, 1937, aged 80. [^s30] [^s32] [^s28] His death registration gives the cause as anasarca, a generalized dropsy, due to cardiac decompensation, due to chronic nephritis. [^s32]",
-      "story_de": "James William Crosby wurde am 31. Oktober 1857 in Pleasant Valley, Yarmouth County, Nova Scotia, geboren, als Sohn von Joseph Crosby und Eunice Saunders. Am 21. Januar 1882 heiratete er Asenath Porter in Ohio, Yarmouth County (der Registerindex lautet James H.). Ihr Sohn Ernest wurde etwa 1884 in Norwood geboren, und ein Sohn William war 1938 noch in Heimatn\u00e4he. James starb am 22. Dezember 1937 in Brazil Lake, im Alter von 80 Jahren. [^s30] [^s32] [^s28]",
+      "story_de": "James William Crosby wurde am 31. Oktober 1857 in Pleasant Valley, Yarmouth County, Nova Scotia, geboren, als Sohn von Joseph Crosby und Eunice Saunders. Am 21. Januar 1882 heiratete er Asenath Porter in Ohio, Yarmouth County (der Registerindex lautet James H.). Ihr Sohn Ernest wurde etwa 1884 in Norwood geboren, und ein Sohn William war 1938 noch in Heimatnähe. James starb am 22. Dezember 1937 in Brazil Lake, im Alter von 80 Jahren. [^s30] [^s32] [^s28]",
       "summary": "James William Crosby was born at Pleasant Valley, Yarmouth County, Nova Scotia, on October 31, 1857, the son of Joseph Crosby and Eunice Saunders.",
       "summary_de": "James William Crosby wurde am 31. Oktober 1857 in Pleasant Valley, Yarmouth County, Nova Scotia, geboren, als Sohn von Joseph Crosby und Eunice Saunders.",
       "relatedPages": [
@@ -3666,7 +3843,7 @@
       },
       "parentLinkConfidence": "probable",
       "story": "Asenath Porter was born at Ohio, Yarmouth County, Nova Scotia, on April 12, 1860, the daughter of Hezekiah and Celia Porter. She married James William Crosby on January 21, 1882 and was the mother of Ernest A. Crosby. She died at Brazil Lake on November 2, 1938, eleven months after her husband; her son William gave the information for her death record. [^s30] [^s31] [^s28] Her death registration gives the cause as broncho-pneumonia due to influenza, with chronic bronchial asthma; the doctor, Hawkins of South Ohio, attended her from October 23 to November 2, 1938. [^s31]",
-      "story_de": "Asenath Porter wurde am 12. April 1860 in Ohio, Yarmouth County, Nova Scotia (Neuschottland), als Tochter von Hezekiah und Celia Porter geboren. Sie heiratete James William Crosby am 21. Januar 1882 und war die Mutter von Ernest A. Crosby. Sie starb am 2. November 1938 in Brazil Lake, elf Monate nach ihrem Mann; ihr Sohn William gab die Angaben f\u00fcr ihren Sterbebeleg. [^s30] [^s31] [^s28]",
+      "story_de": "Asenath Porter wurde am 12. April 1860 in Ohio, Yarmouth County, Nova Scotia (Neuschottland), als Tochter von Hezekiah und Celia Porter geboren. Sie heiratete James William Crosby am 21. Januar 1882 und war die Mutter von Ernest A. Crosby. Sie starb am 2. November 1938 in Brazil Lake, elf Monate nach ihrem Mann; ihr Sohn William gab die Angaben für ihren Sterbebeleg. [^s30] [^s31] [^s28]",
       "summary": "Asenath Porter was born at Ohio, Yarmouth County, Nova Scotia, on April 12, 1860, the daughter of Hezekiah and Celia Porter.",
       "summary_de": "Asenath Porter wurde am 12. April 1860 in Ohio, Yarmouth County, Nova Scotia, geboren, die Tochter von Hezekiah und Celia Porter.",
       "relatedPages": [
@@ -4039,9 +4216,9 @@
       },
       "parentLinkConfidence": "confirmed",
       "story": "Barbara Eleanor Richardson was born on October 26, 1921 in Cochituate, a village of Wayland, Massachusetts, the elder daughter of Robert H. and Anna E. (Ernst) Richardson. She married Roland Vogel, lived for many years in Chicopee and worked as an insurance agent for Palmer, Goodell and Keeney. Skier, golfer, swimmer and square dancer, she spent more than 50 summers on Otis Reservoir. She died on November 24, 2016, survived by her sister Dorothy \"Ducky\" Crosby, and was buried at the Massachusetts Veterans Memorial Cemetery in Agawam. [^s35] [^s33]",
-      "story_de": "Barbara Eleanor Richardson, die \u00e4ltere Tochter von Robert H. und Anna E. (Ernst) Richardson, wurde am 26. Oktober 1921 in Cochituate geboren, einem Dorf von Wayland, Massachusetts. Sie heiratete Roland Vogel, lebte viele Jahre in Chicopee und arbeitete als Versicherungsagentin f\u00fcr Palmer, Goodell and Keeney. Skifahrerin, Golferin, Schwimmerin und Square-Dance-T\u00e4nzerin, verbrachte sie mehr als 50 Sommer am Otis Reservoir. Sie starb am 24. November 2016, \u00fcberlebt von ihrer Schwester Dorothy \"Ducky\" Crosby, und wurde auf dem Massachusetts Veterans Memorial Cemetery in Agawam beigesetzt. [^s35] [^s33]",
+      "story_de": "Barbara Eleanor Richardson, die ältere Tochter von Robert H. und Anna E. (Ernst) Richardson, wurde am 26. Oktober 1921 in Cochituate geboren, einem Dorf von Wayland, Massachusetts. Sie heiratete Roland Vogel, lebte viele Jahre in Chicopee und arbeitete als Versicherungsagentin für Palmer, Goodell and Keeney. Skifahrerin, Golferin, Schwimmerin und Square-Dance-Tänzerin, verbrachte sie mehr als 50 Sommer am Otis Reservoir. Sie starb am 24. November 2016, überlebt von ihrer Schwester Dorothy \"Ducky\" Crosby, und wurde auf dem Massachusetts Veterans Memorial Cemetery in Agawam beigesetzt. [^s35] [^s33]",
       "summary": "Barbara Eleanor Richardson was born on October 26, 1921 in Cochituate, a village of Wayland, Massachusetts, the elder daughter of Robert H.",
-      "summary_de": "Barbara Eleanor Richardson wurde am 26. Oktober 1921 in Cochituate, einem Dorf in Wayland, Massachusetts, als \u00e4ltere Tochter von Robert H. geboren.",
+      "summary_de": "Barbara Eleanor Richardson wurde am 26. Oktober 1921 in Cochituate, einem Dorf in Wayland, Massachusetts, als ältere Tochter von Robert H. geboren.",
       "relatedPages": [
         {
           "url": "richardson.html",
@@ -4386,7 +4563,7 @@
       "summary": "Mary Prentiss was the mother of Albert A. Magwire.",
       "summary_de": "Mary Prentiss war die Mutter von Albert A. Magwire.",
       "story": "Mary Prentiss is named as the mother of Albert A. Magwire on two Vermont records: his 1887 marriage card, which writes Mary (Prentis), and his 1929 death card, which gives her maiden name as Mary Prentiss. Family tradition: she was a daughter of Capt. Thomas Prentice and Elizabeth Field of Providence, married George Magwire at Providence on February 8, 1824, and died at West Bridgewater, Massachusetts, on August 30, 1886. [^s59] [^s58] [^s82]",
-      "story_de": "Mary Prentiss ist auf zwei Belegen aus Vermont als Mutter von Albert A. Magwire genannt: auf seiner Heiratskarte von 1887, die Mary (Prentis) schreibt, und auf seiner Sterbekarte von 1929, die ihren M\u00e4dchennamen als Mary Prentiss angibt. Weiteres ist noch nicht bekannt. [^s59] [^s58]",
+      "story_de": "Mary Prentiss ist auf zwei Belegen aus Vermont als Mutter von Albert A. Magwire genannt: auf seiner Heiratskarte von 1887, die Mary (Prentis) schreibt, und auf seiner Sterbekarte von 1929, die ihren Mädchennamen als Mary Prentiss angibt. Weiteres ist noch nicht bekannt. [^s59] [^s58]",
       "parentLinkConfidence": "family tradition",
       "death": {
         "confidence": "family tradition",

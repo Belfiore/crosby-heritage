@@ -6,7 +6,7 @@
       "type": "vital record",
       "url": "https://archive.org/details/annualreportofto00spri_0/page/n119",
       "note": "Original printed town register extract (published by the Town Clerk). Primary for event, secondary for print transcription.",
-      "note_de": "Originaler gedruckter Auszug aus dem Ortsregister (ver\u00f6ffentlicht vom Town Clerk). Prim\u00e4r f\u00fcr das Ereignis, sekund\u00e4r f\u00fcr die gedruckte Abschrift.",
+      "note_de": "Originaler gedruckter Auszug aus dem Ortsregister (veröffentlicht vom Town Clerk). Primär für das Ereignis, sekundär für die gedruckte Abschrift.",
       "file": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-highlighted.jpg"
     },
     {
@@ -33,7 +33,7 @@
       "type": "census",
       "url": "https://1950census.archives.gov/search/?name=Ernest%20Crosby&state=MA&county=Hampden",
       "note": "Original census image, informant unknown.",
-      "note_de": "Originalbild der Volksz\u00e4hlung, Auskunftsperson unbekannt.",
+      "note_de": "Originalbild der Volkszählung, Auskunftsperson unbekannt.",
       "file": "images/records/1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-highlighted.jpg"
     },
     {
@@ -42,7 +42,7 @@
       "type": "census",
       "url": "https://1950census.archives.gov/search/?name=Farr&state=VT&county=Windsor",
       "note": "Original census image, informant unknown.",
-      "note_de": "Originalbild der Volksz\u00e4hlung, Auskunftsperson unbekannt.",
+      "note_de": "Originalbild der Volkszählung, Auskunftsperson unbekannt.",
       "file": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-highlighted.jpg"
     },
     {
@@ -51,7 +51,7 @@
       "type": "compiled genealogy",
       "url": "https://archive.org/details/spaldingmemorial1872spal/page/n491",
       "note": "Compiled genealogy (published 1872). Lead quality for early generations; near-contemporary for this family.",
-      "note_de": "Kompilierte Genealogie (ver\u00f6ffentlicht 1872). Hinweisqualit\u00e4t f\u00fcr fr\u00fche Generationen; nahezu zeitgen\u00f6ssisch f\u00fcr diese Familie.",
+      "note_de": "Kompilierte Genealogie (veröffentlicht 1872). Hinweisqualität für frühe Generationen; nahezu zeitgenössisch für diese Familie.",
       "file": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-highlighted.jpg"
     },
     {
@@ -60,7 +60,7 @@
       "type": "compiled genealogy",
       "url": "https://archive.org/details/genealogyofdicke00dick/page/n316",
       "note": "Compiled genealogy (published 1898).",
-      "note_de": "Zusammengestellte Genealogie (ver\u00f6ffentlicht 1898).",
+      "note_de": "Zusammengestellte Genealogie (veröffentlicht 1898).",
       "file": "images/records/1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-highlighted.jpg"
     },
     {
@@ -77,7 +77,7 @@
       "type": "memorial",
       "url": "https://www.findagrave.com/memorial/43545548",
       "note": "Derivative; headstone photo held by contributor.",
-      "note_de": "Abgeleitet; Grabsteinfoto im Besitz des Beitr\u00e4gers."
+      "note_de": "Abgeleitet; Grabsteinfoto im Besitz des Beiträgers."
     },
     {
       "id": "s12",
@@ -189,7 +189,7 @@
       "type": "memorial",
       "url": "https://www.findagrave.com/memorial/37655787",
       "note": "Derivative; unlinked lead.",
-      "note_de": "Abgeleitet; unverkn\u00fcpfter Hinweis."
+      "note_de": "Abgeleitet; unverknüpfter Hinweis."
     },
     {
       "id": "s27",
@@ -197,7 +197,7 @@
       "type": "newspaper",
       "url": "https://obituaries.gloucestertimes.com/obituary/richard-farr-772418521",
       "note": "Obituary, family informant. Text owned by the publisher: link only on the public site.",
-      "note_de": "Nachruf, Informant aus der Familie. Der Text geh\u00f6rt dem Verlag: auf der \u00f6ffentlichen Seite nur der Link."
+      "note_de": "Nachruf, Informant aus der Familie. Der Text gehört dem Verlag: auf der öffentlichen Seite nur der Link."
     },
     {
       "id": "s28",
@@ -250,7 +250,7 @@
       "type": "newspaper",
       "url": "https://thewestfieldnews.com/barbara-r-vogel/",
       "note": "Obituary, family informant. Link only on the public site.",
-      "note_de": "Nachruf, Informant aus der Familie. Nur ein Link auf der \u00f6ffentlichen Seite."
+      "note_de": "Nachruf, Informant aus der Familie. Nur ein Link auf der öffentlichen Seite."
     },
     {
       "id": "s34",
@@ -276,7 +276,7 @@
       "type": "newspaper",
       "url": "https://obits.masslive.com/us/obituaries/masslive/name/gwendolyn-magwire-obituary?id=12484302",
       "note": "Obituary, family informant. Link only on the public site; the guest book names living people and stays private.",
-      "note_de": "Nachruf, Informant aus der Familie. Auf der \u00f6ffentlichen Seite nur der Link; das G\u00e4stebuch nennt lebende Personen und bleibt privat."
+      "note_de": "Nachruf, Informant aus der Familie. Auf der öffentlichen Seite nur der Link; das Gästebuch nennt lebende Personen und bleibt privat."
     },
     {
       "id": "s37",
@@ -284,7 +284,7 @@
       "type": "court opinion",
       "url": "https://www.courtlistener.com/opinion/4215709/magwire-v-village-of-springfield/",
       "note": "Published appellate opinion (civil). Primary for the facts admitted in the pleadings.",
-      "note_de": "Ver\u00f6ffentlichte Berufungsentscheidung (Zivilsache). Prim\u00e4r f\u00fcr die in den Schrifts\u00e4tzen zugestandenen Tatsachen."
+      "note_de": "Veröffentlichte Berufungsentscheidung (Zivilsache). Primär für die in den Schriftsätzen zugestandenen Tatsachen."
     },
     {
       "id": "s38",
@@ -300,7 +300,7 @@
       "type": "vital record",
       "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=15361",
       "note": "Original register image; identity with Eva's parents unproven (lead).",
-      "note_de": "Abbildung des Originalregisters; Identit\u00e4t mit Evas Eltern nicht belegt (Hinweis)."
+      "note_de": "Abbildung des Originalregisters; Identität mit Evas Eltern nicht belegt (Hinweis)."
     },
     {
       "id": "s40",
@@ -325,7 +325,7 @@
       "type": "index",
       "url": "https://sortedbyname.com/letter_f/farr/harry_farr.html",
       "note": "Government death index, transcribed. Confirmed by his Vermont death certificate (s57).",
-      "note_de": "Amtlicher Sterbeindex, transkribiert. Best\u00e4tigt durch seine Sterbeurkunde aus Vermont (s57)."
+      "note_de": "Amtlicher Sterbeindex, transkribiert. Bestätigt durch seine Sterbeurkunde aus Vermont (s57)."
     },
     {
       "id": "s43",
@@ -341,7 +341,7 @@
       "type": "periodical",
       "url": "https://archive.org/details/edisonphonograph02moor/page/n146",
       "note": "Trade journal of the National Phonograph Company. An earlier 1904 item (leaf n110) names him as of the Springfield Music Rooms.",
-      "note_de": "Fachzeitschrift der National Phonograph Company. Ein fr\u00fcherer Beitrag von 1904 (Blatt n110) bezeichnet ihn als zu den Springfield Music Rooms geh\u00f6rig."
+      "note_de": "Fachzeitschrift der National Phonograph Company. Ein früherer Beitrag von 1904 (Blatt n110) bezeichnet ihn als zu den Springfield Music Rooms gehörig."
     },
     {
       "id": "s45",
@@ -365,7 +365,7 @@
       "type": "vital record",
       "url": "https://www.ancestry.com/search/collections/1606/records/246188",
       "note": "Certified copy of the town clerk's card. Ancestry sign-in needed to open the original image. Source: Vermont State Archives and Records Administration.",
-      "note_de": "Beglaubigte Abschrift der Karte des Town Clerk. Anmeldung bei Ancestry erforderlich, um das Originalbild zu \u00f6ffnen. Quelle: Vermont State Archives and Records Administration.",
+      "note_de": "Beglaubigte Abschrift der Karte des Town Clerk. Anmeldung bei Ancestry erforderlich, um das Originalbild zu öffnen. Quelle: Vermont State Archives and Records Administration.",
       "file": "images/records/1926-marriage-farr-west-springfield-vt-groom-card-ancestry-highlighted.jpg"
     },
     {
@@ -463,7 +463,7 @@
       "type": "vital record",
       "url": "https://www.ancestry.com/search/collections/4661/records/1280358",
       "note": "Groom's marriage card, indexed as Maguire. Ancestry sign-in needed.",
-      "note_de": "Heiratskarte des Br\u00e4utigams, im Index als Maguire. Anmeldung bei Ancestry erforderlich.",
+      "note_de": "Heiratskarte des Bräutigams, im Index als Maguire. Anmeldung bei Ancestry erforderlich.",
       "file": "images/records/1887-marriage-albert-a-maguire-alice-j-spaulding-springfield-vt-ancestry-highlighted.jpg"
     },
     {
@@ -499,7 +499,7 @@
       "type": "index",
       "url": "https://www.ancestry.com/search/collections/2441/records/14679670",
       "note": "Administrative database listing. The service number is not published here. Ancestry sign-in needed.",
-      "note_de": "Auflistung in einer Verwaltungsdatenbank. Die Dienstnummer wird hier nicht ver\u00f6ffentlicht. Anmeldung bei Ancestry erforderlich."
+      "note_de": "Auflistung in einer Verwaltungsdatenbank. Die Dienstnummer wird hier nicht veröffentlicht. Anmeldung bei Ancestry erforderlich."
     },
     {
       "id": "s64",
@@ -507,7 +507,7 @@
       "type": "index",
       "url": "https://www.ancestry.com/search/collections/8750/records/5249366",
       "note": "Government gravesite listing. Ancestry sign-in needed.",
-      "note_de": "Beh\u00f6rdliches Grabst\u00e4ttenverzeichnis. Anmeldung bei Ancestry erforderlich."
+      "note_de": "Behördliches Grabstättenverzeichnis. Anmeldung bei Ancestry erforderlich."
     },
     {
       "id": "s65",
@@ -515,7 +515,7 @@
       "type": "index",
       "url": "https://www.ancestry.com/search/collections/60901/records/24763958",
       "note": "Index entry, transcribed. The account number is not published here. Ancestry sign-in needed.",
-      "note_de": "Indexeintrag, transkribiert. Die Kontonummer wird hier nicht ver\u00f6ffentlicht. Anmeldung bei Ancestry erforderlich."
+      "note_de": "Indexeintrag, transkribiert. Die Kontonummer wird hier nicht veröffentlicht. Anmeldung bei Ancestry erforderlich."
     },
     {
       "id": "s66",
@@ -523,7 +523,7 @@
       "type": "military record",
       "url": "https://www.ancestry.com/search/collections/1002/records/611960",
       "note": "The back of the card carries no name. It is matched to Harry James Farr by image order, directly after his front card, so it is probable. Ancestry sign-in needed.",
-      "note_de": "Die R\u00fcckseite der Karte tr\u00e4gt keinen Namen. Sie ist Harry James Farr anhand der Bildreihenfolge zugeordnet, unmittelbar nach seiner Vorderkarte, und diese Zuordnung ist wahrscheinlich. Anmeldung bei Ancestry erforderlich.",
+      "note_de": "Die Rückseite der Karte trägt keinen Namen. Sie ist Harry James Farr anhand der Bildreihenfolge zugeordnet, unmittelbar nach seiner Vorderkarte, und diese Zuordnung ist wahrscheinlich. Anmeldung bei Ancestry erforderlich.",
       "file": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-ancestry-highlighted.jpg"
     },
     {
@@ -532,7 +532,7 @@
       "type": "index",
       "url": "https://springfieldvt.gov/index.asp?DE=055BD0AB-B0C0-4FDF-BA2C-C4D1594F3247&SEC=C7745157-4898-44E3-885B-4FD4DDC8CA0B",
       "note": "Scanned cards, read by eye. The card spells Gwendolyn as \"Gewendolyn\".",
-      "note_de": "Gescannte Karten, mit blo\u00dfem Auge gelesen. Die Karte schreibt Gwendolyn als \"Gewendolyn\"."
+      "note_de": "Gescannte Karten, mit bloßem Auge gelesen. Die Karte schreibt Gwendolyn als \"Gewendolyn\"."
     },
     {
       "id": "s68",
@@ -556,7 +556,7 @@
       "type": "index",
       "url": "https://archive.org/details/newenglandbusin1918p1bost",
       "note": "Column text is scrambled in the scan, so the town is read from the bold town names beside the entries.",
-      "note_de": "Der Spaltentext ist im Scan durcheinander, deshalb wird der Ort aus den fett gesetzten Ortsnamen neben den Eintr\u00e4gen gelesen."
+      "note_de": "Der Spaltentext ist im Scan durcheinander, deshalb wird der Ort aus den fett gesetzten Ortsnamen neben den Einträgen gelesen."
     },
     {
       "id": "s71",
@@ -564,7 +564,7 @@
       "type": "index",
       "url": "https://archive.org/details/newenglandbusin1922bost",
       "note": "The town name is printed beside the first druggist of the group (Dodge N C, Springfield); the next entries are marked with ditto marks.",
-      "note_de": "Der Ortsname ist neben dem ersten Apotheker der Gruppe gedruckt (Dodge N C, Springfield); die n\u00e4chsten Eintr\u00e4ge sind mit Unterf\u00fchrungszeichen markiert."
+      "note_de": "Der Ortsname ist neben dem ersten Apotheker der Gruppe gedruckt (Dodge N C, Springfield); die nächsten Einträge sind mit Unterführungszeichen markiert."
     },
     {
       "id": "s72",
@@ -588,7 +588,7 @@
       "type": "index",
       "url": "https://www.ancestry.com/search/collections/61843/records/600189743",
       "note": "Ancestry sign-in needed. Index entry: died 5 Mar 1992, born 1901 in Peru VT, of Schenectady NY, father William West.",
-      "note_de": "Anmeldung bei Ancestry erforderlich. Indexeintrag: gestorben 5. M\u00e4rz 1992, geboren 1901 in Peru VT, wohnhaft in Schenectady NY, Vater William West."
+      "note_de": "Anmeldung bei Ancestry erforderlich. Indexeintrag: gestorben 5. März 1992, geboren 1901 in Peru VT, wohnhaft in Schenectady NY, Vater William West."
     },
     {
       "id": "s75",
@@ -604,7 +604,7 @@
       "type": "vital record",
       "url": "https://www.ancestry.com/search/collections/1606/records/246183",
       "note": "Ancestry sign-in needed. The groom's mother is given as born in Chester, Vermont; his 1926 card gives Andover.",
-      "note_de": "Anmeldung bei Ancestry erforderlich. Die Mutter des Br\u00e4utigams wird als in Chester, Vermont, geboren angegeben; seine Karte von 1926 gibt Andover an."
+      "note_de": "Anmeldung bei Ancestry erforderlich. Die Mutter des Bräutigams wird als in Chester, Vermont, geboren angegeben; seine Karte von 1926 gibt Andover an."
     },
     {
       "id": "s77",
@@ -620,7 +620,7 @@
       "type": "index",
       "url": "https://www.ancestry.com/search/collections/60525/records/24257524",
       "note": "Ancestry sign-in needed. Also Hooker and Whitcomb Funeral Home obituary of Thomas H. Magwire, 1 Oct 2021, which names his late parents Harold and Shirley (Havens) Magwire and burial at the Vermont Veterans Memorial Cemetery.",
-      "note_de": "Anmeldung bei Ancestry erforderlich. Au\u00dferdem der Nachruf des Hooker and Whitcomb Funeral Home auf Thomas H. Magwire, 1. Oktober 2021, der seine verstorbenen Eltern Harold und Shirley (Havens) Magwire und die Beisetzung auf dem Vermont Veterans Memorial Cemetery nennt."
+      "note_de": "Anmeldung bei Ancestry erforderlich. Außerdem der Nachruf des Hooker and Whitcomb Funeral Home auf Thomas H. Magwire, 1. Oktober 2021, der seine verstorbenen Eltern Harold und Shirley (Havens) Magwire und die Beisetzung auf dem Vermont Veterans Memorial Cemetery nennt."
     },
     {
       "id": "s79",
@@ -644,7 +644,7 @@
       "type": "memorial",
       "url": "https://www.toomeyobrien.com/obituaries/dorothy-richardson-crosby",
       "note": "Free web page. Names living relatives; only the deceased are used on this site.",
-      "note_de": "Frei zug\u00e4ngliche Webseite. Nennt lebende Verwandte; auf dieser Website werden nur die Verstorbenen verwendet."
+      "note_de": "Frei zugängliche Webseite. Nennt lebende Verwandte; auf dieser Website werden nur die Verstorbenen verwendet."
     },
     {
       "id": "s82",
@@ -724,6 +724,30 @@
       "type": "index",
       "url": "https://sortedbyname.com/letter_r/richardson/index_2104.html",
       "note": "Free index page. The register entry itself has not been seen. Page numbers shift as entries are added."
+    },
+    {
+      "id": "s93",
+      "title": "Vermont, U.S., Marriage Records, 1909-2008 (Ancestry, record 305667): marriage-groom card, Springfield, Howard Frank Magwire and Matilda Toth, 29 Dec 1940, image 5702 of 9866",
+      "type": "vital record",
+      "url": "https://www.ancestry.com/search/collections/1606/records/305667",
+      "note": "Image of the original groom's card, certified by Dorothy E. Noel, Assistant Town Clerk. The bride's card, which should give Matilda's age, residence and parents, has not been seen. Ancestry sign-in needed.",
+      "note_de": "Abbildung der originalen Bräutigamskarte, beglaubigt von Dorothy E. Noel, stellvertretende Gemeindeschreiberin. Die Brautkarte, die Matildas Alter, Wohnort und Eltern nennen sollte, ist noch nicht gesehen worden. Anmeldung bei Ancestry erforderlich."
+    },
+    {
+      "id": "s94",
+      "title": "Vermont, U.S., Marriage Records, 1909-2008 (Ancestry, record 1051029): copy of certificate of marriage No. 75, Springfield, Howard Frank Magwire and Gwendolyn Lorraine Farr, 7 Jan 1961, image 2390 of 6225",
+      "type": "vital record",
+      "url": "https://www.ancestry.com/search/collections/1606/records/1051029",
+      "note": "Image of the original certificate. License issued 21 Dec 1960; blood tests 15 and 18 Dec 1960; filed 9 Jan 1961; true copy 1 Feb 1961, Kathleen M. Wolfe, Assistant Town Clerk. Ancestry sign-in needed.",
+      "note_de": "Abbildung der originalen Urkunde. Lizenz vom 21. Dezember 1960; Bluttests am 15. und 18. Dezember 1960; eingereicht am 9. Januar 1961; beglaubigte Abschrift vom 1. Februar 1961, Kathleen M. Wolfe, stellvertretende Gemeindeschreiberin. Anmeldung bei Ancestry erforderlich."
+    },
+    {
+      "id": "s95",
+      "title": "1950 U.S. Census, Springfield, Windsor Co., Vermont, ED 14-37, sheet 9, lines 17 to 19 (NARA image 43290879-Vermont-161107-0011): 13 Whitcomb St, household of Frank A. Magwire",
+      "type": "census",
+      "url": "https://1950census.archives.gov/search/?name=Frank%20Magwire&state=VT&county=Windsor",
+      "note": "Original census image, National Archives. Enumerator John M. Olney; the sheet was started on 4 April 1950 and signed on 13 April 1950. Serial 95, house 13, Whitcomb St.",
+      "note_de": "Originales Volkszählungsblatt, National Archives. Zählungsperson John M. Olney; das Blatt wurde am 4. April 1950 begonnen und am 13. April 1950 unterschrieben. Lfd. Nr. 95, Haus 13, Whitcomb St."
     }
   ]
 }

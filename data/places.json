@@ -12,7 +12,7 @@
       "lng": -72.4823,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -70,15 +70,19 @@
           "dateStart": "1961",
           "datePrecision": "year",
           "approximate": false,
-          "confidence": "probable",
+          "confidence": "confirmed",
           "summary": "Howard Frank Magwire: Married Gwendolyn Farr, 1961",
           "summary_de": "Howard Frank Magwire: Heiratete Gwendolyn Farr, 1961",
           "sourceIds": [
             "s01",
             "s10",
-            "s13"
+            "s13",
+            "s94"
           ],
-          "factRef": "howard-frank-magwire.spouses[0]"
+          "factRef": "howard-frank-magwire.spouses[1]",
+          "recordCrops": [
+            "1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg"
+          ]
         },
         {
           "id": "pe-springfield-vt-05",
@@ -252,7 +256,7 @@
           "approximate": false,
           "confidence": "confirmed",
           "summary": "Harry James Farr: Living with wife Mary A. (1950 census), 1950",
-          "summary_de": "Harry James Farr: Lebte mit Ehefrau Mary A. (Volksz\u00e4hlung 1950), 1950",
+          "summary_de": "Harry James Farr: Lebte mit Ehefrau Mary A. (Volkszählung 1950), 1950",
           "sourceIds": [
             "s05",
             "s03",
@@ -419,7 +423,7 @@
           "approximate": false,
           "confidence": "probable",
           "summary": "Albert A. Magwire: Springfield Music Rooms, Edison phonograph dealer, 1904",
-          "summary_de": "Albert A. Magwire: Springfield Music Rooms, Edison-Phonographenh\u00e4ndler, 1904",
+          "summary_de": "Albert A. Magwire: Springfield Music Rooms, Edison-Phonographenhändler, 1904",
           "sourceIds": [
             "s44"
           ],
@@ -470,7 +474,7 @@
           "approximate": false,
           "confidence": "confirmed",
           "summary": "Harry James Farr: Letter carrier, 1926 to 1930",
-          "summary_de": "Harry James Farr: Brieftr\u00e4ger, 1926 bis 1930",
+          "summary_de": "Harry James Farr: Briefträger, 1926 bis 1930",
           "sourceIds": [
             "s48",
             "s50",
@@ -545,6 +549,26 @@
             "s27"
           ],
           "factRef": "richard-h-farr.burial"
+        },
+        {
+          "id": "pe-springfield-vt-31",
+          "type": "married",
+          "personIds": [
+            "howard-frank-magwire"
+          ],
+          "dateStart": "1940",
+          "datePrecision": "year",
+          "approximate": false,
+          "confidence": "confirmed",
+          "summary": "Howard Frank Magwire: Married Matilda Toth, December 29, 1940",
+          "summary_de": "Howard Frank Magwire: Heiratete Matilda Toth, 29. Dezember 1940",
+          "sourceIds": [
+            "s93"
+          ],
+          "factRef": "howard-frank-magwire.spouses[0]",
+          "recordCrops": [
+            "1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-zoom.jpg"
+          ]
         }
       ]
     },
@@ -557,7 +581,7 @@
       "lng": -73.2037,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -593,7 +617,7 @@
       "lng": -73.9442,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": false,
@@ -630,7 +654,7 @@
       "lng": -72.6093,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -688,7 +712,7 @@
       "lng": -72.3109,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -724,7 +748,7 @@
       "lng": -72.639,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -760,7 +784,7 @@
       "lng": -72.9726,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -795,7 +819,7 @@
       "lng": -81.0559,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": false,
@@ -830,7 +854,7 @@
       "lng": -72.5976,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -865,7 +889,7 @@
       "lng": -72.6079,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -989,7 +1013,7 @@
       "lng": -72.5898,
       "uncertaintyMetres": 2500,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": true,
@@ -1097,7 +1121,7 @@
       "lng": -72.6204,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1189,7 +1213,7 @@
       "lng": -72.6148,
       "uncertaintyMetres": 2500,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": true,
@@ -1262,7 +1286,7 @@
       "lng": -72.6506,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1298,7 +1322,7 @@
       "lng": -70.6203,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1332,7 +1356,7 @@
       "lng": -71.0728,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1393,7 +1417,7 @@
       "lng": -66.0196,
       "uncertaintyMetres": 4000,
       "coordinateMethod": "Wikipedia (Norwood, Nova Scotia), checked against OpenStreetMap on 28 November 2026. A village point, not a street address.",
-      "coordinateMethod_de": "Wikipedia (Norwood, Nova Scotia), am 28. November 2026 mit OpenStreetMap abgeglichen. Ein Dorfpunkt, keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Wikipedia (Norwood, Nova Scotia), am 28. November 2026 mit OpenStreetMap abgeglichen. Ein Dorfpunkt, keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": false,
@@ -1430,7 +1454,7 @@
       "lng": -66.0038,
       "uncertaintyMetres": 4000,
       "coordinateMethod": "Wikipedia (Brazil Lake, Nova Scotia), checked against OpenStreetMap on 28 November 2026. A village point, not a street address.",
-      "coordinateMethod_de": "Wikipedia (Brazil Lake, Nova Scotia), am 28. November 2026 mit OpenStreetMap abgeglichen. Ein Dorfpunkt, keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Wikipedia (Brazil Lake, Nova Scotia), am 28. November 2026 mit OpenStreetMap abgeglichen. Ein Dorfpunkt, keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": false,
@@ -1510,7 +1534,7 @@
       "lng": -65.9624,
       "uncertaintyMetres": 4000,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the community of Pleasant Valley, Yarmouth County. A village point, not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Ort Pleasant Valley, Yarmouth County. Ein Dorfpunkt, keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Ort Pleasant Valley, Yarmouth County. Ein Dorfpunkt, keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": false,
@@ -1546,7 +1570,7 @@
       "lng": -66.043,
       "uncertaintyMetres": 4000,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": false,
@@ -1619,7 +1643,7 @@
       "lng": -72.6162,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1659,7 +1683,7 @@
       "lng": -71.362,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1697,7 +1721,7 @@
       "lng": -104.9903,
       "uncertaintyMetres": 3000,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": false,
@@ -1733,7 +1757,7 @@
       "lng": -72.5937,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1808,7 +1832,7 @@
       "lng": -72.9048,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1843,7 +1867,7 @@
       "lng": -73.1894,
       "uncertaintyMetres": 3000,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": false,
@@ -1860,7 +1884,7 @@
           "approximate": false,
           "confidence": "confirmed",
           "summary": "Harry James Farr: Letter carrier, U.S. Post Office, 1917",
-          "summary_de": "Harry James Farr: Brieftr\u00e4ger, U.S. Post Office, 1917",
+          "summary_de": "Harry James Farr: Briefträger, U.S. Post Office, 1917",
           "sourceIds": [
             "s52"
           ],
@@ -1877,7 +1901,7 @@
       "lng": -72.0398,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": false,
@@ -1928,7 +1952,7 @@
       "lng": -73.2121,
       "uncertaintyMetres": 3000,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1962,7 +1986,7 @@
       "lng": -73.2657,
       "uncertaintyMetres": 600,
       "coordinateMethod": "A town, village or state point from the research place table. It is not a street address.",
-      "coordinateMethod_de": "Ein Punkt f\u00fcr Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "Ein Punkt für Ort, Dorf oder Bundesstaat aus der Ortstabelle der Recherche. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -1996,7 +2020,7 @@
       "lng": -73.1859,
       "uncertaintyMetres": 300,
       "coordinateMethod": "The cemetery point in the USGS place-name file. The grave itself is not located.",
-      "coordinateMethod_de": "Der Punkt f\u00fcr den Friedhof in der Ortsnamendatei des USGS. Das Grab selbst ist nicht lokalisiert.",
+      "coordinateMethod_de": "Der Punkt für den Friedhof in der Ortsnamendatei des USGS. Das Grab selbst ist nicht lokalisiert.",
       "coordinatePrecision": "cemetery",
       "drawAs": "pin",
       "inHomeRegion": true,
@@ -2013,7 +2037,7 @@
           "approximate": false,
           "confidence": "confirmed",
           "summary": "Raymond Bates Magwire: Buried, Hillside Cemetery, 1997 (the gravesite record lists Fair Haven)",
-          "summary_de": "Raymond Bates Magwire: begraben, Hillside Cemetery, 1997 (der Grabst\u00e4tteneintrag nennt Fair Haven)",
+          "summary_de": "Raymond Bates Magwire: begraben, Hillside Cemetery, 1997 (der Grabstätteneintrag nennt Fair Haven)",
           "sourceIds": [
             "s12",
             "s13",
@@ -2032,7 +2056,7 @@
       "lng": -72.4248,
       "uncertaintyMetres": 2500,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the town of Charlestown, Sullivan County, New Hampshire. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr die Stadt Charlestown, Sullivan County, New Hampshire angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für die Stadt Charlestown, Sullivan County, New Hampshire angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": true,
@@ -2066,7 +2090,7 @@
       "lng": -72.575,
       "uncertaintyMetres": 2500,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the city of Montpelier, Vermont. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr die Stadt Montpelier, Vermont angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für die Stadt Montpelier, Vermont angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": true,
@@ -2083,7 +2107,7 @@
           "approximate": false,
           "confidence": "probable",
           "summary": "Raymond Bates Magwire: State director of health and physical education, 1952 to 1959",
-          "summary_de": "Raymond Bates Magwire: Staatlicher Direktor f\u00fcr Gesundheit und Leibeserziehung, 1952 bis 1959",
+          "summary_de": "Raymond Bates Magwire: Staatlicher Direktor für Gesundheit und Leibeserziehung, 1952 bis 1959",
           "sourceIds": [
             "s46"
           ],
@@ -2100,7 +2124,7 @@
       "lng": -72.7489,
       "uncertaintyMetres": 2500,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the city of Westfield, Hampden County, Massachusetts. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr die Stadt Westfield, Hampden County, Massachusetts angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für die Stadt Westfield, Hampden County, Massachusetts angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": true,
@@ -2132,7 +2156,7 @@
       "lng": -72.6962,
       "uncertaintyMetres": 2500,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the town of Andover, Windsor County, Vermont. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr die Gemeinde Andover, Windsor County, Vermont angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für die Gemeinde Andover, Windsor County, Vermont angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": true,
@@ -2165,7 +2189,7 @@
       "lng": -73.0989,
       "uncertaintyMetres": 2500,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the village of Dorset, Bennington County, Vermont. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr das Dorf Dorset, Bennington County, Vermont angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für das Dorf Dorset, Bennington County, Vermont angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": true,
@@ -2197,7 +2221,7 @@
       "lng": -72.7012,
       "uncertaintyMetres": 2500,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the town of Ludlow, Windsor County, Vermont. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr die Gemeinde Ludlow, Windsor County, Vermont angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für die Gemeinde Ludlow, Windsor County, Vermont angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": true,
@@ -2231,7 +2255,7 @@
       "lng": -66.009,
       "uncertaintyMetres": 4000,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the community of Pleasant Lake, Yarmouth County, Nova Scotia. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr den Ort Pleasant Lake, Yarmouth County, Nova Scotia angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für den Ort Pleasant Lake, Yarmouth County, Nova Scotia angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": false,
@@ -2263,7 +2287,7 @@
       "lng": -66.0725,
       "uncertaintyMetres": 4000,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the community of Lake George, Yarmouth County, Nova Scotia. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr den Ort Lake George, Yarmouth County, Nova Scotia angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für den Ort Lake George, Yarmouth County, Nova Scotia angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": false,
@@ -2295,7 +2319,7 @@
       "lng": -66.0644,
       "uncertaintyMetres": 4000,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the community of South Ohio, Yarmouth County, Nova Scotia. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr den Ort South Ohio, Yarmouth County, Nova Scotia angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für den Ort South Ohio, Yarmouth County, Nova Scotia angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": false,
@@ -2327,7 +2351,7 @@
       "lng": -73.9396,
       "uncertaintyMetres": 4000,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the city of Schenectady, New York. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr die Stadt Schenectady, New York angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für die Stadt Schenectady, New York angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": false,
@@ -2361,7 +2385,7 @@
       "lng": -73.2331,
       "uncertaintyMetres": 1500,
       "coordinateMethod": "OpenStreetMap Nominatim search on 28 November 2026: the point OpenStreetMap gives for the hamlet of Hydeville in Castleton, Vermont. It is not a street address.",
-      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap f\u00fcr den Weiler Hydeville in Castleton, Vermont angibt. Es ist keine Stra\u00dfenadresse.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 28. November 2026: der Punkt, den OpenStreetMap für den Weiler Hydeville in Castleton, Vermont angibt. Es ist keine Straßenadresse.",
       "coordinatePrecision": "town",
       "drawAs": "halo",
       "inHomeRegion": true,
@@ -2633,7 +2657,7 @@
           "approximate": false,
           "confidence": "confirmed",
           "summary": "Ernest A. Crosby: Lived on the second floor of 24 Roosevelt Avenue (1950 census), 1950",
-          "summary_de": "Ernest A. Crosby: Haushalt in der Volksz\u00e4hlung von 1950, 1950",
+          "summary_de": "Ernest A. Crosby: Haushalt in der Volkszählung von 1950, 1950",
           "sourceIds": [
             "s04"
           ],
@@ -2670,7 +2694,7 @@
           "approximate": false,
           "confidence": "confirmed",
           "summary": "Harry James Farr: Letter carrier, 276 Gregory Street, 1917",
-          "summary_de": "Harry James Farr: Brieftr\u00e4ger, 276 Gregory Street, 1917",
+          "summary_de": "Harry James Farr: Briefträger, 276 Gregory Street, 1917",
           "sourceIds": [
             "s52"
           ],
@@ -2692,7 +2716,28 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [
+        {
+          "id": "pe-6-bridge-st-springfield-vt-gwen-1961",
+          "type": "lived",
+          "personIds": [
+            "gwendolyn-farr-magwire"
+          ],
+          "dateStart": "1961",
+          "datePrecision": "year",
+          "approximate": false,
+          "confidence": "confirmed",
+          "summary": "Gwendolyn (Farr) Magwire: Lived at 6 Bridge Street at her January 1961 marriage",
+          "summary_de": "Gwendolyn (Farr) Magwire: Wohnte bei ihrer Heirat im Januar 1961 in der 6 Bridge Street",
+          "sourceIds": [
+            "s94"
+          ],
+          "factRef": "gwendolyn-farr-magwire.residences[0]",
+          "recordCrops": [
+            "1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg"
+          ]
+        }
+      ]
     },
     {
       "id": "63-langdon-st-springfield-ma",
@@ -3089,6 +3134,141 @@
       "inHomeRegion": true,
       "country": "United States",
       "events": []
+    },
+    {
+      "id": "346-belmont-ave-springfield-ma",
+      "name": "346 Belmont Avenue, Springfield, MA",
+      "kind": "home",
+      "address": "346 Belmont Avenue, Springfield, Massachusetts",
+      "precision": "address",
+      "lat": 42.0874446,
+      "lng": -72.5653052,
+      "uncertaintyMetres": 40,
+      "coordinateMethod": "OpenStreetMap Nominatim search on 1 December 2026 for the street address. The address on Howard Frank Magwire's 7 January 1961 marriage certificate. Today's building may not be the one he knew.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 1. Dezember 2026 nach der Straßenadresse. Die Anschrift auf der Heiratsurkunde von Howard Frank Magwire vom 7. Januar 1961. Das heutige Gebäude muss nicht dasselbe sein, das er kannte.",
+      "coordinatePrecision": "address",
+      "drawAs": "pin",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-346-belmont-ave-springfield-ma-01",
+          "type": "lived",
+          "personIds": [
+            "howard-frank-magwire"
+          ],
+          "dateStart": "1961",
+          "datePrecision": "year",
+          "approximate": false,
+          "confidence": "confirmed",
+          "summary": "Howard Frank Magwire: Lived at 346 Belmont Avenue at his January 1961 marriage",
+          "summary_de": "Howard Frank Magwire: Wohnte bei seiner Heirat im Januar 1961 in der 346 Belmont Avenue",
+          "sourceIds": [
+            "s94"
+          ],
+          "factRef": "howard-frank-magwire.residences[1]",
+          "recordCrops": [
+            "1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13-whitcomb-st-springfield-vt",
+      "name": "13 Whitcomb Street, Springfield, VT",
+      "kind": "home",
+      "address": "13 Whitcomb Street, Springfield, Vermont",
+      "precision": "address",
+      "lat": 43.2983914,
+      "lng": -72.4880142,
+      "uncertaintyMetres": 40,
+      "coordinateMethod": "OpenStreetMap Nominatim search on 1 December 2026 for the street address. The address on Howard Frank Magwire's 16 October 1940 draft card and 29 December 1940 marriage card, and on the 1950 census of Frank A. Magwire's household. Today's building may not be the one the family knew.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 1. Dezember 2026 nach der Straßenadresse. Die Anschrift auf der Musterungskarte von Howard Frank Magwire vom 16. Oktober 1940 und auf seiner Heiratskarte vom 29. Dezember 1940 sowie in der Volkszählung von 1950 im Haushalt von Frank A. Magwire. Das heutige Gebäude muss nicht dasselbe sein, das die Familie kannte.",
+      "coordinatePrecision": "address",
+      "drawAs": "pin",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-13-whitcomb-st-springfield-vt-howard-1940",
+          "type": "lived",
+          "personIds": [
+            "howard-frank-magwire"
+          ],
+          "dateStart": "1940",
+          "datePrecision": "year",
+          "approximate": false,
+          "confidence": "confirmed",
+          "summary": "Howard Frank Magwire: Lived at 13 Whitcomb Street, 1940",
+          "summary_de": "Howard Frank Magwire: Wohnte 1940 in der 13 Whitcomb Street",
+          "sourceIds": [
+            "s61",
+            "s93"
+          ],
+          "factRef": "howard-frank-magwire.residences[0]",
+          "recordCrops": [
+            "1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-zoom.jpg"
+          ]
+        },
+        {
+          "id": "pe-13-whitcomb-st-springfield-vt-frank-1950",
+          "type": "lived",
+          "personIds": [
+            "frank-albert-magwire",
+            "alice-evadna-bates-magwire"
+          ],
+          "dateStart": "1950",
+          "datePrecision": "year",
+          "approximate": false,
+          "confidence": "confirmed",
+          "summary": "Frank A. and Alice B. Magwire: Lived at 13 Whitcomb Street (1950 census), 1950",
+          "summary_de": "Frank A. und Alice B. Magwire: Wohnten 1950 in der 13 Whitcomb Street (Volkszählung 1950)",
+          "sourceIds": [
+            "s95"
+          ],
+          "factRef": "frank-albert-magwire.residences[1]",
+          "recordCrops": [
+            "1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-zoom.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "castleton-vt",
+      "name": "Castleton, VT",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.6111275,
+      "lng": -73.1807089,
+      "uncertaintyMetres": 800,
+      "coordinateMethod": "OpenStreetMap Nominatim search on 1 December 2026: the point OpenStreetMap gives for the village of Castleton, Vermont. It is not a street address.",
+      "coordinateMethod_de": "OpenStreetMap-Nominatim-Suche am 1. Dezember 2026: der Punkt, den OpenStreetMap für das Dorf Castleton, Vermont angibt. Es ist keine Straßenadresse.",
+      "coordinatePrecision": "town",
+      "drawAs": "pin",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-castleton-vt-1940-officiant",
+          "type": "married",
+          "personIds": [
+            "howard-frank-magwire"
+          ],
+          "dateStart": "1940",
+          "datePrecision": "year",
+          "approximate": false,
+          "confidence": "confirmed",
+          "summary": "Howard Frank Magwire: Rev. Maxwell L. Clough, Congregational minister of Castleton, officiated at his marriage to Matilda Toth, recorded in Springfield, Vermont, December 29, 1940",
+          "summary_de": "Howard Frank Magwire: Rev. Maxwell L. Clough, kongregationaler Geistlicher von Castleton, traute ihn mit Matilda Toth; die Ehe wurde am 29. Dezember 1940 in Springfield, Vermont, beurkundet",
+          "sourceIds": [
+            "s93"
+          ],
+          "factRef": "howard-frank-magwire.spouses[0]",
+          "recordCrops": [
+            "1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-zoom.jpg"
+          ]
+        }
+      ]
     }
   ]
 }
