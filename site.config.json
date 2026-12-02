@@ -42,12 +42,12 @@
     "home": "index.html",
     "tree": {
       "file": "family-tree.html",
-      "title": "Family Tree | Crosby",
-      "title_de": "Stammbaum | Crosby",
+      "title": "Family Tree Canvas | Crosby",
+      "title_de": "Stammbaum-Leinwand | Crosby",
       "description": "An interactive tree of the Crosby, Magwire, Farr, Richardson, Pratt, Pierce, Spaulding and Putnam families. A dashed line is a probable link. Living people are names and relationships only.",
       "description_de": "Ein interaktiver Stammbaum der Familien Crosby, Magwire, Farr, Richardson, Pierce, Spaulding und Putnam. Eine gestrichelte Linie ist eine wahrscheinliche Verbindung. Lebende Personen sind nur Name und Verwandtschaft.",
-      "heading": "The family tree",
-      "heading_de": "Der Stammbaum",
+      "heading": "Family Tree Canvas",
+      "heading_de": "Stammbaum-Leinwand",
       "stylesheets": [
         "styles.css"
       ]
@@ -81,8 +81,8 @@
     },
     {
       "href": "family-tree.html",
-      "label": "Tree",
-      "label_de": "Stammbaum"
+      "label": "Family Tree Canvas",
+      "label_de": "Stammbaum-Leinwand"
     },
     {
       "href": "map.html",
