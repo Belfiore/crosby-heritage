@@ -91,30 +91,36 @@
     },
     {
       "href": "crosby.html",
+      "section": "branches",
       "label": "Crosbys",
       "label_de": "Crosbys"
     },
     {
       "href": "magwire.html",
+      "section": "branches",
       "label": "Magwires",
       "label_de": "Magwires"
     },
     {
       "href": "farr.html",
+      "section": "branches",
       "label": "Farrs",
       "label_de": "Farrs"
     },
     {
       "href": "richardson.html",
+      "section": "branches",
       "label": "Richardsons",
       "label_de": "Richardsons"
     },
     {
       "href": "pratt.html",
+      "section": "branches",
       "label": "Pratts"
     },
     {
       "href": "spaulding.html",
+      "section": "branches",
       "label": "Spaulding",
       "label_de": "Spaulding"
     },
