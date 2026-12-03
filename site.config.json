@@ -530,5 +530,8 @@
       "tests/",
       "data/discoveries.json"
     ]
+  },
+  "media": {
+    "viewer": true
   }
 }
