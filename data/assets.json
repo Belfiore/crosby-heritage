@@ -42,84 +42,96 @@
      "locatedBy": "stuart",
      "note": "Placed by Stuart: one line of the box that was live on the site, read against the page.  Not drawn until the owner verifies it."
     }
-   ]
+   ],
+   "replaces": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-highlighted.jpg"
   },
   {
    "id": "images-records-1919-birth-magwire-twins-springfield-vt-townreport-zoom",
    "file": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1919-birth-magwire-twins-springfield-vt-townreport-zoom.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-fron",
    "file": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-front-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-front-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-howard-frank-magwir-front-ancestry-crop",
    "file": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-front-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-front-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-back",
    "file": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-back-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-back-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-howard-frank-magwir-back-ancestry-crop",
    "file": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-back-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1940-wwii-youngmen-draft-howard-frank-magwire-springfield-vt-back-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-hig",
    "file": "images/records/1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry marriage record; the whole card or certificate is the record"
+   "highlightNote": "single entry marriage record; the whole card or certificate is the record",
+   "replaces": "images/records/1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-zoo",
    "file": "images/records/1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-hi",
    "file": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry marriage record; the whole card or certificate is the record"
+   "highlightNote": "single entry marriage record; the whole card or certificate is the record",
+   "replaces": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zo",
    "file": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry-highli",
    "file": "images/records/1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry birth card; the whole card is the record"
+   "highlightNote": "single entry birth card; the whole card is the record",
+   "replaces": "images/records/1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry-zoom",
    "file": "images/records/1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1927-birth-gwendolyn-lorraine-farr-springfield-vt-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1912-marriage-magwire-bates-springfield-vt-townreport-highlighted",
@@ -146,28 +158,32 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1912-marriage-magwire-bates-springfield-vt-townreport-highlighted.jpg"
   },
   {
    "id": "images-records-1912-marriage-magwire-bates-springfield-vt-townreport-zoom",
    "file": "images/records/1912-marriage-magwire-bates-springfield-vt-townreport-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1912-marriage-magwire-bates-springfield-vt-townreport-zoom.jpg"
   },
   {
    "id": "images-records-1917-wwi-draft-frank-albert-magwire-woodsville-nh-ancestry-highli",
    "file": "images/records/1917-wwi-draft-frank-albert-magwire-woodsville-nh-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1917-wwi-draft-frank-albert-magwire-woodsville-nh-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1917-wwi-draft-frank-albert-magwire-woodsville-nh-ancestry-zoom",
    "file": "images/records/1917-wwi-draft-frank-albert-magwire-woodsville-nh-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1917-wwi-draft-frank-albert-magwire-woodsville-nh-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-highlight",
@@ -210,42 +226,48 @@
      "locatedBy": "stuart",
      "note": "Placed by Stuart: one line of the box that was live on the site, read against the page. Line 19 (a lodger) is left unmarked: she is not family. Not drawn until the owner verifies it."
     }
-   ]
+   ],
+   "replaces": "images/records/1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-highlighted.jpg"
   },
   {
    "id": "images-records-1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-zoom",
    "file": "images/records/1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-zoom.jpg"
   },
   {
    "id": "images-records-1887-marriage-albert-a-maguire-alice-j-spaulding-springfield-vt-a",
    "file": "images/records/1887-marriage-albert-a-maguire-alice-j-spaulding-springfield-vt-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry marriage record; the whole card or certificate is the record"
+   "highlightNote": "single entry marriage record; the whole card or certificate is the record",
+   "replaces": "images/records/1887-marriage-albert-a-maguire-alice-j-spaulding-springfield-vt-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1887-marriage-albert-a-maguire-alice-j-spaul-ld-vt-ancestry-crop",
    "file": "images/records/1887-marriage-albert-a-maguire-alice-j-spaulding-springfield-vt-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1887-marriage-albert-a-maguire-alice-j-spaulding-springfield-vt-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1929-death-albert-a-magwire-springfield-vt-ancestry-highlighted",
    "file": "images/records/1929-death-albert-a-magwire-springfield-vt-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry death record; the whole form is the record"
+   "highlightNote": "single entry death record; the whole form is the record",
+   "replaces": "images/records/1929-death-albert-a-magwire-springfield-vt-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1929-death-albert-a-magwire-springfield-vt-ancestry-zoom",
    "file": "images/records/1929-death-albert-a-magwire-springfield-vt-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1929-death-albert-a-magwire-springfield-vt-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1872-spalding-memorial-p448-charles-elliot-spaulding-family-highl",
@@ -272,14 +294,16 @@
      "method": "recovered-from-published-marked-copy",
      "note": "The box that was live on the site, measured from its red outline against this clean file (tools/regions-from-baked.py refused the pair because of JPEG noise in the tint)."
     }
-   ]
+   ],
+   "replaces": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-highlighted.jpg"
   },
   {
    "id": "images-records-1872-spalding-memorial-p448-charles-elliot-spaulding-family-zoom",
    "file": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1872-spalding-memorial-p448-charles-elliot-spaulding-family-zoom.jpg"
   },
   {
    "id": "images-records-1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-highli",
@@ -306,70 +330,80 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-highlighted.jpg"
   },
   {
    "id": "images-records-1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-zoom",
    "file": "images/records/1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1898-dickey-genealogy-p285-amantha-putnam-spaulding-family-zoom.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-fron",
    "file": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-front-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-front-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-raymond-bates-magwi-front-ancestry-crop",
    "file": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-front-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-front-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-back",
    "file": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-back-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-back-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-raymond-bates-magwi-back-ancestry-crop",
    "file": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-back-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1940-wwii-youngmen-draft-raymond-bates-magwire-fair-haven-vt-back-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-fr",
    "file": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-front-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-front-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-harold-charles-magw-front-ancestry-crop",
    "file": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-front-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-front-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-ba",
    "file": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-back-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-back-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1940-wwii-youngmen-draft-harold-charles-magw-back-ancestry-crop",
    "file": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-back-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1940-wwii-youngmen-draft-harold-charles-magwire-springfield-vt-back-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1950-census-farr-harry-springfield-vt-ed14-41-highlighted",
@@ -412,112 +446,128 @@
      "locatedBy": "stuart",
      "note": "Placed by Stuart: one line of the box that was live on the site, read against the page. Line 26 (a daughter) is left unmarked: she is living. Not drawn until the owner verifies it."
     }
-   ]
+   ],
+   "replaces": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-highlighted.jpg"
   },
   {
    "id": "images-records-1950-census-farr-harry-springfield-vt-ed14-41-zoom",
    "file": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1950-census-farr-harry-springfield-vt-ed14-41-zoom.jpg"
   },
   {
    "id": "images-records-1926-marriage-farr-west-springfield-vt-groom-card-ancestry-highli",
    "file": "images/records/1926-marriage-farr-west-springfield-vt-groom-card-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry marriage record; the whole card or certificate is the record"
+   "highlightNote": "single entry marriage record; the whole card or certificate is the record",
+   "replaces": "images/records/1926-marriage-farr-west-springfield-vt-groom-card-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1926-marriage-farr-west-springfield-vt-groom-card-ancestry-zoom",
    "file": "images/records/1926-marriage-farr-west-springfield-vt-groom-card-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1926-marriage-farr-west-springfield-vt-groom-card-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry-highlighte",
    "file": "images/records/1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry-zoom",
    "file": "images/records/1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1917-wwi-draft-harry-james-farr-bridgeport-ct-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1942-wwii-draft-harry-james-farr-springfield-vt-ancestry-highligh",
    "file": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1942-wwii-draft-harry-james-farr-springfield-vt-ancestry-zoom",
    "file": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1966-death-harry-james-farr-burlington-vt-ancestry-highlighted",
    "file": "images/records/1966-death-harry-james-farr-burlington-vt-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry death record; the whole form is the record"
+   "highlightNote": "single entry death record; the whole form is the record",
+   "replaces": "images/records/1966-death-harry-james-farr-burlington-vt-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1966-death-harry-james-farr-burlington-vt-ancestry-zoom",
    "file": "images/records/1966-death-harry-james-farr-burlington-vt-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1966-death-harry-james-farr-burlington-vt-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry-hig",
    "file": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry-zoo",
    "file": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1942-wwii-draft-harry-james-farr-springfield-vt-back-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1926-marriage-west-farr-chester-vt-bride-card-ancestry-highlighte",
    "file": "images/records/1926-marriage-west-farr-chester-vt-bride-card-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry marriage record; the whole card or certificate is the record"
+   "highlightNote": "single entry marriage record; the whole card or certificate is the record",
+   "replaces": "images/records/1926-marriage-west-farr-chester-vt-bride-card-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1926-marriage-west-farr-chester-vt-bride-card-ancestry-zoom",
    "file": "images/records/1926-marriage-west-farr-chester-vt-bride-card-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1926-marriage-west-farr-chester-vt-bride-card-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1926-marriage-west-farr-springfield-vt-bride-card-ancestry-highli",
    "file": "images/records/1926-marriage-west-farr-springfield-vt-bride-card-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry marriage record; the whole card or certificate is the record"
+   "highlightNote": "single entry marriage record; the whole card or certificate is the record",
+   "replaces": "images/records/1926-marriage-west-farr-springfield-vt-bride-card-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1926-marriage-west-farr-springfield-vt-bride-card-ancestry-zoom",
    "file": "images/records/1926-marriage-west-farr-springfield-vt-bride-card-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1926-marriage-west-farr-springfield-vt-bride-card-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1912-marriage-farr-seward-springfield-vt-townreport-highlighted",
@@ -544,14 +594,16 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1912-marriage-farr-seward-springfield-vt-townreport-highlighted.jpg"
   },
   {
    "id": "images-records-1912-marriage-farr-seward-springfield-vt-townreport-zoom",
    "file": "images/records/1912-marriage-farr-seward-springfield-vt-townreport-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1912-marriage-farr-seward-springfield-vt-townreport-zoom.jpg"
   },
   {
    "id": "images-records-1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-highlighted",
@@ -612,14 +664,16 @@
      "locatedBy": "stuart",
      "note": "Placed by Stuart: one line of the box that was live on the site, read against the page. Line 16 (Douglas Rhodes, son-in-law) is left unmarked: he is not on the tree. Not drawn until the owner verifies it."
     }
-   ]
+   ],
+   "replaces": "images/records/1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-highlighted.jpg"
   },
   {
    "id": "images-records-1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-zoom",
    "file": "images/records/1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73-zoom.jpg"
   },
   {
    "id": "images-records-1906-marriage-crosby-pierce-wakefield-ma-townreport-highlighted",
@@ -646,42 +700,48 @@
      "method": "recovered-from-published-marked-copy",
      "note": "The box that was live on the site, measured from its red outline against this clean file (tools/regions-from-baked.py refused the pair because of JPEG noise in the tint)."
     }
-   ]
+   ],
+   "replaces": "images/records/1906-marriage-crosby-pierce-wakefield-ma-townreport-highlighted.jpg"
   },
   {
    "id": "images-records-1906-marriage-crosby-pierce-wakefield-ma-townreport-zoom",
    "file": "images/records/1906-marriage-crosby-pierce-wakefield-ma-townreport-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1906-marriage-crosby-pierce-wakefield-ma-townreport-zoom.jpg"
   },
   {
    "id": "images-records-1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry-highlight",
    "file": "images/records/1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry-zoom",
    "file": "images/records/1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1918-wwi-draft-ernest-allan-crosby-chicopee-ma-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1942-wwii-draft-ernest-allan-crosby-chicopee-ma-ancestry-highligh",
    "file": "images/records/1942-wwii-draft-ernest-allan-crosby-chicopee-ma-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single person draft card; the whole card is the record"
+   "highlightNote": "single person draft card; the whole card is the record",
+   "replaces": "images/records/1942-wwii-draft-ernest-allan-crosby-chicopee-ma-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1942-wwii-draft-ernest-allan-crosby-chicopee-ma-ancestry-zoom",
    "file": "images/records/1942-wwii-draft-ernest-allan-crosby-chicopee-ma-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1942-wwii-draft-ernest-allan-crosby-chicopee-ma-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1920-marriage-richardson-ernst-holyoke-wayland-ma-townreport-high",
@@ -708,28 +768,32 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1920-marriage-richardson-ernst-holyoke-wayland-ma-townreport-highlighted.jpg"
   },
   {
    "id": "images-records-1920-marriage-richardson-ernst-holyoke-wayland-ma-townreport-zoom",
    "file": "images/records/1920-marriage-richardson-ernst-holyoke-wayland-ma-townreport-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1920-marriage-richardson-ernst-holyoke-wayland-ma-townreport-zoom.jpg"
   },
   {
    "id": "images-records-1930-birth-richard-harry-farr-springfield-vt-ancestry-highlighted",
    "file": "images/records/1930-birth-richard-harry-farr-springfield-vt-ancestry.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry birth card; the whole card is the record"
+   "highlightNote": "single entry birth card; the whole card is the record",
+   "replaces": "images/records/1930-birth-richard-harry-farr-springfield-vt-ancestry-highlighted.jpg"
   },
   {
    "id": "images-records-1930-birth-richard-harry-farr-springfield-vt-ancestry-zoom",
    "file": "images/records/1930-birth-richard-harry-farr-springfield-vt-ancestry-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1930-birth-richard-harry-farr-springfield-vt-ancestry-zoom.jpg"
   },
   {
    "id": "images-records-1906-birth-ruby-evelyn-crosby-wakefield-ma-townreport-highlighted",
@@ -756,14 +820,16 @@
      "method": "recovered-from-published-marked-copy",
      "note": "The box that was live on the site, measured from its red outline against this clean file (tools/regions-from-baked.py refused the pair because of JPEG noise in the tint)."
     }
-   ]
+   ],
+   "replaces": "images/records/1906-birth-ruby-evelyn-crosby-wakefield-ma-townreport-highlighted.jpg"
   },
   {
    "id": "images-records-1906-birth-ruby-evelyn-crosby-wakefield-ma-townreport-zoom",
    "file": "images/records/1906-birth-ruby-evelyn-crosby-wakefield-ma-townreport-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1906-birth-ruby-evelyn-crosby-wakefield-ma-townreport-zoom.jpg"
   },
   {
    "id": "images-records-1882-marriage-crosby-porter-ohio-yarmouth-ns-highlighted",
@@ -790,42 +856,48 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1882-marriage-crosby-porter-ohio-yarmouth-ns-highlighted.jpg"
   },
   {
    "id": "images-records-1882-marriage-crosby-porter-ohio-yarmouth-ns-zoom",
    "file": "images/records/1882-marriage-crosby-porter-ohio-yarmouth-ns-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1882-marriage-crosby-porter-ohio-yarmouth-ns-zoom.jpg"
   },
   {
    "id": "images-records-1937-death-james-william-crosby-brazil-lake-ns-highlighted",
    "file": "images/records/1937-death-james-william-crosby-brazil-lake-ns.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry death record; the whole form is the record"
+   "highlightNote": "single entry death record; the whole form is the record",
+   "replaces": "images/records/1937-death-james-william-crosby-brazil-lake-ns-highlighted.jpg"
   },
   {
    "id": "images-records-1937-death-james-william-crosby-brazil-lake-ns-zoom",
    "file": "images/records/1937-death-james-william-crosby-brazil-lake-ns-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1937-death-james-william-crosby-brazil-lake-ns-zoom.jpg"
   },
   {
    "id": "images-records-1938-death-asenath-porter-crosby-brazil-lake-ns-highlighted",
    "file": "images/records/1938-death-asenath-porter-crosby-brazil-lake-ns.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry death record; the whole form is the record"
+   "highlightNote": "single entry death record; the whole form is the record",
+   "replaces": "images/records/1938-death-asenath-porter-crosby-brazil-lake-ns-highlighted.jpg"
   },
   {
    "id": "images-records-1938-death-asenath-porter-crosby-brazil-lake-ns-zoom",
    "file": "images/records/1938-death-asenath-porter-crosby-brazil-lake-ns-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1938-death-asenath-porter-crosby-brazil-lake-ns-zoom.jpg"
   },
   {
    "id": "images-records-1921-birth-barbara-eleanor-richardson-wayland-ma-townreport-highl",
@@ -852,14 +924,16 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1921-birth-barbara-eleanor-richardson-wayland-ma-townreport-highlighted.jpg"
   },
   {
    "id": "images-records-1921-birth-barbara-eleanor-richardson-wayland-ma-townreport-zoom",
    "file": "images/records/1921-birth-barbara-eleanor-richardson-wayland-ma-townreport-crop.jpg",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions"
+   "highlightNote": "zoomed crop of the cited entry; the whole crop is the evidence, and the full page carries the regions",
+   "replaces": "images/records/1921-birth-barbara-eleanor-richardson-wayland-ma-townreport-zoom.jpg"
   },
   {
    "id": "images-records-1917-death-hannah-l-pratt-hancock-wakefield-ma-townreport-highlig",
@@ -886,7 +960,8 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1917-death-hannah-l-pratt-hancock-wakefield-ma-townreport-highlighted.jpg"
   },
   {
    "id": "images-records-1890-pratt-family-p207-george-washington-pratt-hannah-loring-prat",
@@ -933,7 +1008,8 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1890-pratt-family-p207-george-washington-pratt-hannah-loring-pratt-highlighted.jpg"
   },
   {
    "id": "images-records-1890-pratt-family-p205-jacob-pratt-hannah-loring-highlighted",
@@ -980,7 +1056,8 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1890-pratt-family-p205-jacob-pratt-hannah-loring-highlighted.jpg"
   },
   {
    "id": "images-records-1890-pratt-family-p197-ezra-pratt-abigail-clark-highlighted",
@@ -1027,7 +1104,8 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1890-pratt-family-p197-ezra-pratt-abigail-clark-highlighted.jpg"
   },
   {
    "id": "images-records-1890-pratt-family-p193-john-pratt-mercy-newcomb-and-john-pratt-ja",
@@ -1114,7 +1192,8 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1890-pratt-family-p193-john-pratt-mercy-newcomb-and-john-pratt-jael-beals-highlighted.jpg"
   },
   {
    "id": "images-records-1890-pratt-family-p141-joseph-pratt-sarah-judkins-highlighted",
@@ -1161,14 +1240,16 @@
      "method": "recovered-from-published-marked-copy",
      "note": "Recovered with tools/regions-from-baked.py from the marked copy that was live on the site."
     }
-   ]
+   ],
+   "replaces": "images/records/1890-pratt-family-p141-joseph-pratt-sarah-judkins-highlighted.jpg"
   },
   {
    "id": "images-records-1926-intention-streeter-ernst-springfield-ma-highlighted",
    "file": "images/records/1926-intention-streeter-ernst-springfield-ma.png",
    "type": "document",
    "highlightsNeeded": false,
-   "highlightNote": "single entry notice of intention; the whole form is the record"
+   "highlightNote": "single entry notice of intention; the whole form is the record",
+   "replaces": "images/records/1926-intention-streeter-ernst-springfield-ma-highlighted.jpg"
   },
   {
    "id": "images-records-1926-marriage-farr-west-chester-vt-townreport-highlighted",
@@ -1199,7 +1280,8 @@
    "personIds": [
     "harry-james-farr",
     "mary-abbie-west-farr"
-   ]
+   ],
+   "replaces": "images/records/1926-marriage-farr-west-chester-vt-townreport-highlighted.jpg"
   }
  ]
 }
