@@ -528,7 +528,8 @@
     "exclude": [
       "README.md",
       "tests/",
-      "data/discoveries.json"
+      "data/discoveries.json",
+      "docs/"
     ]
   },
   "media": {
