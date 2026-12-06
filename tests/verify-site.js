@@ -59,7 +59,7 @@ const files = [];
   }
 })(dist);
 check('no obituary image file', !files.some(f => /2009-obituary-|2016-obituary-/.test(f)));
-check('record image is present', files.some(f => f.endsWith('1906-marriage-crosby-pierce-wakefield-ma-townreport-highlighted.jpg')));
+check('record image is present', files.some(f => f.endsWith('1906-marriage-crosby-pierce-wakefield-ma-townreport.jpg')));
 
 if (failed) {
   console.error(failed + ' check(s) failed');
