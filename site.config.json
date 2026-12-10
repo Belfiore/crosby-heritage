@@ -303,6 +303,7 @@
     ]
   },
   "map": {
+    "followBar": true,
     "home": {
       "name": "New England",
       "name_de": "Neuengland",
