@@ -8,7 +8,7 @@ This is the site repository. Nothing is published until a pull request is merged
 
 Confirmed and probable claims are on the tree, the map and the line pages. Leads and possible claims are only on `research.html`. Family tradition is labeled in the prose. Six living people have a name and a relationship only.
 
-The map has no API key. It uses the engine's keyless OpenFreeMap style. `map.maptilerKey` and `map.googleEmbedKey` are omitted on purpose. Do not commit a key.
+The map uses the same origin-restricted MapTiler and Google Maps Embed keys as the English family site, in `map.maptilerKey` and `map.googleEmbedKey`. Today still uses the engine's OpenFreeMap style. `historicMaps` stays null: the only old-map set the engine can show is the National Library of Scotland's Ordnance Survey of Great Britain, and this family's places are mostly in New England and Canada.
 
 ## Build locally
 
