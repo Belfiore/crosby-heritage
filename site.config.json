@@ -320,7 +320,7 @@
         ]
       ]
     },
-    "historicMaps": null,
+    "historicMaps": "vintage",
     "branches": [
       {
         "id": "crosby",
