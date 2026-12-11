@@ -570,7 +570,19 @@
             "1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-crop.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.2984,
+        "targetLng": -72.4823,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "williamstown-ma",
@@ -606,7 +618,19 @@
           ],
           "factRef": "alice-evadna-bates-magwire.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.712,
+        "targetLng": -73.2037,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "brooklyn-ny",
@@ -643,7 +667,19 @@
           ],
           "factRef": "albert-a-magwire.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 40.6782,
+        "targetLng": -73.9442,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "cavendish-vt",
@@ -701,7 +737,19 @@
           ],
           "factRef": "charles-elliot-spaulding.death"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.3826,
+        "targetLng": -72.6093,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "west-lebanon-nh",
@@ -737,7 +785,19 @@
           ],
           "factRef": "alice-jenny-spaulding-magwire.death"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.6445,
+        "targetLng": -72.3109,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "proctorsville-vt",
@@ -773,7 +833,19 @@
           ],
           "factRef": "amantha-putnam-spaulding.death"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.3818,
+        "targetLng": -72.639,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "rutland-vt",
@@ -808,7 +880,19 @@
           ],
           "factRef": "raymond-bates-magwire.death"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.6106,
+        "targetLng": -72.9726,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "ormond-beach-fl",
@@ -843,7 +927,19 @@
           ],
           "factRef": "harold-charles-magwire.death"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 29.2858,
+        "targetLng": -81.0559,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "randolph-center-vt",
@@ -878,7 +974,19 @@
           ],
           "factRef": "harold-charles-magwire.burial"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.9376,
+        "targetLng": -72.5976,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "chicopee-ma",
@@ -1002,7 +1110,19 @@
           ],
           "factRef": "ernest-a-crosby.occupations[0]"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.1487,
+        "targetLng": -72.6079,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "springfield-ma",
@@ -1110,7 +1230,19 @@
           ],
           "factRef": "raymond-bates-magwire.occupations[0]"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.1015,
+        "targetLng": -72.5898,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "west-springfield-ma",
@@ -1202,7 +1334,19 @@
           "factRef": "beatrice-a-patterson-crosby.death",
           "dateStart": "2018"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.107,
+        "targetLng": -72.6204,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "agawam-ma",
@@ -1275,7 +1419,19 @@
           ],
           "factRef": "barbara-eleanor-richardson-vogel.burial"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.0695,
+        "targetLng": -72.6148,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "suffield-ct",
@@ -1311,7 +1467,19 @@
           ],
           "factRef": "gwendolyn-farr-magwire.death"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 41.9817,
+        "targetLng": -72.6506,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "rockport-ma",
@@ -1345,7 +1513,19 @@
           ],
           "factRef": "richard-h-farr.death"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.6556,
+        "targetLng": -70.6203,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "wakefield-ma",
@@ -1406,7 +1586,19 @@
             "1906-birth-ruby-evelyn-crosby-wakefield-ma-townreport-crop.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.5065,
+        "targetLng": -71.0728,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "norwood-ns",
@@ -1443,7 +1635,19 @@
           ],
           "factRef": "ernest-a-crosby.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 44.067,
+        "targetLng": -66.0196,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "brazil-lake-ns",
@@ -1523,7 +1727,19 @@
             "1938-death-asenath-porter-crosby-brazil-lake-ns-crop.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.9928,
+        "targetLng": -66.0038,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "pleasant-valley-ns",
@@ -1559,7 +1775,19 @@
           ],
           "factRef": "james-william-crosby.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.9865,
+        "targetLng": -65.9624,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "ohio-ns",
@@ -1632,7 +1860,19 @@
           ],
           "factRef": "hezekiah-porter.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.965,
+        "targetLng": -66.043,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "holyoke-ma",
@@ -1672,7 +1912,19 @@
             "1920-marriage-richardson-ernst-holyoke-wayland-ma-townreport-crop.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.2043,
+        "targetLng": -72.6162,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "wayland-cochituate-ma",
@@ -1710,7 +1962,19 @@
             "1921-birth-barbara-eleanor-richardson-wayland-ma-townreport-crop.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.322,
+        "targetLng": -71.362,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "denver-co",
@@ -1746,7 +2010,19 @@
           ],
           "factRef": "harry-james-farr.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 39.7392,
+        "targetLng": -104.9903,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "chester-vt",
@@ -1821,7 +2097,19 @@
       ],
       "variants": [
         "Chester Depot"
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.2631,
+        "targetLng": -72.5937,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "peru-vt",
@@ -1856,7 +2144,19 @@
           ],
           "factRef": "mary-abbie-west-farr.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.2323,
+        "targetLng": -72.9048,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "bridgeport-ct",
@@ -1890,7 +2190,19 @@
           ],
           "factRef": "harry-james-farr.occupations[0]"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 41.1792,
+        "targetLng": -73.1894,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "woodsville-nh",
@@ -1941,7 +2253,19 @@
           ],
           "factRef": "frank-albert-magwire.occupations[0]"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 44.1534,
+        "targetLng": -72.0398,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "burlington-vt",
@@ -1975,7 +2299,19 @@
           ],
           "factRef": "harry-james-farr.death"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 44.4759,
+        "targetLng": -73.2121,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "fair-haven-vt",
@@ -2009,7 +2345,19 @@
           ],
           "factRef": "raymond-bates-magwire.residences[0]"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.5948,
+        "targetLng": -73.2657,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "hillside-cemetery-vt",
@@ -2045,7 +2393,19 @@
           ],
           "factRef": "raymond-bates-magwire.burial"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.6134,
+        "targetLng": -73.1859,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "charlestown-nh",
@@ -2079,7 +2439,19 @@
           ],
           "factRef": "frank-albert-magwire.occupations[1]"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.2381,
+        "targetLng": -72.4248,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "montpelier-vt",
@@ -2113,7 +2485,19 @@
           ],
           "factRef": "raymond-bates-magwire.occupations[1]"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 44.2602,
+        "targetLng": -72.575,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "westfield-ma",
@@ -2145,7 +2529,19 @@
           ],
           "factRef": "george-oscar-farr.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.1205,
+        "targetLng": -72.7489,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "andover-vt",
@@ -2178,7 +2574,19 @@
           ],
           "factRef": "alice-beard-farr.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.2774,
+        "targetLng": -72.6962,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "dorset-vt",
@@ -2210,7 +2618,19 @@
           ],
           "factRef": "alice-dina-waite-west.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.2549,
+        "targetLng": -73.0989,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "ludlow-vt",
@@ -2244,7 +2664,19 @@
           ],
           "factRef": ""
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.3961,
+        "targetLng": -72.7012,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "pleasant-lake-ns",
@@ -2276,7 +2708,19 @@
           ],
           "factRef": "joseph-crosby.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.8522,
+        "targetLng": -66.009,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "lake-george-ns",
@@ -2308,7 +2752,19 @@
           ],
           "factRef": "eunice-saunders-crosby.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.9933,
+        "targetLng": -66.0725,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "south-ohio-ns",
@@ -2340,7 +2796,19 @@
           ],
           "factRef": "celia-porter.birth"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.9214,
+        "targetLng": -66.0644,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "schenectady-ny",
@@ -2374,7 +2842,19 @@
           ],
           "factRef": ""
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.8142,
+        "targetLng": -73.9396,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "hydeville-vt",
@@ -2408,7 +2888,19 @@
           ],
           "factRef": ""
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.6047,
+        "targetLng": -73.2331,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "oakland-cemetery-springfield-vt",
@@ -2574,7 +3066,19 @@
           ],
           "factRef": "howard-frank-magwire.burial"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.3118,
+        "targetLng": -72.498,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "cavendish-village-cemetery-vt",
@@ -2629,7 +3133,19 @@
           ],
           "factRef": "amantha-putnam-spaulding.burial"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.3852,
+        "targetLng": -72.6075,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "24-roosevelt-ave-chicopee-ma",
@@ -2666,7 +3182,20 @@
             "1950-census-crosby-ernest-24-roosevelt-ave-occupations-zoom.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.1407849,
+        "targetLng": -72.6013439,
+        "panoLat": 42.140617,
+        "panoLng": -72.601363,
+        "heading": 5,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2025-08",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 19 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "276-gregory-st-bridgeport-ct",
@@ -2700,7 +3229,20 @@
           ],
           "factRef": "harry-james-farr.residences[0]"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 41.1678304,
+        "targetLng": -73.1922115,
+        "panoLat": 41.167717,
+        "panoLng": -73.192186,
+        "heading": 351,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2024-07",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 13 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "6-bridge-st-springfield-vt",
@@ -2737,7 +3279,20 @@
             "1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-crop.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.2952902,
+        "targetLng": -72.4690483,
+        "panoLat": 43.295461,
+        "panoLng": -72.469163,
+        "heading": 154,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2024-11",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 21 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "63-langdon-st-springfield-ma",
@@ -2753,7 +3308,20 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.1275996,
+        "targetLng": -72.5853736,
+        "panoLat": 42.127685,
+        "panoLng": -72.58552,
+        "heading": 128,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2025-07",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 15 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "913-liberty-st-springfield-ma",
@@ -2769,7 +3337,20 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.1279747,
+        "targetLng": -72.5842763,
+        "panoLat": 42.127927,
+        "panoLng": -72.584502,
+        "heading": 74,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2025-07",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 19 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "72-s-montowese-st-branford-ct",
@@ -2785,7 +3366,20 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 41.2700789,
+        "targetLng": -72.8040141,
+        "panoLat": 41.270107,
+        "panoLng": -72.804276,
+        "heading": 98,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2025-06",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 22 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "859-main-st-holyoke-ma",
@@ -2801,7 +3395,20 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.189148,
+        "targetLng": -72.622654,
+        "panoLat": 42.189067,
+        "panoLng": -72.622648,
+        "heading": 357,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2025-09",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 9 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "yarmouth-ns",
@@ -2816,7 +3423,19 @@
       "drawAs": "pin",
       "inHomeRegion": false,
       "country": "Canada",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 43.8372648,
+        "targetLng": -66.1157,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "hebron-ns",
@@ -2831,7 +3450,19 @@
       "drawAs": "halo",
       "inHomeRegion": false,
       "country": "Canada",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 43.8874729,
+        "targetLng": -66.090385,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "barrington-ns",
@@ -2846,7 +3477,19 @@
       "drawAs": "halo",
       "inHomeRegion": false,
       "country": "Canada",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 43.5645545,
+        "targetLng": -65.5641098,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "yarmouth-ma",
@@ -2861,7 +3504,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 41.708228,
+        "targetLng": -70.2216859,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "harwich-ma",
@@ -2876,7 +3531,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 41.6862224,
+        "targetLng": -70.0758508,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "eastham-ma",
@@ -2891,7 +3558,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 41.8305937,
+        "targetLng": -69.9740491,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "cambridge-ma",
@@ -2906,7 +3585,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.3656347,
+        "targetLng": -71.1040018,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "boston-ma",
@@ -2921,7 +3612,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.3588336,
+        "targetLng": -71.0578303,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "braintree-ma",
@@ -2936,7 +3639,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.2205956,
+        "targetLng": -71.0041229,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "weymouth-ma",
@@ -2951,7 +3666,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.2212188,
+        "targetLng": -70.9391625,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "hingham-ma",
@@ -2966,7 +3693,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.2417669,
+        "targetLng": -70.8897676,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "charlestown-ma",
@@ -2981,7 +3720,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.3778749,
+        "targetLng": -71.0619957,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "stoughton-ma",
@@ -2996,7 +3747,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.1252079,
+        "targetLng": -71.1022015,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "ludlow-ma",
@@ -3011,7 +3774,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.1589979,
+        "targetLng": -72.4803259,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "west-bridgewater-ma",
@@ -3026,7 +3801,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.0190922,
+        "targetLng": -71.0079688,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "providence-ri",
@@ -3041,7 +3828,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 41.8239891,
+        "targetLng": -71.4128343,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "pomfret-ct",
@@ -3056,7 +3855,19 @@
       "drawAs": "halo",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 41.8975977,
+        "targetLng": -71.9625736,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "milford-ct",
@@ -3071,7 +3882,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 41.2222218,
+        "targetLng": -73.0570603,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "portland-ct",
@@ -3086,7 +3909,19 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 41.5729076,
+        "targetLng": -72.6406905,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "holme-on-spalding-moor",
@@ -3101,7 +3936,19 @@
       "drawAs": "halo",
       "inHomeRegion": false,
       "country": "United Kingdom",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 53.8335564,
+        "targetLng": -0.7751659,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "68-ames-ave-chicopee-ma",
@@ -3117,7 +3964,20 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.1487992,
+        "targetLng": -72.6009328,
+        "panoLat": 42.14897,
+        "panoLng": -72.600904,
+        "heading": 187,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2025-08",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 19 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "31-fenwick-st-springfield-ma",
@@ -3133,7 +3993,20 @@
       "drawAs": "pin",
       "inHomeRegion": true,
       "country": "United States",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 42.1118064,
+        "targetLng": -72.545935,
+        "panoLat": 42.111961,
+        "panoLng": -72.545895,
+        "heading": 191,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2025-05",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 17 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "346-belmont-ave-springfield-ma",
@@ -3171,7 +4044,20 @@
             "1961-marriage-magwire-farr-springfield-vt-certificate-ancestry-crop.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 42.0874446,
+        "targetLng": -72.5653052,
+        "panoLat": 42.087521,
+        "panoLng": -72.565312,
+        "heading": 176,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2025-09",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 9 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "13-whitcomb-st-springfield-vt",
@@ -3231,7 +4117,20 @@
             "1950-census-magwire-frank-springfield-vt-ed14-37-sheet9-crop.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.2983914,
+        "targetLng": -72.4880142,
+        "panoLat": 43.298322,
+        "panoLng": -72.488171,
+        "heading": 59,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2024-09",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 15 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "castleton-vt",
@@ -3268,7 +4167,19 @@
             "1940-marriage-magwire-toth-springfield-vt-groom-card-ancestry-crop.jpg"
           ]
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 43.6111275,
+        "targetLng": -73.1807089,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     }
   ]
 }
