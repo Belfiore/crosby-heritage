@@ -64,6 +64,19 @@
         "styles.css"
       ]
     },
+    "photos": {
+      "title": "Photos | Crosby",
+      "heading": "Photos",
+      "title_de": "Fotos | Crosby",
+      "heading_de": "Fotos",
+      "description": "Every photograph, document and newspaper cutting of the Crosby, Magwire, Farr and Richardson families on this site, by decade, with a search.",
+      "description_de": "Alle Fotos, Dokumente und Zeitungsausschnitte der Familien Crosby, Magwire, Farr und Richardson auf dieser Website, nach Jahrzehnten geordnet, mit Suche.",
+      "same": [
+        ["images/records/1937-death-james-william-crosby-brazil-lake-ns.jpg", "images/records/1937-death-james-william-crosby-cause-highlighted.jpg"],
+        ["images/records/1938-death-asenath-porter-crosby-brazil-lake-ns.jpg", "images/records/1938-death-asenath-porter-crosby-cause-highlighted.jpg"],
+        ["images/records/1950-census-crosby-ernest-chicopee-ma-ed7-40-sheet73.jpg", "images/records/1950-census-crosby-ernest-24-roosevelt-ave-occupations-highlighted.jpg"]
+      ]
+    },
     "ask": {
       "file": "ask.html",
       "title": "Ask Stuart | Crosby",
@@ -88,6 +101,11 @@
       "href": "map.html",
       "label": "Map",
       "label_de": "Karte"
+    },
+    {
+      "href": "photos.html",
+      "label": "Photos",
+      "label_de": "Fotos"
     },
     {
       "href": "crosby.html",
